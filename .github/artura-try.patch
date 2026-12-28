@@ -544,7 +544,7 @@ index 6cb62a39..ef2e4f44 100644
          accountProvider = nil
          profile.appleUserId = nil
 diff --git a/Artura/Feed/HomeFeedView.swift b/Artura/Feed/HomeFeedView.swift
-index 05a227b3..2de1d83f 100644
+index 05a227b3..fcea22a5 100644
 --- a/Artura/Feed/HomeFeedView.swift
 +++ b/Artura/Feed/HomeFeedView.swift
 @@ -45,7 +45,7 @@ struct HomeFeedView: View {
@@ -564,21 +564,34 @@ index 05a227b3..2de1d83f 100644
                                       onOpen: { course = art })
                                  .frame(width: geo.size.width, height: geo.size.height)
                                  // The next paintings load while this one is on screen: no waiting when scrolling.
-@@ -114,6 +115,9 @@ struct HomeFeedView: View {
+@@ -114,16 +115,20 @@ struct HomeFeedView: View {
          }
          .fullScreenCover(isPresented: $debugWall) {
              if let artwork = content.artwork("nuit") ?? content.artworks.first {
-+              if AppDebug.flag("openQuiz") {
-+                QuizView(artwork: artwork, onBack: { debugWall = false }, onFinish: { _ in debugWall = false })
-+              } else {
-                 let quiz = AppDebug.string("paywall") == "quiz"
-                 LessonPaywall(artwork: artwork,
-                               title: quiz ? L("The quiz is part of Artura Pro") : L("You've already read today's lesson"),
-@@ -124,6 +128,7 @@ struct HomeFeedView: View {
-                               showsNextLessonTimer: !quiz,
-                               onClose: { debugWall = false },
-                               onUnlocked: { debugWall = false })
-+              }
+-                let quiz = AppDebug.string("paywall") == "quiz"
+-                LessonPaywall(artwork: artwork,
+-                              title: quiz ? L("The quiz is part of Artura Pro") : L("You've already read today's lesson"),
+-                              subtitle: quiz
+-                                  ? L("Test what you just read about %@, and remember it for good.", artwork.title)
+-                                  : L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
+-                              closeTitle: quiz ? L("Not now") : L("Leave this lesson"),
+-                              showsNextLessonTimer: !quiz,
+-                              onClose: { debugWall = false },
+-                              onUnlocked: { debugWall = false })
++                if AppDebug.flag("openQuiz") {
++                    QuizView(artwork: artwork, onBack: { debugWall = false }, onFinish: { _ in debugWall = false })
++                } else {
++                    let quiz = AppDebug.string("paywall") == "quiz"
++                    LessonPaywall(artwork: artwork,
++                                  title: quiz ? L("The quiz is part of Artura Pro") : L("You've already read today's lesson"),
++                                  subtitle: quiz
++                                      ? L("Test what you just read about %@, and remember it for good.", artwork.title)
++                                      : L("Unlock Artura Pro to go on with %@, or come back tomorrow.", artwork.title),
++                                  closeTitle: quiz ? L("Not now") : L("Leave this lesson"),
++                                  showsNextLessonTimer: !quiz,
++                                  onClose: { debugWall = false },
++                                  onUnlocked: { debugWall = false })
++                }
              }
          }
          .sheet(item: $sheet) { item in
@@ -626,6 +639,19 @@ index 05a227b3..2de1d83f 100644
 -                    if isDaily {
 -                        // White pill over the artwork in both appearances.
 -                        TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
+-                    }
+-                }
+-                .overlay(alignment: .topTrailing) {
+-                    if read {
+-                        HStack(spacing: 5) {
+-                            Image(systemName: "checkmark").font(.system(size: 11, weight: .bold))
+-                            Text(L("Read")).font(.figtree(13, .semibold))
+-                        }
+-                        .foregroundStyle(.white)
+-                        .padding(.horizontal, 10)
+-                        .frame(height: 28)
+-                        .background(Capsule().fill(Palette.green))
+-                        .padding(12)
 +            if sideBySide {
 +                // Wide and not very tall: the painting on one side, what it is on the other.
 +                HStack(spacing: 32) {
@@ -639,19 +665,6 @@ index 05a227b3..2de1d83f 100644
                      }
 +                    .frame(maxWidth: 360)
                  }
--                .overlay(alignment: .topTrailing) {
--                    if read {
--                        HStack(spacing: 5) {
--                            Image(systemName: "checkmark").font(.system(size: 11, weight: .bold))
--                            Text(L("Read")).font(.figtree(13, .semibold))
--                        }
--                        .foregroundStyle(.white)
--                        .padding(.horizontal, 10)
--                        .frame(height: 28)
--                        .background(Capsule().fill(Palette.green))
--                        .padding(12)
--                    }
--                }
 -                .overlay {
 -                    // Heart that pops when the artwork is liked with a double tap.
 -                    Image(systemName: "heart.fill")
@@ -691,15 +704,9 @@ index 05a227b3..2de1d83f 100644
 -                    .multilineTextAlignment(.center)
 -                    .lineLimit(2)
 -                    .padding(.top, 2)
-+                .padding(.top, 16)
-+            } else {
-+                painting
-+                texts
-+                openButton
-+                actions
-             }
+-            }
 -            .padding(.top, 14)
- 
+-
 -            Button {
 -                onOpen()
 -            } label: {
@@ -707,10 +714,16 @@ index 05a227b3..2de1d83f 100644
 -                    Text(read ? L("Read the story again") : L("Discover the story"))
 -                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
 -                }
--            }
++                .padding(.top, 16)
++            } else {
++                painting
++                texts
++                openButton
++                actions
+             }
 -            .buttonStyle(.primary)
 -            .padding(.top, 14)
--
+ 
 -            HStack(spacing: 18) {
 -                ArtworkShareLink(artwork: artwork) {
 -                    RoundActionLabel(symbol: "square.and.arrow.up")
@@ -936,10 +949,10 @@ index b31652da..aab01d51 100644
              VStack(alignment: .leading, spacing: 2) {
                  Text(art.title).font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
 diff --git a/Artura/Games/PaletteGame.swift b/Artura/Games/PaletteGame.swift
-index 79ad0c56..10bde7ff 100644
+index 79ad0c56..736cc74e 100644
 --- a/Artura/Games/PaletteGame.swift
 +++ b/Artura/Games/PaletteGame.swift
-@@ -10,12 +10,14 @@ struct PaletteGame: View {
+@@ -10,49 +10,57 @@ struct PaletteGame: View {
      @State private var index = 0
      @State private var selected: String?
      @State private var score = 0
@@ -951,26 +964,56 @@ index 79ad0c56..10bde7ff 100644
 -        VStack(alignment: .leading, spacing: 14) {
 +        VStack(spacing: 0) {
              if let current {
-+              FitScroll { VStack(alignment: .leading, spacing: 14) {
-                 HStack {
-                     TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
-                     Spacer()
-@@ -27,7 +29,7 @@ struct PaletteGame: View {
-                     .fixedSize(horizontal: false, vertical: true)
+-                HStack {
+-                    TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
+-                    Spacer()
+-                    Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
+-                        .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
+-                        .contentTransition(.numericText())
+-                }
+-                Text(L("Which palette matches this painting?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
+-                    .fixedSize(horizontal: false, vertical: true)
++                FitScroll {
++                    VStack(alignment: .leading, spacing: 14) {
++                        HStack {
++                            TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
++                            Spacer()
++                            Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
++                                .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
++                                .contentTransition(.numericText())
++                        }
++                        Text(L("Which palette matches this painting?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
++                            .fixedSize(horizontal: false, vertical: true)
++
++                        ArtImage(name: current.image)
++                            .frame(height: short ? 170 : 240)
++                            .clipShape(RoundedRectangle(cornerRadius: 20))
++                            .id(current.id)
++                            .transition(.opacity)
  
-                 ArtImage(name: current.image)
+-                ArtImage(name: current.image)
 -                    .frame(height: 240)
-+                    .frame(height: short ? 170 : 240)
-                     .clipShape(RoundedRectangle(cornerRadius: 20))
-                     .id(current.id)
-                     .transition(.opacity)
-@@ -40,19 +42,22 @@ struct PaletteGame: View {
-                     }
-                 }
+-                    .clipShape(RoundedRectangle(cornerRadius: 20))
+-                    .id(current.id)
+-                    .transition(.opacity)
++                        Text("\(current.title) · \(current.artist)").font(.aCaption).foregroundStyle(Palette.muted)
  
+-                Text("\(current.title) · \(current.artist)").font(.aCaption).foregroundStyle(Palette.muted)
++                        VStack(spacing: 10) {
++                            ForEach(options) { option in
++                                paletteButton(option, correct: current)
++                            }
++                        }
+ 
+-                VStack(spacing: 10) {
+-                    ForEach(options) { option in
+-                        paletteButton(option, correct: current)
+                     }
++                    .padding(.horizontal, 24)
+                 }
+-
 -                Spacer(minLength: 0)
-+              }.padding(.horizontal, 24) }
-+              .id(short ? index : 0)
++                .id(short ? index : 0)
  
                  if selected != nil {
                      Button(index >= rounds.count - 1 ? L("See my score") : L("Next")) { advance() }
@@ -990,10 +1033,10 @@ index 79ad0c56..10bde7ff 100644
      }
  
 diff --git a/Artura/Games/TrainingGame.swift b/Artura/Games/TrainingGame.swift
-index 05bc051e..bc6cbbdf 100644
+index 05bc051e..d4633a8f 100644
 --- a/Artura/Games/TrainingGame.swift
 +++ b/Artura/Games/TrainingGame.swift
-@@ -34,13 +34,15 @@ struct TrainingGame: View {
+@@ -34,65 +34,72 @@ struct TrainingGame: View {
      @State private var index = 0
      @State private var picked: String?
      @State private var score = 0
@@ -1006,25 +1049,85 @@ index 05bc051e..bc6cbbdf 100644
 -        VStack(alignment: .leading, spacing: 14) {
 +        VStack(spacing: 0) {
              if let round {
-+              FitScroll(showsEnd: picked != nil) { VStack(alignment: .leading, spacing: 14) {
-                 HStack {
-                     // L: game type, then question number out of the day's total, e.g. "Palette · 3 of 30"
-                     TagPill(text: L("%@ · %@ of %@", round.kind, "\(offset + index + 1)", "\(offset + rounds.count)"))
-@@ -53,7 +55,7 @@ struct TrainingGame: View {
- 
-                 if let image = round.image {
-                     ArtImage(name: image, zoom: picked == nil ? round.zoom : 1, anchor: round.anchor)
+-                HStack {
+-                    // L: game type, then question number out of the day's total, e.g. "Palette · 3 of 30"
+-                    TagPill(text: L("%@ · %@ of %@", round.kind, "\(offset + index + 1)", "\(offset + rounds.count)"))
+-                    Spacer()
+-                    Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
+-                        .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
+-                }
+-                Text(round.prompt).font(.aTitleSmall).foregroundStyle(Palette.ink)
+-                    .fixedSize(horizontal: false, vertical: true)
+-
+-                if let image = round.image {
+-                    ArtImage(name: image, zoom: picked == nil ? round.zoom : 1, anchor: round.anchor)
 -                        .frame(height: round.statement == nil ? 230 : 170)
-+                        .frame(height: round.statement == nil ? (short ? 150 : 230) : (short ? 110 : 170))
-                         .clipShape(RoundedRectangle(cornerRadius: 20))
-                         .animation(.easeOut(duration: 0.3), value: picked)
-                 }
-@@ -79,20 +81,22 @@ struct TrainingGame: View {
-                         .transition(.opacity)
-                 }
+-                        .clipShape(RoundedRectangle(cornerRadius: 20))
+-                        .animation(.easeOut(duration: 0.3), value: picked)
+-                }
+-                if let statement = round.statement {
+-                    Text(statement)
+-                        .font(.figtree(20, .semibold)).foregroundStyle(Palette.ink)
+-                        .fixedSize(horizontal: false, vertical: true)
+-                }
++                FitScroll(showsEnd: picked != nil) {
++                    VStack(alignment: .leading, spacing: 14) {
++                        HStack {
++                            // L: game type, then question number out of the day's total, e.g. "Palette · 3 of 30"
++                            TagPill(text: L("%@ · %@ of %@", round.kind, "\(offset + index + 1)", "\(offset + rounds.count)"))
++                            Spacer()
++                            Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
++                                .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
++                        }
++                        Text(round.prompt).font(.aTitleSmall).foregroundStyle(Palette.ink)
++                            .fixedSize(horizontal: false, vertical: true)
++
++                        if let image = round.image {
++                            ArtImage(name: image, zoom: picked == nil ? round.zoom : 1, anchor: round.anchor)
++                                .frame(height: round.statement == nil ? (short ? 150 : 230) : (short ? 110 : 170))
++                                .clipShape(RoundedRectangle(cornerRadius: 20))
++                                .animation(.easeOut(duration: 0.3), value: picked)
++                        }
++                        if let statement = round.statement {
++                            Text(statement)
++                                .font(.figtree(20, .semibold)).foregroundStyle(Palette.ink)
++                                .fixedSize(horizontal: false, vertical: true)
++                        }
+ 
+-                VStack(spacing: 8) {
+-                    ForEach(round.choices) { choice in
+-                        choiceButton(choice, round: round)
+-                    }
+-                }
++                        VStack(spacing: 8) {
++                            ForEach(round.choices) { choice in
++                                choiceButton(choice, round: round)
++                            }
++                        }
+ 
+-                if picked != nil {
+-                    Text(round.explanation)
+-                        .font(.aSmall).foregroundStyle(Palette.ink)
+-                        .fixedSize(horizontal: false, vertical: true)
+-                        .padding(12)
+-                        .frame(maxWidth: .infinity, alignment: .leading)
+-                        .background(RoundedRectangle(cornerRadius: 12).fill(picked == round.correct ? Palette.greenSoft : Palette.redSoft))
+-                        .transition(.opacity)
+-                }
++                        if picked != nil {
++                            Text(round.explanation)
++                                .font(.aSmall).foregroundStyle(Palette.ink)
++                                .fixedSize(horizontal: false, vertical: true)
++                                .padding(12)
++                                .frame(maxWidth: .infinity, alignment: .leading)
++                                .background(RoundedRectangle(cornerRadius: 12).fill(picked == round.correct ? Palette.greenSoft : Palette.redSoft))
++                                .transition(.opacity)
++                        }
  
 -                Spacer(minLength: 0)
-+              }.padding(.horizontal, 24) }
++                    }
++                    .padding(.horizontal, 24)
++                }
  
                  if picked != nil {
                      Button(isLast ? L("Finish practice") : L("Next")) { advance() }
@@ -1113,10 +1216,10 @@ index e20fb48b..df558599 100644
  
      private func stamp(_ text: String, _ color: Color) -> some View {
 diff --git a/Artura/Games/ZoomGame.swift b/Artura/Games/ZoomGame.swift
-index b4c81c49..08089254 100644
+index b4c81c49..7912f215 100644
 --- a/Artura/Games/ZoomGame.swift
 +++ b/Artura/Games/ZoomGame.swift
-@@ -11,14 +11,16 @@ struct ZoomGame: View {
+@@ -11,66 +11,75 @@ struct ZoomGame: View {
      @State private var zoomStep = 0
      @State private var selected: String?
      @State private var score = 0
@@ -1130,29 +1233,86 @@ index b4c81c49..08089254 100644
 -        VStack(alignment: .leading, spacing: 14) {
 +        VStack(spacing: 0) {
              if let current {
-+              FitScroll { VStack(alignment: .leading, spacing: 14) {
-                 HStack {
-                     TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
-                     Spacer()
-@@ -27,9 +29,10 @@ struct ZoomGame: View {
-                         .contentTransition(.numericText())
-                 }
-                 Text(L("Which artwork is this detail from?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
-+                    .fixedSize(horizontal: false, vertical: true)
+-                HStack {
+-                    TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
+-                    Spacer()
+-                    Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
+-                        .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
+-                        .contentTransition(.numericText())
+-                }
+-                Text(L("Which artwork is this detail from?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
++                FitScroll {
++                    VStack(alignment: .leading, spacing: 14) {
++                        HStack {
++                            TagPill(text: L("Round %@ of %@", "\(index + 1)", "\(rounds.count)"))
++                            Spacer()
++                            Text(score == 1 ? L("1 point") : L("%@ points", "\(score)"))
++                                .font(.figtree(14, .semibold)).foregroundStyle(Palette.muted)
++                                .contentTransition(.numericText())
++                        }
++                        Text(L("Which artwork is this detail from?")).font(.aTitleSmall).foregroundStyle(Palette.ink)
++                            .fixedSize(horizontal: false, vertical: true)
++
++                        ArtImage(name: current.image, zoom: zoom, anchor: current.focusPoint)
++                            .frame(height: short ? 170 : 290)
++                            .clipShape(RoundedRectangle(cornerRadius: 20))
++                            .animation(.spring(response: 0.7, dampingFraction: 0.8), value: zoom)
++                            .overlay(alignment: .bottomTrailing) {
++                                if selected == nil && zoomStep < zooms.count - 1 {
++                                    Button {
++                                        Haptics.soft()
++                                        zoomStep += 1
++                                    } label: {
++                                        Label(L("Zoom out"), systemImage: "minus.magnifyingglass")
++                                            .font(.figtree(14, .semibold))
++                                            // White pill over the artwork in both appearances, so the text stays dark.
++                                            .foregroundStyle(Color(hex: 0x2D2C2B))
++                                            .padding(.horizontal, 14)
++                                            .frame(height: 44)
++                                            .background(Capsule().fill(.white))
++                                    }
++                                    .buttonStyle(.pressable)
++                                    .padding(10)
++                                    .transition(.opacity)
++                                }
++                            }
  
-                 ArtImage(name: current.image, zoom: zoom, anchor: current.focusPoint)
+-                ArtImage(name: current.image, zoom: zoom, anchor: current.focusPoint)
 -                    .frame(height: 290)
-+                    .frame(height: short ? 170 : 290)
-                     .clipShape(RoundedRectangle(cornerRadius: 20))
-                     .animation(.spring(response: 0.7, dampingFraction: 0.8), value: zoom)
-                     .overlay(alignment: .bottomTrailing) {
-@@ -58,19 +61,22 @@ struct ZoomGame: View {
-                     }
-                 }
+-                    .clipShape(RoundedRectangle(cornerRadius: 20))
+-                    .animation(.spring(response: 0.7, dampingFraction: 0.8), value: zoom)
+-                    .overlay(alignment: .bottomTrailing) {
+-                        if selected == nil && zoomStep < zooms.count - 1 {
+-                            Button {
+-                                Haptics.soft()
+-                                zoomStep += 1
+-                            } label: {
+-                                Label(L("Zoom out"), systemImage: "minus.magnifyingglass")
+-                                    .font(.figtree(14, .semibold))
+-                                    // White pill over the artwork in both appearances, so the text stays dark.
+-                                    .foregroundStyle(Color(hex: 0x2D2C2B))
+-                                    .padding(.horizontal, 14)
+-                                    .frame(height: 44)
+-                                    .background(Capsule().fill(.white))
++                        VStack(spacing: 8) {
++                            ForEach(options) { option in
++                                answerButton(option, correct: current)
+                             }
+-                            .buttonStyle(.pressable)
+-                            .padding(10)
+-                            .transition(.opacity)
+                         }
+-                    }
  
+-                VStack(spacing: 8) {
+-                    ForEach(options) { option in
+-                        answerButton(option, correct: current)
+                     }
++                    .padding(.horizontal, 24)
+                 }
+-
 -                Spacer(minLength: 0)
-+              }.padding(.horizontal, 24) }
-+              .id(short ? index : 0)
++                .id(short ? index : 0)
  
                  if selected != nil {
                      Button(index >= rounds.count - 1 ? L("See my score") : L("Next")) { advance() }
@@ -1172,7 +1332,7 @@ index b4c81c49..08089254 100644
      }
  
 diff --git a/Artura/Learn/LessonPaywall.swift b/Artura/Learn/LessonPaywall.swift
-index 160aee36..bf8dbb69 100644
+index 160aee36..5dd1a82b 100644
 --- a/Artura/Learn/LessonPaywall.swift
 +++ b/Artura/Learn/LessonPaywall.swift
 @@ -19,6 +19,7 @@ struct LessonPaywall: View {
@@ -1203,7 +1363,7 @@ index 160aee36..bf8dbb69 100644
                  .clipShape(ArcHeaderShape())
                  .overlay(alignment: .bottom) {
                      Image(systemName: "lock.fill")
-@@ -60,104 +61,99 @@ struct LessonPaywall: View {
+@@ -60,104 +61,101 @@ struct LessonPaywall: View {
                  }
                  .ignoresSafeArea(edges: .top)
  
@@ -1224,45 +1384,48 @@ index 160aee36..bf8dbb69 100644
 -                                .font(.figtree(15, .semibold))
 -                                .monospacedDigit()
 +            VStack(spacing: 0) {
-+              FitScroll { VStack(spacing: 0) {
-+                VStack(spacing: 10) {
-+                    Text(title)
-+                        .font(.figtree(28, .bold))
-+                        .foregroundStyle(Palette.ink)
-+                        .fixedSize(horizontal: false, vertical: true)
-+                    Text(subtitle)
-+                        .font(.aBody)
-+                        .foregroundStyle(Palette.muted)
-+                        .fixedSize(horizontal: false, vertical: true)
-+                    if showsNextLessonTimer {
-+                        TimelineView(.periodic(from: .now, by: 1)) { context in
-+                            HStack(spacing: 6) {
-+                                Image(systemName: "clock.fill").font(.system(size: 13, weight: .semibold))
-+                                Text(L("Next free lesson in %@", timeLeft(at: context.date)))
-+                                    .font(.figtree(15, .semibold))
-+                                    .monospacedDigit()
++                FitScroll {
++                    VStack(spacing: 0) {
++                        VStack(spacing: 10) {
++                            Text(title)
++                                .font(.figtree(28, .bold))
++                                .foregroundStyle(Palette.ink)
++                                .fixedSize(horizontal: false, vertical: true)
++                            Text(subtitle)
++                                .font(.aBody)
++                                .foregroundStyle(Palette.muted)
++                                .fixedSize(horizontal: false, vertical: true)
++                            if showsNextLessonTimer {
++                                TimelineView(.periodic(from: .now, by: 1)) { context in
++                                    HStack(spacing: 6) {
++                                        Image(systemName: "clock.fill").font(.system(size: 13, weight: .semibold))
++                                        Text(L("Next free lesson in %@", timeLeft(at: context.date)))
++                                            .font(.figtree(15, .semibold))
++                                            .monospacedDigit()
++                                    }
++                                    .foregroundStyle(Palette.blueText)
++                                    .padding(.horizontal, 14)
++                                    .frame(height: 34)
++                                    .background(Capsule().fill(Palette.mist))
++                                }
++                                .padding(.top, 4)
 +                            }
-+                            .foregroundStyle(Palette.blueText)
-+                            .padding(.horizontal, 14)
-+                            .frame(height: 34)
-+                            .background(Capsule().fill(Palette.mist))
                          }
 -                        .foregroundStyle(Palette.blueText)
 -                        .padding(.horizontal, 14)
 -                        .frame(height: 34)
 -                        .background(Capsule().fill(Palette.mist))
-+                        .padding(.top, 4)
-                     }
+-                    }
 -                    .padding(.top, 4)
-                 }
+-                }
 -            }
 -            .multilineTextAlignment(.center)
 -            .padding(.horizontal, 24)
 -            .padding(.top, -24)
 -            .appearUp(0.05)
-+                .multilineTextAlignment(.center)
-+                .padding(.horizontal, 24)
-+                .appearUp(0.05)
++                        .multilineTextAlignment(.center)
++                        .padding(.horizontal, 24)
++                        .appearUp(0.05)
  
 -            VStack(alignment: .leading, spacing: 10) {
 -                Text(L("With Artura Pro, you also unlock:"))
@@ -1271,15 +1434,22 @@ index 160aee36..bf8dbb69 100644
 -                    HStack(spacing: 10) {
 -                        Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
 -                        Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
-+                VStack(alignment: .leading, spacing: 10) {
-+                    Text(L("With Artura Pro, you also unlock:"))
-+                        .font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
-+                    ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
-+                        HStack(spacing: 10) {
-+                            Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
-+                            Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++                        VStack(alignment: .leading, spacing: 10) {
++                            Text(L("With Artura Pro, you also unlock:"))
++                                .font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
++                            ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
++                                HStack(spacing: 10) {
++                                    Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
++                                    Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++                                }
++                                .appearUp(0.1 + 0.06 * Double(i))
++                            }
 +                        }
-+                        .appearUp(0.1 + 0.06 * Double(i))
++                        .padding(16)
++                        .frame(maxWidth: .infinity, alignment: .leading)
++                        .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
++                        .padding(.horizontal, 24)
++                        .padding(.top, 16)
                      }
 -                    .appearUp(0.1 + 0.06 * Double(i))
                  }
@@ -1289,16 +1459,10 @@ index 160aee36..bf8dbb69 100644
 -            .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
 -            .padding(.horizontal, 24)
 -            .padding(.top, 16)
-+                .padding(16)
-+                .frame(maxWidth: .infinity, alignment: .leading)
-+                .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
-+                .padding(.horizontal, 24)
-+                .padding(.top, 16)
-+              } }
-+              .padding(.top, -24)
- 
--            Spacer(minLength: 8)
 -
+-            Spacer(minLength: 8)
++                .padding(.top, -24)
+ 
 -            VStack(spacing: 2) {
 -                if let error = pro.lastError {
 -                    Text(error).font(.aCaption).foregroundStyle(Palette.red)
@@ -1464,7 +1628,7 @@ index aaafd9e4..3a96d1ba 100644
                      .zoomable(artwork)
                  if let caption = block.caption {
 diff --git a/Artura/Learn/QuizView.swift b/Artura/Learn/QuizView.swift
-index 5f25abbe..912a8d9f 100644
+index 5f25abbe..eeddbf34 100644
 --- a/Artura/Learn/QuizView.swift
 +++ b/Artura/Learn/QuizView.swift
 @@ -7,10 +7,14 @@ struct QuizView: View {
@@ -1482,45 +1646,68 @@ index 5f25abbe..912a8d9f 100644
  
      private var question: QuizQuestion { artwork.quiz[index] }
      private var isLast: Bool { index >= artwork.quiz.count - 1 }
-@@ -29,6 +33,9 @@ struct QuizView: View {
+@@ -29,39 +33,56 @@ struct QuizView: View {
                  .padding(.leading, -12)
                  ProgressTrack(value: Double(index + (selected == nil ? 0 : 1)) / Double(artwork.quiz.count))
              }
 +            .padding(.horizontal, 24)
-+
-+          FitScroll(showsEnd: short && selected != nil) { VStack(alignment: .leading, spacing: 14) {
  
-             VStack(alignment: .leading, spacing: 8) {
-                 TagPill(text: L("Question %@ of %@", "\(index + 1)", "\(artwork.quiz.count)"))
-@@ -40,10 +47,14 @@ struct QuizView: View {
-             .id("q\(index)")
-             .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
+-            VStack(alignment: .leading, spacing: 8) {
+-                TagPill(text: L("Question %@ of %@", "\(index + 1)", "\(artwork.quiz.count)"))
+-                Text(question.question)
+-                    .font(.aTitleSmall)
+-                    .foregroundStyle(Palette.ink)
+-                    .fixedSize(horizontal: false, vertical: true)
+-            }
+-            .id("q\(index)")
+-            .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
++            FitScroll(showsEnd: short && selected != nil) {
++                VStack(alignment: .leading, spacing: 14) {
  
 -            ArtImage(name: artwork.image)
 -                .frame(height: 190)
 -                .clipShape(RoundedRectangle(cornerRadius: 16))
 -                .zoomable(artwork)
-+            if sizeClass == .regular {
-+                WholePainting(artwork: artwork, maxHeight: screenHeight > 800 ? 360 : short ? 150 : 190)
-+            } else {
-+                ArtImage(name: artwork.image)
-+                    .frame(height: short ? 120 : 190)
-+                    .clipShape(RoundedRectangle(cornerRadius: 16))
-+                    .zoomable(artwork)
-+            }
++                    VStack(alignment: .leading, spacing: 8) {
++                        TagPill(text: L("Question %@ of %@", "\(index + 1)", "\(artwork.quiz.count)"))
++                        Text(question.question)
++                            .font(.aTitleSmall)
++                            .foregroundStyle(Palette.ink)
++                            .fixedSize(horizontal: false, vertical: true)
++                    }
++                    .id("q\(index)")
++                    .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
  
-             VStack(spacing: 10) {
-                 ForEach(Array(question.options.enumerated()), id: \.offset) { i, option in
-@@ -52,16 +63,22 @@ struct QuizView: View {
+-            VStack(spacing: 10) {
+-                ForEach(Array(question.options.enumerated()), id: \.offset) { i, option in
+-                    optionButton(i, option)
++                    if sizeClass == .regular {
++                        WholePainting(artwork: artwork, maxHeight: screenHeight > 800 ? 360 : short ? 150 : 190)
++                    } else {
++                        ArtImage(name: artwork.image)
++                            .frame(height: short ? 120 : 190)
++                            .clipShape(RoundedRectangle(cornerRadius: 16))
++                            .zoomable(artwork)
++                    }
++
++                    VStack(spacing: 10) {
++                        ForEach(Array(question.options.enumerated()), id: \.offset) { i, option in
++                            optionButton(i, option)
++                        }
++                    }
++                    .offset(x: shake)
++                    .id("o\(index)")
+                 }
++                .padding(.horizontal, 24)
++                .padding(.bottom, short ? 16 : 0)
              }
-             .offset(x: shake)
-             .id("o\(index)")
+-            .offset(x: shake)
+-            .id("o\(index)")
 -
 -            Spacer(minLength: 0)
-+          }.padding(.horizontal, 24).padding(.bottom, short ? 16 : 0) }
-+          .id(short ? index : 0)
-+          // The answers stay reachable above the feedback when there is no room for both.
-+          .padding(.bottom, short && selected != nil ? feedbackHeight : 0)
++            .id(short ? index : 0)
++            // The answers stay reachable above the feedback when there is no room for both.
++            .padding(.bottom, short && selected != nil ? feedbackHeight : 0)
          }
 -        .padding(.horizontal, 24)
          .padding(.top, 8)
@@ -1538,7 +1725,7 @@ index 5f25abbe..912a8d9f 100644
              }
          }
      }
-@@ -101,14 +118,22 @@ struct QuizView: View {
+@@ -101,14 +122,22 @@ struct QuizView: View {
          .disabled(answered)
      }
  
@@ -1564,7 +1751,7 @@ index 5f25abbe..912a8d9f 100644
              }
              .foregroundStyle(Palette.ink)
              Button(isLast ? L("Finish quiz") : L("Next question")) {
-@@ -120,6 +145,7 @@ struct QuizView: View {
+@@ -120,6 +149,7 @@ struct QuizView: View {
          .padding(.top, 34)
          .padding(.bottom, 16)
          .frame(maxWidth: .infinity, alignment: .leading)
@@ -2070,7 +2257,7 @@ index 40fb48cb..600318ed 100644
  
  // MARK: - The character: the Mona Lisa
 diff --git a/Artura/Onboarding/OnboardingPaywall.swift b/Artura/Onboarding/OnboardingPaywall.swift
-index 1e39ceff..c1445033 100644
+index 1e39ceff..ca55880b 100644
 --- a/Artura/Onboarding/OnboardingPaywall.swift
 +++ b/Artura/Onboarding/OnboardingPaywall.swift
 @@ -5,10 +5,33 @@ import StoreKit
@@ -2340,26 +2527,66 @@ index 1e39ceff..c1445033 100644
      private let declineDelay: Double = 3
  
      private var extraDays: Int { max(0, offer.trialDays - baseDays) }
-@@ -885,8 +934,9 @@ struct ExitOfferSheet: View {
+@@ -885,31 +934,36 @@ struct ExitOfferSheet: View {
  
      var body: some View {
          VStack(spacing: 0) {
-+          FitScroll(alignment: .center) { VStack(spacing: 0) {
-             // The Mona Lisa holds the visitor back: she is the one offering the pass.
+-            // The Mona Lisa holds the visitor back: she is the one offering the pass.
 -            MascotBubble(mascotSize: 100) {
-+            MascotBubble(mascotSize: short ? 64 : 100) {
-                 VStack(spacing: 6) {
-                     Text(title)
-                         .font(.figtree(26, .bold))
-@@ -910,6 +960,7 @@ struct ExitOfferSheet: View {
-                 .enter(2)
+-                VStack(spacing: 6) {
+-                    Text(title)
+-                        .font(.figtree(26, .bold))
+-                        .foregroundStyle(Palette.ink)
+-                    Text(noTrial
+-                         ? L("Before you go: Artura Pro at %@%% off.", "\(discount)")
+-                         : discount > 0
+-                         ? L("Before you go: %@ days free and %@%% off, so you can at least try Artura.", "\(offer.trialDays)", "\(discount)")
+-                         : L("Here are %@ extra days to explore all of Artura.", "\(extraDays)"))
+-                        .font(.figtree(16))
+-                        .foregroundStyle(Palette.muted)
+-                        .fixedSize(horizontal: false, vertical: true)
+-                }
+-            }
+-            .padding(.top, 18)
+-            .enter()
++            FitScroll(alignment: .center) {
++                VStack(spacing: 0) {
++                    // The Mona Lisa holds the visitor back: she is the one offering the pass.
++                    MascotBubble(mascotSize: short ? 64 : 100) {
++                        VStack(spacing: 6) {
++                            Text(title)
++                                .font(.figtree(26, .bold))
++                                .foregroundStyle(Palette.ink)
++                            Text(noTrial
++                                 ? L("Before you go: Artura Pro at %@%% off.", "\(discount)")
++                                 : discount > 0
++                                 ? L("Before you go: %@ days free and %@%% off, so you can at least try Artura.", "\(offer.trialDays)", "\(discount)")
++                                 : L("Here are %@ extra days to explore all of Artura.", "\(extraDays)"))
++                                .font(.figtree(16))
++                                .foregroundStyle(Palette.muted)
++                                .fixedSize(horizontal: false, vertical: true)
++                        }
++                    }
++                    .padding(.top, 18)
++                    .enter()
  
-             Spacer(minLength: 10)
-+          }.padding(.horizontal, 24) }
+-            Spacer(minLength: 10)
++                    Spacer(minLength: 10)
+ 
+-            ticket
+-                .enter(2)
++                    ticket
++                        .enter(2)
+ 
+-            Spacer(minLength: 10)
++                    Spacer(minLength: 10)
++                }
++                .padding(.horizontal, 24)
++            }
  
              VStack(spacing: 4) {
                  if let error = pro.lastError {
-@@ -946,10 +997,11 @@ struct ExitOfferSheet: View {
+@@ -946,10 +1000,11 @@ struct ExitOfferSheet: View {
                      .multilineTextAlignment(.center)
                      .fixedSize(horizontal: false, vertical: true)
              }
@@ -2372,7 +2599,7 @@ index 1e39ceff..c1445033 100644
          .background(Palette.bg.ignoresSafeArea())
          .task {
              try? await Task.sleep(nanoseconds: UInt64(declineDelay * 1_000_000_000))
-@@ -1007,7 +1059,7 @@ struct ExitOfferSheet: View {
+@@ -1007,7 +1062,7 @@ struct ExitOfferSheet: View {
                          Text(L("%@ days free", "\(offer.trialDays)"))
                              .font(.figtree(30, .bold))
                              .foregroundStyle(Palette.ink)
@@ -2381,7 +2608,7 @@ index 1e39ceff..c1445033 100644
                              Text(L("%@ days", "\(baseDays)"))
                                  .font(.figtree(16, .medium))
                                  .foregroundStyle(Palette.muted)
-@@ -1021,7 +1073,7 @@ struct ExitOfferSheet: View {
+@@ -1021,7 +1076,7 @@ struct ExitOfferSheet: View {
                                  .frame(height: 20)
                          }
                      }
@@ -2390,7 +2617,7 @@ index 1e39ceff..c1445033 100644
                          HStack {
                              Text(L("Days 1–%@: your trial", "\(baseDays)"))
                                  .font(.figtree(13, .medium)).foregroundStyle(Palette.blue)
-@@ -1087,7 +1139,9 @@ struct ExitOfferSheet: View {
+@@ -1087,7 +1142,9 @@ struct ExitOfferSheet: View {
          .accessibilityElement(children: .ignore)
          .accessibilityLabel(noTrial
              ? L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -2401,7 +2628,7 @@ index 1e39ceff..c1445033 100644
              ? L("Visitor pass: %@ days free, then %@ per year instead of %@", "\(offer.trialDays)", offer.yearlyPrice, basePrice)
              : discount > 0
              ? L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "\(offer.trialDays)", "\(baseDays)", offer.yearlyPrice, basePrice)
-@@ -1105,6 +1159,29 @@ private struct Line: Shape {
+@@ -1105,6 +1162,29 @@ private struct Line: Shape {
      }
  }
  
@@ -2431,7 +2658,7 @@ index 1e39ceff..c1445033 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  struct PaywallScreen: View {
-@@ -1113,6 +1190,7 @@ struct PaywallScreen: View {
+@@ -1113,6 +1193,7 @@ struct PaywallScreen: View {
      /// Closing without subscribing may bring a special offer (see `PromoCenter`); not from inside the onboarding.
      var firesPromo: Bool = true
      @State private var yearlySelected = true
@@ -2439,7 +2666,7 @@ index 1e39ceff..c1445033 100644
  
      private let benefits = [
          L("Every lesson, as many as you like each day"),
-@@ -1132,7 +1210,7 @@ struct PaywallScreen: View {
+@@ -1132,7 +1213,7 @@ struct PaywallScreen: View {
          VStack(spacing: 0) {
              ZStack(alignment: .topTrailing) {
                  ArtImage(name: "ill_premium", anchor: UnitPoint(x: 0.5, y: 0.4))
@@ -2448,7 +2675,7 @@ index 1e39ceff..c1445033 100644
                      .clipShape(ArcHeaderShape())
                      .ignoresSafeArea(edges: .top)
                  Button(action: close) {
-@@ -1147,75 +1225,69 @@ struct PaywallScreen: View {
+@@ -1147,75 +1228,69 @@ struct PaywallScreen: View {
                  .accessibilityLabel(L("Close and continue for free"))
                  .padding(.trailing, 16)
                  .padding(.top, 8)
@@ -2458,28 +2685,30 @@ index 1e39ceff..c1445033 100644
 -            VStack(spacing: 14) {
 -                Text(L("Start your %@ days of Artura Pro", "\(pro.trialDays)"))
 -                    .font(.aTitleSmall).foregroundStyle(Palette.ink).multilineTextAlignment(.center)
-+            VStack(spacing: 0) {
-+              FitScroll {
-+                VStack(spacing: 14) {
-+                    Text(pro.trialDays.map { L("Start your %@ days of Artura Pro", "\($0)") } ?? L("Unlock Artura Pro"))
-+                        .font(.aTitleSmall).foregroundStyle(Palette.ink).multilineTextAlignment(.center)
-+                        .fixedSize(horizontal: false, vertical: true)
- 
+-
 -                VStack(alignment: .leading, spacing: 9) {
 -                    ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
 -                        HStack(spacing: 10) {
 -                            Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
 -                            Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
-+                    VStack(alignment: .leading, spacing: 9) {
-+                        ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
-+                            HStack(spacing: 10) {
-+                                Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
-+                                Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++            VStack(spacing: 0) {
++                FitScroll {
++                    VStack(spacing: 14) {
++                        Text(pro.trialDays.map { L("Start your %@ days of Artura Pro", "\($0)") } ?? L("Unlock Artura Pro"))
++                            .font(.aTitleSmall).foregroundStyle(Palette.ink).multilineTextAlignment(.center)
++                            .fixedSize(horizontal: false, vertical: true)
++
++                        VStack(alignment: .leading, spacing: 9) {
++                            ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
++                                HStack(spacing: 10) {
++                                    Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
++                                    Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++                                }
++                                .appearUp(0.06 * Double(i))
 +                            }
-+                            .appearUp(0.06 * Double(i))
                          }
 -                        .appearUp(0.06 * Double(i))
-                     }
+-                    }
 -                }
 -                .frame(maxWidth: .infinity, alignment: .leading)
 -                .padding(.horizontal, 6)
@@ -2496,11 +2725,11 @@ index 1e39ceff..c1445033 100644
 -            }
 -            .padding(.horizontal, 24)
 -            .padding(.top, -20)
--
--            Spacer(minLength: 12)
-+                    .frame(maxWidth: .infinity, alignment: .leading)
-+                    .padding(.horizontal, 6)
++                        .frame(maxWidth: .infinity, alignment: .leading)
++                        .padding(.horizontal, 6)
  
+-            Spacer(minLength: 12)
+-
 -            VStack(spacing: 2) {
 -                Button {
 -                    purchase()
@@ -2512,15 +2741,17 @@ index 1e39ceff..c1445033 100644
 -                        Text(L("Continue"))
 -                    } else {
 -                        Text(L("Start free trial"))
-+                    planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
-+                        yearlySelected = true
-+                    }
-+                    planRow(title: L("Monthly"), price: pro.monthly.map { L("%@ per month", $0.displayPrice) }, badge: nil, selected: !yearlySelected) {
-+                        yearlySelected = false
-+                    }
-+                    if let error = pro.lastError {
-+                        Text(error).font(.aCaption).foregroundStyle(Palette.red)
++                        planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
++                            yearlySelected = true
++                        }
++                        planRow(title: L("Monthly"), price: pro.monthly.map { L("%@ per month", $0.displayPrice) }, badge: nil, selected: !yearlySelected) {
++                            yearlySelected = false
++                        }
++                        if let error = pro.lastError {
++                            Text(error).font(.aCaption).foregroundStyle(Palette.red)
++                        }
                      }
++                    .padding(.horizontal, 24)
                  }
 -                .buttonStyle(.primary)
 -                .disabled(selectedProduct == nil || pro.isPurchasing)
@@ -2533,9 +2764,7 @@ index 1e39ceff..c1445033 100644
 -                        if pro.isPro {
 -                            Haptics.success()
 -                            onClose()
-+                .padding(.horizontal, 24)
-+              }
-+              .padding(.top, -20)
++                .padding(.top, -20)
 +
 +                VStack(spacing: 2) {
 +                    PlanButton(product: selectedProduct,
@@ -2573,7 +2802,7 @@ index 1e39ceff..c1445033 100644
          .task {
              if pro.products.isEmpty { await pro.loadProducts() }
          }
-@@ -1233,7 +1305,8 @@ struct PaywallScreen: View {
+@@ -1233,7 +1308,8 @@ struct PaywallScreen: View {
                      Text(title).font(.bodyStrong).foregroundStyle(Palette.ink)
                  }
                  Spacer(minLength: 8)
