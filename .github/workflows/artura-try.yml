@@ -99,7 +99,7 @@ jobs:
           pics s
   oldxcode:
     if: contains(github.event.head_commit.message, '[oldxcode]')
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -203,3 +203,4 @@ jobs:
 # try 1798489856
 # try 1798490395
 # try 1798490410
+# try 1798491438
