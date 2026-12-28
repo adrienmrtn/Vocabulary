@@ -8,6 +8,7 @@ on:
 permissions: {contents: read}
 jobs:
   ios:
+    if: contains(github.event.head_commit.message, '[ios]')
     runs-on: xcode-27
     timeout-minutes: 90
     steps:
@@ -80,6 +81,7 @@ jobs:
           xcodebuild -project Probe.xcodeproj -scheme Probe -destination "id=$IPAD" -only-testing:Probe/SidewaysProbe -resultBundlePath s.xcresult test 2>&1 | grep -E "error:|Test Case|TEST"
           pics s
   oldxcode:
+    if: contains(github.event.head_commit.message, '[oldxcode]')
     runs-on: macos-15
     timeout-minutes: 60
     steps:
@@ -93,6 +95,7 @@ jobs:
           xcodebuild -project Artura.xcodeproj -scheme Artura -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" | sort -u
   android:
+    if: contains(github.event.head_commit.message, '[android]')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -107,7 +110,7 @@ jobs:
           ./gradlew :app:assembleDebug --console=plain -q 2>&1 | grep -v "^w:"; test ${PIPESTATUS[0]} = 0
       - id: tests
         run: |
-          cd artura/android; ./gradlew :app:testDebugUnitTest --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
+          cd artura/android; ./gradlew :app:testDebugUnitTest -Proborazzi.test.record=true --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
           python3 - <<'P'
           import glob,re
           t=f=0
@@ -116,6 +119,8 @@ jobs:
           print('UNIT TESTS',t,'failed',f)
           P
           echo "result=$R" >> $GITHUB_OUTPUT
+          which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
+          for f in $(find . -name "wide_*.png" -path "*captures*"); do N=$(basename $f .png); convert $f -resize 900x900 -quality 60 x.jpg; echo "SHOT-BEGIN $N.jpg"; base64 -w 4000 x.jpg; echo; echo "SHOT-END"; done
       - run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
@@ -155,3 +160,4 @@ jobs:
           script: bash look.sh
       - run: test "${{ steps.tests.outputs.result }}" = 0
 # try 1798477623
+# try 1798479440
