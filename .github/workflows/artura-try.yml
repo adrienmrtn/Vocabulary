@@ -8,8 +8,8 @@ on:
 permissions: {contents: read}
 jobs:
   ios:
-    if: contains(github.event.head_commit.message, '[ios]')
-    runs-on: xcode-27
+    if: contains(github.event.head_commit.message, '[ios')
+    runs-on: ${{ contains(github.event.head_commit.message, '[ios15]') && 'macos-15' || 'xcode-27' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -18,7 +18,7 @@ jobs:
         with: {repository: adrienmrtn/artura, ref: main, path: artura}
       - run: |
           set -o pipefail
-          sudo xcode-select -s /Applications/Xcode_27.2.app
+          sudo xcode-select -s $(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -n 1); xcodebuild -version
           cd artura; git apply ../here/.github/artura-try.patch
           cp ../here/.github/artura-plan-check.swift main.swift; swiftc main.swift Artura/Services/ReminderPlan.swift -o ../plancheck && ../plancheck; rm main.swift
           xcodebuild -project Artura.xcodeproj -scheme Artura -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
@@ -39,6 +39,8 @@ jobs:
           xcrun simctl list devices available | grep -E "iPhone|iPad"
           PANE=""; up "iPad Pro 11"; all ipad; xcrun simctl shutdown $D
           PANE=""; up "$(xcrun simctl list devices available | grep -oE 'iPhone 1[78][^(]*' | grep -v Duo | tail -1 | sed 's/ *$//')"; all phone; PHONE=$D
+          echo "PHONE=$PHONE" >> $GITHUB_ENV; echo "APP=$PWD/$APP" >> $GITHUB_ENV
+          xcrun simctl list devices available | grep -q "iPhone Duo" || exit 0
           PANE="--display=1"; up "iPhone Duo"; all duo
           open -a /Applications/Xcode_27.2.app/Contents/Applications/DeviceHub.app; sleep 40
           cat > click.swift <<'S'
@@ -168,3 +170,4 @@ jobs:
 # try 1798480621
 # try 1798481049
 # try 1798481432
+# try 1798482394
