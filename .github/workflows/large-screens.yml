@@ -7,6 +7,8 @@ on:
     branches: ["claude/modest-meitner-6ipcrt"]
     paths: [".github/workflows/large-screens.yml"]
   workflow_dispatch:
+    inputs:
+      everything: {type: boolean, default: true, description: "Every page, or only the home page and the games"}
 permissions:
   contents: read
 jobs:
@@ -77,6 +79,9 @@ jobs:
           xcrun simctl launch "$D" $B -hasOnboarded YES >/dev/null; sleep 60
           shot home $W -screenshotTab 0
           shot link $((W+5)) -screenshotTab 1 -screenshotLink "bovary://word?lemma=prolixe&language=fr"
+          if [ "${{ inputs.everything }}" != true ]; then
+            for S in duelgame duelresult level; do shot $S $W -screenshotTab 0 -screenshotScreen $S; done; exit 0
+          fi
           shot explore $W -screenshotTab 1
           shot practice $W -screenshotTab 2
           shot duels $W -screenshotTab 3

@@ -78,15 +78,15 @@ import kotlin.math.sin
  * each round. The member stays on the left in every language.
  */
 @Composable
-fun DuelScoreBlock(model: DuelGameModel, player: DuelPlayerIdentity, modifier: Modifier = Modifier) {
+fun DuelScoreBlock(model: DuelGameModel, player: DuelPlayerIdentity, modifier: Modifier = Modifier, tight: Boolean = false) {
     val opponent = model.match.opponent
     val spoken = "${duelText("duel.you")} ${model.playerScore}, @${opponent.handle} ${model.opponentScore}"
     val answering = model.phase == DuelPhase.ANSWERING
     val point = model.lastPoint.takeIf { model.phase == DuelPhase.REVEAL }
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
         Column(modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = spoken }
-            .background(DuelTheme.scoreBlock, RoundedCornerShape(20.dp)).padding(start = 14.dp, end = 14.dp, top = 14.dp, bottom = 12.dp),
-            Arrangement.spacedBy(12.dp)) {
+            .background(DuelTheme.scoreBlock, RoundedCornerShape(20.dp)).padding(start = 14.dp, end = 14.dp, top = if (tight) 8.dp else 14.dp, bottom = if (tight) 8.dp else 12.dp),
+            Arrangement.spacedBy(if (tight) 8.dp else 12.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 ScoreSide(player.avatarId, player.initial, duelText("duel.you"), model.playerScore, DS.accent, isPlayer = true,
                     answered = model.playerLocked && answering, scored = point?.player)
