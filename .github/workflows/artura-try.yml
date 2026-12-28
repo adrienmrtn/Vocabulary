@@ -151,7 +151,7 @@ jobs:
           adb logcat -d | grep -A15 "FATAL EXCEPTION" | head -60
           S
           sed -i 's/^          //' look.sh; which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
-      - if: "!contains(github.event.head_commit.message, '[quick]')"
+      - if: "!contains(github.event.head_commit.message, '[quick]') && !contains(github.event.head_commit.message, '[tests]')"
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 36
@@ -167,3 +167,4 @@ jobs:
 # try 1798479440
 # try 1798480621
 # try 1798481049
+# try 1798481432
