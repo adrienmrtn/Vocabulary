@@ -76,6 +76,7 @@ struct PracticeView: View {
             .onAppear(perform: refresh)
             .fullScreenCover(item: $playing, onDismiss: refresh) { launch in
                 LevelPlayView(level: launch.level) { playing = nil }
+                    .wideMargins()
             }
         }
     }

@@ -327,6 +327,7 @@ struct MedalsScreen: View {
                 .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Medals"))
         .navigationBarTitleDisplayMode(.inline)
@@ -343,6 +344,7 @@ struct StatisticsScreen: View {
                 .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Statistics"))
         .navigationBarTitleDisplayMode(.inline)
@@ -385,6 +387,7 @@ struct CustomizeScreen: View {
             .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Customize the app"))
         .navigationBarTitleDisplayMode(.inline)
@@ -490,6 +493,7 @@ struct DeleteAccountScreen: View {
             .padding(24)
         }
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Analytics.track("delete_account_opened", ["signed_in": hasAccount]) }
         .alert(hasAccount ? tr("Delete account") : tr("Delete my data"), isPresented: $confirming) {
@@ -818,6 +822,7 @@ struct IconScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("App icon"))
         .navigationBarTitleDisplayMode(.inline)
@@ -859,6 +864,7 @@ struct VoiceScreen: View {
                 .padding(20)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Voices"))
         .navigationBarTitleDisplayMode(.inline)
@@ -952,7 +958,9 @@ enum Notifications {
     /// chose, spread between the two hours they chose, each with a different
     /// word. Nothing happens without permission. iOS cannot draw a new word
     /// by itself, so only the next sixty are planned, and the plan is renewed
-    /// each time the app comes to the front.
+    /// each time the app comes to the front. The first days get all their words;
+    /// after that one a day, so a member who does not come back for a while
+    /// still hears from their words for weeks.
     static func scheduleWords() {
         let center = UNUserNotificationCenter.current()
         center.getNotificationSettings { settings in
@@ -984,7 +992,9 @@ enum Notifications {
     /// enough others. A member at the hardest level gets only rare words; one
     /// who did not take the test gets the refined and rare ones.
     static func notificationWords() -> [Word] {
-        let all = Catalog.all
+        // Words with an illustrated lesson, which a tap on the notification opens.
+        let told = Catalog.all.filter { LessonCatalog.word($0.text) != nil }
+        let all = told.count >= 60 ? told : Catalog.all
         let answers = UserStore.shared.state.onboarding
         let level = WordDifficulty.level == 0 ? 2 : WordDifficulty.level
         let chosen = Set((answers[FeedFilter.topicsAnswer] ?? []).compactMap { name in
@@ -1034,12 +1044,13 @@ enum Notifications {
         var requests: [UNNotificationRequest] = []
         // From yesterday: when the span crosses midnight, last night's words
         // still fall in the small hours of today.
-        for day in -1..<14 {
+        for day in -1..<wordLimit {
             guard requests.count < wordLimit,
                   let midnight = calendar.date(byAdding: .day, value: day, to: today) else { break }
             // Two words never share a minute, however short the span.
             var lastMinute = -1
-            for slot in 0..<perDay where requests.count < wordLimit {
+            let whole = day <= 1 || requests.count + perDay <= wordLimit / 2
+            for slot in 0..<(whole ? perDay : 1) where requests.count < wordLimit {
                 let minute = perDay == 1 ? start : start + (end - start) * slot / (perDay - 1)
                 guard minute != lastMinute else { continue }
                 lastMinute = minute
@@ -1119,6 +1130,7 @@ struct RemindersScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Notifications"))
         .navigationBarTitleDisplayMode(.inline)

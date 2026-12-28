@@ -17,9 +17,11 @@ struct DayWord: Decodable {
     let lemma: String
     let partOfSpeech: String
     let definition: String
+    /// Whether the word has an illustrated lesson (`content/mark_widget_lessons.py`).
+    var lesson: Bool?
 
     enum CodingKeys: String, CodingKey {
-        case lemma
+        case lemma, lesson
         case partOfSpeech = "part_of_speech"
         case definition
     }
@@ -94,7 +96,18 @@ enum WidgetCatalog {
                                         withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let words = try? JSONDecoder().decode([DayWord].self, from: data) else { return [] }
-        return words
+        // The word of the day always has a lesson, which a tap opens.
+        let told = words.filter { $0.lesson == true }
+        return told.isEmpty ? words : told
+    }
+
+    /// Twenty words further each day, or the next step that goes through the
+    /// whole list before a word comes back. As `Catalog.dayStep` in the app.
+    private static func step(through count: Int) -> Int {
+        func divisor(_ a: Int, _ b: Int) -> Int { b == 0 ? a : divisor(b, a % b) }
+        var step = 20
+        while divisor(step, count) != 1 { step += 1 }
+        return step
     }
 
     static let fallback = DayWord(lemma: "ephemeral", partOfSpeech: "adj.", definition: "Lasting for a very short time")
@@ -104,7 +117,7 @@ enum WidgetCatalog {
     static func word(on date: Date, among words: [DayWord]) -> DayWord {
         guard !words.isEmpty else { return fallback }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
-        return words[(day * 20) % words.count]
+        return words[(day * step(through: words.count)) % words.count]
     }
 
     /// The entries for some days, with the settings as they are now.
@@ -143,6 +156,15 @@ struct WordEntry: TimelineEntry {
 
     /// Arabic and Hebrew read from right to left.
     var isRightToLeft: Bool { language == "ar" || language == "he" }
+
+    /// What a tap opens: the lesson of the word shown (`WordLink` in the app).
+    var link: URL? {
+        var parts = URLComponents()
+        parts.scheme = "bovary"
+        parts.host = "word"
+        parts.queryItems = [URLQueryItem(name: "lemma", value: word.lemma), URLQueryItem(name: "language", value: language)]
+        return parts.url
+    }
 }
 
 struct WordProvider: TimelineProvider {
@@ -172,6 +194,7 @@ struct WordWidgetView: View {
 
     var body: some View {
         content
+            .widgetURL(entry.link)
             .environment(\.layoutDirection, entry.isRightToLeft ? .rightToLeft : .leftToRight)
             .environment(\.locale, Locale(identifier: entry.language))
             .containerBackground(for: .widget) {

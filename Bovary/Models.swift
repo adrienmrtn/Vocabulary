@@ -75,7 +75,7 @@ enum Catalog {
         while greatestCommonDivisor(step, count) != 1 {
             step += 1
         }
-        let start = (day * 20) % count
+        let start = (day * dayStep(through: count)) % count
         let chosen = (0..<min(20, count)).map { all[(start + $0 * step) % count] }
         todaysFeed = (key, chosen)
         return chosen
@@ -83,18 +83,34 @@ enum Catalog {
 
     /// The word of the day: one word for everyone, the same all day, which
     /// changes at local midnight. It is the word the widget shows: the widget
-    /// picks `words[(day * 20) % count]` from its copy of the bundled file
+    /// picks `words[(day * dayStep) % count]` from its copy of the bundled file
     /// (`WidgetCatalog.word(on:among:)`), so the pick is made here in the same
     /// list, the bundled one, and not in a downloaded catalogue whose length
     /// may differ. Keep both rules in step.
     static func wordOfTheDay(on date: Date = Date()) -> Word {
-        let lemmas = bundledLemmas()
+        let lemmas = dayLemmas()
         let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
-        if !lemmas.isEmpty, let found = Self.word(for: lemmas[(day * 20) % lemmas.count]) {
+        if !lemmas.isEmpty, let found = Self.word(for: lemmas[(day * dayStep(through: lemmas.count)) % lemmas.count]) {
             return found
         }
         let catalogue = all
-        return catalogue.isEmpty ? fallback : catalogue[(day * 20) % catalogue.count]
+        return catalogue.isEmpty ? fallback : catalogue[(day * dayStep(through: catalogue.count)) % catalogue.count]
+    }
+
+    /// Twenty words further each day, or the next step that goes through the
+    /// whole list before a word comes back.
+    static func dayStep(through count: Int) -> Int {
+        var step = 20
+        while greatestCommonDivisor(step, count) != 1 { step += 1 }
+        return step
+    }
+
+    /// The bundled words that have an illustrated lesson, the only ones that
+    /// become the word of the day; all of them in a language without lessons.
+    private static func dayLemmas() -> [String] {
+        let all = bundledLemmas()
+        let told = all.filter { LessonCatalog.word($0) != nil }
+        return told.isEmpty ? all : told
     }
 
     /// Whether this is today's word of the day.

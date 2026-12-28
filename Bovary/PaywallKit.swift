@@ -325,6 +325,7 @@ struct WelcomeDiscount<Last: View>: View {
         .padding(.bottom, 8)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color.bMint.ignoresSafeArea())
+        .wideMargins()
         .foregroundStyle(Color.ink)
         .overlay {
             if busy { ProgressView().controlSize(.large) }

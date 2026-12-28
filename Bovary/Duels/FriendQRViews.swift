@@ -123,6 +123,7 @@ struct MyFriendQRSheet: View {
         }
         .scrollIndicators(.hidden)
         .background(DS.canvas.ignoresSafeArea())
+        .wideMargins()
         .task(id: handle) {
             guard let handle, let url = DuelLinks.friendURL(for: handle) else {
                 qrImage = nil
@@ -236,6 +237,7 @@ struct FriendQRScannerSheet: View {
         }
         .scrollIndicators(.hidden)
         .background(DS.canvas.ignoresSafeArea())
+        .wideMargins()
         .task { await prepareCamera() }
     }
 
@@ -650,6 +652,7 @@ struct FriendLinkSheet: View {
         .padding(.bottom, 20)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(DS.canvas.ignoresSafeArea())
+        .wideMargins()
     }
 
     private func send() {

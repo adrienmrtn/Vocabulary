@@ -24,8 +24,9 @@ struct BovaryApp: App {
         WindowGroup {
             RootView()
                 .onOpenURL { url in
-                    // bovary-app.com/duel/… and /friend/… open the Duels tab.
-                    if !DuelLinkInbox.shared.take(url) {
+                    // The widget opens the lesson of its word; bovary-app.com/duel/… and
+                    // /friend/… open the Duels tab.
+                    if !WordLink.shared.take(url), !DuelLinkInbox.shared.take(url) {
                         MetaAds.open(url)
                     }
                 }
@@ -53,6 +54,7 @@ struct RootView: View {
                         hasOnboarded = true
                     }
                 }
+                .wideMargins(600)
                 .transition(.opacity)
             }
             if splash {
@@ -303,6 +305,10 @@ struct MainTabView: View {
         .onAppear {
             if let value = UserDefaults.standard.string(forKey: "screenshotTab"), let index = Int(value) { tab = index }
             if let screen = UserDefaults.standard.string(forKey: "screenshotScreen") { shot = screen }
+            // "-screenshotLink bovary://word?lemma=laconique": as a tap on the widget.
+            if let link = UserDefaults.standard.string(forKey: "screenshotLink").flatMap(URL.init(string:)) {
+                _ = WordLink.shared.take(link)
+            }
         }
         .sheet(item: Binding(get: { shot.map(ScreenshotScreen.init) }, set: { shot = $0?.id })) { screen in
             NavigationStack { screenshotScreen(screen.id) }
@@ -311,6 +317,7 @@ struct MainTabView: View {
         }
         .fullScreenCover(item: $league.outcome) { outcome in
             LeagueOutcomeView(outcome: outcome) { league.outcome = nil }
+                .wideMargins()
         }
         .onChange(of: tab, initial: true) { old, new in
             if old != new { Haptics.select() }
@@ -418,7 +425,9 @@ struct FloatingTabBar: View {
                 .accessibilityAddTraits(on ? [.isSelected, .isButton] : .isButton)
             }
         }
+        .frame(maxWidth: 680)
         .padding(.horizontal, 6)
+        .frame(maxWidth: .infinity)
         .background {
             GeometryReader { proxy in
                 Color.clear
@@ -432,7 +441,7 @@ struct FloatingTabBar: View {
                 .overlay(alignment: .top) {
                     Rectangle().fill(Color.line).frame(height: 1)
                 }
-                .ignoresSafeArea(edges: .bottom)
+                .ignoresSafeArea(edges: [.bottom, .horizontal])
         }
         .transition(.opacity)
     }

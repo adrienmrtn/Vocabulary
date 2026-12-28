@@ -1147,11 +1147,13 @@ struct LevelPathView: View {
             }
         }
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .navigationTitle("")
         .navigationBarTitleDisplayMode(.inline)
         .hidesFloatingTabBar()
         .fullScreenCover(item: $playing) { launch in
             LevelPlayView(level: launch.level) { playing = nil }
+                .wideMargins()
         }
         .trackScreen("level_path")
     }

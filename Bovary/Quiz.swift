@@ -341,6 +341,7 @@ struct OutOfLivesView: View {
             .padding(.bottom, 8)
         }
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .foregroundStyle(Color.ink)
         .sheet(item: $reading) { lesson in
             LessonView(lesson: lesson, onComplete: {

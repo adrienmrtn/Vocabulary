@@ -51,6 +51,7 @@ struct DuelLeagueRoadView: View {
         }
         .safeAreaInset(edge: .top, spacing: 0) { topBar }
         .background(DS.canvas.ignoresSafeArea())
+        .wideMargins()
         .fullScreenCover(item: $preview) { league in
             DuelLeaguePreview(
                 league: league,
@@ -58,6 +59,7 @@ struct DuelLeagueRoadView: View {
                 standing: league.position == currentPosition ? standing : nil
             )
             .bovaryColorScheme()
+            .wideMargins()
         }
     }
 

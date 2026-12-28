@@ -439,6 +439,7 @@ struct LeagueView: View {
             .padding(.bottom, 30)
         }
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("League"))
         .navigationBarTitleDisplayMode(.inline)
@@ -594,6 +595,7 @@ struct LeagueOutcomeView: View {
         .foregroundStyle(Color.ink)
         .padding(24)
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .onAppear {
             if promoted { Haptics.success() }
             withAnimation(.spring(response: 0.6, dampingFraction: 0.6).delay(0.15)) { shown = true }

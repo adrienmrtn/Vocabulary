@@ -68,6 +68,7 @@ struct OfferView: View {
         } message: {
             Text(tr(message ?? ""))
         }
+        .wideMargins(600)
         .task { await subscriptions.refresh() }
         .onAppear {
             shownAt = Date()

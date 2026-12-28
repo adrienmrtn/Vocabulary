@@ -133,6 +133,7 @@ struct ThemesScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Themes"))
         .navigationBarTitleDisplayMode(.inline)
@@ -249,6 +250,7 @@ struct ListScreen<Content: View>: View {
             }
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr(title))
         .navigationBarTitleDisplayMode(.inline)
@@ -322,6 +324,7 @@ struct HistoryScreen: View {
             }
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("History"))
         .navigationBarTitleDisplayMode(.inline)
@@ -573,6 +576,7 @@ struct SaveToCollectionSheet: View {
                 .padding(20)
             }
             .background(Color.cream)
+            .wideMargins()
             .navigationTitle(tr("Add to a collection"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -791,6 +795,7 @@ struct SettingsScreen: View {
         }
         .scrollDismissesKeyboard(.interactively)
         .background(Color.cream)
+        .wideMargins()
         .tint(Color.brandBlue)
         .tabBarClearance()
         .navigationTitle(tr("Settings"))

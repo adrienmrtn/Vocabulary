@@ -199,7 +199,7 @@ struct TopicsView: View {
                                     .foregroundStyle(Color.ink)
                                     .multilineTextAlignment(.leading)
                                     .lineLimit(2)
-                                    .minimumScaleFactor(0.85)
+                                    .minimumScaleFactor(0.7)
                                 Spacer(minLength: 0)
                             }
                             .padding(.leading, 8)
@@ -757,6 +757,7 @@ struct LockedTopicNotice: View {
         .padding(.horizontal, 32)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .sheet(isPresented: $showOffer) {
             OfferView(onContinue: { showOffer = false }, source: "locked_topic")
                 .presentationDetents([.large])
@@ -928,6 +929,7 @@ struct ReadArchiveScreen: View {
             .padding(.bottom, 24)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Already read"))
         .navigationBarTitleDisplayMode(.inline)

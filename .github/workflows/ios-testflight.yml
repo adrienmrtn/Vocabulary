@@ -13,8 +13,8 @@ on:
       runner:
         description: "Mac to build on; try the other one when none is free"
         type: choice
-        options: [macos-15, macos-26, macos-15-intel]
-        default: macos-15
+        options: [xcode-27, macos-26, macos-15, macos-15-intel]
+        default: xcode-27
 
 jobs:
   upload:
@@ -24,7 +24,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
-      # App Store Connect only takes builds made with the iOS 26 SDK or later.
+      # App Store Connect only takes builds made with the iOS 26 SDK or later, and only
+      # those made with Xcode 27.1 or later fill the inner screen of the iPhone Duo.
       - name: Newest Xcode
         run: |
           XCODE=$(ls -d /Applications/Xcode_2[6-9]*.app 2>/dev/null | sort -V | tail -1)

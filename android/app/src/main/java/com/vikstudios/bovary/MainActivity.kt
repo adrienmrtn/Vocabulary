@@ -32,6 +32,7 @@ import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.RootView
+import com.vikstudios.bovary.ui.WordLink
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -60,11 +61,13 @@ class MainActivity : ComponentActivity() {
         trackNotification(intent)
     }
 
-    /** Opened from a word or the trial reminder: the analytics say which. */
+    /** Opened from a word, whose lesson opens, or from the trial reminder: the analytics say which. */
     private fun trackNotification(intent: Intent?) {
         if (intent == null) return
         val id = intent.getStringExtra(Notifications.EXTRA_NOTIFICATION) ?: return
-        Analytics.notificationOpened(id, intent.getStringExtra(Notifications.EXTRA_LEMMA))
+        val lemma = intent.getStringExtra(Notifications.EXTRA_LEMMA)
+        Analytics.notificationOpened(id, lemma)
+        if (lemma != null) WordLink.open(lemma, intent.getStringExtra(Notifications.EXTRA_LANGUAGE))
         intent.removeExtra(Notifications.EXTRA_NOTIFICATION)
     }
 

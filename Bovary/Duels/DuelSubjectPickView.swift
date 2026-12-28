@@ -122,6 +122,7 @@ struct DuelSubjectPickView: View {
             .padding(.bottom, 24)
         }
         .background(DS.canvas.ignoresSafeArea())
+        .wideMargins()
     }
 
     private func card(_ topic: DuelTopic, wide: Bool) -> some View {

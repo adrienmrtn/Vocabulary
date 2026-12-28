@@ -578,6 +578,7 @@ struct LessonView: View {
             .overlay(alignment: .bottom) { footer }
         }
         .background(Color.white.ignoresSafeArea())
+        .wideMargins()
         .foregroundStyle(Color.ink)
         .overlay {
             if cheering {

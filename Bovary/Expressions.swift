@@ -321,6 +321,7 @@ struct ExpressionStoryView: View {
             }
         }
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .foregroundStyle(Color.ink)
         .glossaryNotes()
         .onChange(of: picked) { scroll.follow(item.story.count + 1) }
