@@ -1578,7 +1578,7 @@ index c6e0fe26..6254a114 100644
  
  /// The 3 products the paywalls show. They come from RevenueCat's current offering, so a price or free
 diff --git a/android/app/build.gradle.kts b/android/app/build.gradle.kts
-index 7e4a0cf4..cbf6e977 100644
+index 7e4a0cf4..c42d3d4a 100644
 --- a/android/app/build.gradle.kts
 +++ b/android/app/build.gradle.kts
 @@ -25,8 +25,8 @@ android {
@@ -1592,6 +1592,15 @@ index 7e4a0cf4..cbf6e977 100644
      }
  
      signingConfigs {
+@@ -78,6 +78,8 @@ android {
+         unitTests.isIncludeAndroidResources = true
+         unitTests.all {
+             it.maxHeapSize = "3g"
++            // The captures leave their pictures in memory: a new process every few classes.
++            it.setForkEvery(4)
+             it.systemProperty("artura.dark", (project.findProperty("artura.dark") ?: "false").toString())
+             it.systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2")
+         }
 diff --git a/android/app/src/main/AndroidManifest.xml b/android/app/src/main/AndroidManifest.xml
 index d9d590a4..f39185b9 100644
 --- a/android/app/src/main/AndroidManifest.xml
