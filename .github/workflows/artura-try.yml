@@ -110,13 +110,16 @@ jobs:
           ./gradlew :app:assembleDebug --console=plain -q 2>&1 | grep -v "^w:"; test ${PIPESTATUS[0]} = 0
       - id: tests
         run: |
-          cd artura/android; ./gradlew :app:testDebugUnitTest -Proborazzi.test.record=true --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
+          cd artura/android; ./gradlew :app:testDebugUnitTest ${{ contains(github.event.head_commit.message, '[quick]') && '--tests "*WideCaptures*"' || '' }} -Proborazzi.test.record=true --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
           python3 - <<'P'
           import glob,re
           t=f=0
           for x in glob.glob('app/build/test-results/testDebugUnitTest/*.xml'):
               m=re.search(r'tests="(\d+)" skipped="\d+" failures="(\d+)" errors="(\d+)"',open(x).read()); t+=int(m[1]); f+=int(m[2])+int(m[3])
           print('UNIT TESTS',t,'failed',f)
+          for x in glob.glob('app/build/test-results/testDebugUnitTest/*.xml'):
+              for m in re.findall(r'<failure message="([^"]{0,300})',open(x).read()): print('PROBE',m)
+              for m in re.findall(r'(?:Caused by|at com.vik).*',open(x).read())[:12]: print('PROBE',m[:200])
           P
           echo "result=$R" >> $GITHUB_OUTPUT
           which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
@@ -137,7 +140,7 @@ jobs:
           adb shell wm size 1600x2560; adb shell wm density 320; sleep 5; pages tablet
           adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es noSplash YES >/dev/null; sleep 11; shot tablet_hello
           adb shell wm size 2076x2152; adb shell wm density 420; sleep 5; pages fold
-          adb shell wm size 2560x1600; adb shell wm density 320; sleep 5; pages wide
+          adb shell wm size 2560x1600; adb shell wm density 320; sleep 5; pages side
           adb shell wm size reset; adb shell wm density reset; sleep 5; pages phone
           # The reminder, as its alarm sends it, then a tap with the app closed.
           adb root; sleep 3; adb shell pm grant $A android.permission.POST_NOTIFICATIONS; adb shell am kill $A; adb shell input keyevent HOME; sleep 2
@@ -148,7 +151,8 @@ jobs:
           adb logcat -d | grep -A15 "FATAL EXCEPTION" | head -60
           S
           sed -i 's/^          //' look.sh; which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
-      - uses: reactivecircus/android-emulator-runner@v2
+      - if: "!contains(github.event.head_commit.message, '[quick]')"
+        uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 36
           target: google_apis
@@ -162,3 +166,4 @@ jobs:
 # try 1798477623
 # try 1798479440
 # try 1798480621
+# try 1798481049
