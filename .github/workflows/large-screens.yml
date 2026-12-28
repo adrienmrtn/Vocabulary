@@ -19,6 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - {label: ipad, runner: xcode-27, xcode: Xcode_27.2.app}
           - {label: duo, runner: xcode-27, xcode: Xcode_27.2.app}
           - {label: se, runner: macos-15-intel, xcode: "Xcode_26*.app"}
     steps:
