@@ -109,6 +109,7 @@ jobs:
       - run: |
           set +e
           sudo xcode-select -s $(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -n 1); cd artura; B=com.vikstudios.artura
+          for k in 1 2 3 4 5; do xcodebuild -resolvePackageDependencies -project Artura.xcodeproj -scheme Artura -derivedDataPath build >/dev/null 2>&1 && break; sleep 10; done
           make() { xcodebuild -project Artura.xcodeproj -scheme Artura -destination 'generic/platform=iOS Simulator' -derivedDataPath build -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" | sort -u; }
           D=$(xcrun simctl list devices available | grep "iPhone Duo" | tail -1 | grep -oE "[0-9A-F-]{36}"); xcrun simctl boot $D
           try() { N=$1; shift; xcrun simctl terminate $D $B 2>/dev/null; O=$(xcrun simctl launch $D $B -demoProfile YES -noSplash YES "$@"); sleep 15; ps -o %cpu= -p ${O##* } | sed "s/^/PROBE $N cpu/"
@@ -130,6 +131,7 @@ jobs:
       - run: |
           set +e
           sudo xcode-select -s $(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -n 1); xcodebuild -version; cd artura; B=com.vikstudios.artura; git apply ../here/.github/artura-try.patch
+          for k in 1 2 3 4 5; do xcodebuild -resolvePackageDependencies -project Artura.xcodeproj -scheme Artura -derivedDataPath build >/dev/null 2>&1 && break; sleep 10; done
           xcodebuild -project Artura.xcodeproj -scheme Artura -destination 'generic/platform=iOS Simulator' -derivedDataPath build -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" | sort -u
           xcrun simctl list devices available | grep -q "iPhone SE" || xcrun simctl create "iPhone SE" com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation
           D=$(xcrun simctl list devices available | grep "iPhone SE" | tail -1 | grep -oE "[0-9A-F-]{36}"); xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null
@@ -258,3 +260,4 @@ jobs:
 # try 1798496698
 # try 1798498026
 # try 1798498469
+# try 1798499523
