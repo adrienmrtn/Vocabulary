@@ -10,9 +10,10 @@ import UIKit
 final class Backend {
     static let shared = Backend()
 
-    /// Whether the device holds changes the server has not received, and the
-    /// account the last successful push went to.
-    private static let unsavedKey = "syncUnsaved"
+    /// What device and server last agreed on, the server's copy as last read,
+    /// and the account both belong to: they tell a removal from an addition.
+    private static let sentKey = "syncSent"
+    private static let seenKey = "syncSeen"
     private static let savedUserKey = "syncSavedUser"
     /// Whether the session is an Apple or Google account, not an anonymous one.
     private static let accountKey = "signedInWithAccount"
@@ -33,8 +34,6 @@ final class Backend {
 
     private(set) var signedIn = false
     private var pending: Task<Void, Never>?
-    /// Counts the local changes, to tell whether one arrived during a push.
-    private var changes = 0
     private var appleSignIn: AppleSignIn?
     private var signingIn: Task<Void, Never>?
 
@@ -44,6 +43,9 @@ final class Backend {
     /// The generation whose server copy has been fetched and merged into the
     /// device. Nothing is pushed for a generation before that has happened.
     private var mergedGeneration = -1
+    /// When that copy was fetched. The app can stay open for days while the
+    /// member uses another device: an old copy is fetched again before a push.
+    private var mergedAt = Date.distantPast
 
     /// True once the member has signed in with Apple or Google.
     var hasAccount: Bool {
@@ -190,7 +192,7 @@ final class Backend {
         // anonymous account just left, which still owns their ids: with new
         // ids, this account can keep them too.
         await MainActor.run { UserStore.shared.renewIdentifiers() }
-        UserDefaults.standard.set(false, forKey: Self.unsavedKey)
+        forgetSync()
         UserDefaults.standard.set(true, forKey: Self.accountKey)
         // Purchases follow the account, from one device to the next.
         Subscriptions.shared.identify(as: accountUserID)
@@ -212,6 +214,7 @@ final class Backend {
         generation += 1
         try? await client.auth.signOut()
         signedIn = false
+        forgetSync()
         UserDefaults.standard.set(false, forKey: Self.accountKey)
         Subscriptions.shared.forget()
         await MainActor.run { UserStore.shared.renewIdentifiers() }
@@ -244,6 +247,7 @@ final class Backend {
             try? await client.auth.signOut()
             signedIn = false
         }
+        forgetSync()
         UserDefaults.standard.set(false, forKey: Self.accountKey)
         Subscriptions.shared.forget()
         Analytics.track("account_deleted", ["provider": provider])
@@ -286,8 +290,16 @@ final class Backend {
             let remote: UserState = try await client.rpc("get_user_state").execute().value
             // The account changed while the request was out: this copy is not the right one.
             guard current == generation else { return false }
-            await MainActor.run { _ = UserStore.shared.merge(remote) }
+            let user = client.auth.currentSession?.user.id.uuidString
+            let known = user != nil && user == UserDefaults.standard.string(forKey: Self.savedUserKey)
+            let sent = known ? saved(Self.sentKey) : nil, seen = known ? saved(Self.seenKey) : nil
+            await MainActor.run { _ = UserStore.shared.merge(remote, sent: sent, seen: seen) }
+            // The device now holds all of the server's copy, but for what it removed.
+            save(remote, Self.sentKey)
+            save(remote, Self.seenKey)
+            UserDefaults.standard.set(user, forKey: Self.savedUserKey)
             mergedGeneration = current
+            mergedAt = Date()
             return current == generation
         } catch {
             // Offline or refused: the next sync tries again, and nothing is pushed meanwhile.
@@ -295,35 +307,39 @@ final class Backend {
         }
     }
 
+    private func saved(_ key: String) -> UserState? {
+        UserDefaults.standard.data(forKey: key).flatMap { try? JSONDecoder().decode(UserState.self, from: $0) }
+    }
+
+    private func save(_ state: UserState, _ key: String) {
+        UserDefaults.standard.set(try? JSONEncoder().encode(state), forKey: key)
+    }
+
+    /// Another account from here on: what was agreed with the last one means nothing to it.
+    private func forgetSync() {
+        for key in [Self.sentKey, Self.seenKey, Self.savedUserKey] {
+            UserDefaults.standard.removeObject(forKey: key)
+        }
+    }
+
     /// Everything a sync needs, in order: an account (retried here when the
     /// anonymous sign-in failed at launch), the merge with the server's copy
-    /// if it has not happened yet for this account, then the push.
+    /// if it has not happened lately for this account, then the push. The push
+    /// replaces the server's copy, so it must never leave without that merge:
+    /// it would erase what the member did on another device.
     private func sync() async {
         if !signedIn {
             await signIn()
         }
         guard signedIn else { return }
-        if mergedGeneration != generation {
-            // Changes made here that never reached the server (offline, or the
-            // app closed too soon) are the latest word for this same account:
-            // they are pushed as they are. Merging first would bring back what
-            // the member has just removed.
-            let user = client.auth.currentSession?.user.id.uuidString
-            let defaults = UserDefaults.standard
-            if defaults.bool(forKey: Self.unsavedKey), user != nil,
-               user == defaults.string(forKey: Self.savedUserKey) {
-                mergedGeneration = generation
-            } else {
-                guard await mergeRemote() else { return }
-            }
+        if mergedGeneration != generation || abs(mergedAt.timeIntervalSinceNow) > 300 {
+            guard await mergeRemote() else { return }
         }
         await push()
     }
 
     /// Called after every local change. Waits two seconds so a burst of changes is one request.
     func scheduleSync() {
-        UserDefaults.standard.set(true, forKey: Self.unsavedKey)
-        changes += 1
         pending?.cancel()
         pending = Task {
             try? await Task.sleep(nanoseconds: 2_000_000_000)
@@ -335,17 +351,13 @@ final class Backend {
     private func push() async {
         let current = generation
         guard signedIn, mergedGeneration == current else { return }
-        let sent = changes
         let snapshot = await MainActor.run { UserStore.shared.snapshot() }
         // Signed out or erased meanwhile: this copy must not reach the next account.
         guard current == generation else { return }
         do {
             try await client.rpc("sync_user_state", params: SyncParameters(state: snapshot)).execute()
-            // Nothing changed while the request was out: the server has it all.
-            if current == generation, sent == changes {
-                UserDefaults.standard.set(false, forKey: Self.unsavedKey)
-            }
-            UserDefaults.standard.set(client.auth.currentSession?.user.id.uuidString, forKey: Self.savedUserKey)
+            guard current == generation else { return }
+            save(snapshot, Self.sentKey)
         } catch {
             // Kept locally; the next change retries.
         }
