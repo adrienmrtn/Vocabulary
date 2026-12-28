@@ -1,7 +1,6 @@
 package com.vikstudios.bovary.ui.profile
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -21,6 +20,7 @@ import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.ChoicePill
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.widePadding
 
 /** The languages, as the picker of Settings lists them. Choosing one switches the app at once. */
 @Composable
@@ -28,7 +28,7 @@ fun LanguageScreen() {
     val current = Translations.language
     val list = rememberLazyListState(maxOf(AppLanguage.entries.indexOf(current) - 3, 0))
     ScreenFrame("Language") {
-        LazyColumn(Modifier.fillMaxSize(), state = list, contentPadding = PaddingValues(20.dp),
+        LazyColumn(Modifier.fillMaxSize(), state = list, contentPadding = widePadding(top = 20.dp, bottom = 20.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)) {
             itemsIndexed(AppLanguage.entries) { _, language ->
                 val on = language == current

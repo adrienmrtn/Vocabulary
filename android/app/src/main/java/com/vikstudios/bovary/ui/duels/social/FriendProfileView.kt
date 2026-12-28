@@ -58,6 +58,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.relative
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.DSSecondaryButton
@@ -115,7 +116,7 @@ fun FriendProfileView(userId: String, handle: String) {
     }
 
     ScreenFrame(atHandle(profile?.handle ?: handle)) {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 8.dp, bottom = 28.dp)) {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(horizontal = 20.dp).padding(top = 8.dp, bottom = 28.dp)) {
             val friend = profile
             if (friend != null) FriendPage(friend)
             else if (refusal == null) {

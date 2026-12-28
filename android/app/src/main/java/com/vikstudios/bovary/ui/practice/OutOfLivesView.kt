@@ -46,6 +46,7 @@ import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.delay
@@ -76,7 +77,7 @@ fun OutOfLivesView(
         Lives.gain(1, "lesson")
     }
 
-    Column(Modifier.fillMaxSize().background(Palette.cream)) {
+    Column(Modifier.fillMaxSize().background(Palette.cream).wideMargins()) {
         Box(Modifier.fillMaxWidth().padding(horizontal = 8.dp)) {
             Box(Modifier.align(Alignment.CenterEnd)) { CloseCross(onClose) }
         }

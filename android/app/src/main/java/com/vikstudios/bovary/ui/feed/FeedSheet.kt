@@ -69,6 +69,7 @@ import com.vikstudios.bovary.ui.components.LinkRow
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import kotlin.math.min
 
@@ -101,7 +102,7 @@ fun filterIcon(name: String): ImageVector = when (name) {
 fun FeedSheet() {
     ScreenFrame("Your feed", showBack = false, actions = { ToolbarButton("Done") { Nav.dismiss(Sheet.FeedOptions) } }) {
         Column(
-            Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+            Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins()
                 .padding(horizontal = 20.dp).padding(top = 12.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(22.dp),
         ) {

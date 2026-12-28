@@ -60,6 +60,7 @@ import com.vikstudios.bovary.data.duels.DuelLeague
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.arcBottom
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.onboarding.findActivity
 import kotlin.math.max
 
@@ -159,7 +160,7 @@ fun DuelLeagueBackdrop(league: DuelLeague?, modifier: Modifier = Modifier) {
 @Composable
 fun BoxScope.DuelLeagueWords(modifier: Modifier = Modifier, spacing: Dp = 10.dp, content: @Composable ColumnScope.() -> Unit) {
     Box(modifier.align(Alignment.BottomCenter).fillMaxWidth().fillMaxHeight(0.47f), Alignment.BottomCenter) {
-        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(24.dp), Arrangement.spacedBy(spacing),
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).wideMargins().padding(24.dp), Arrangement.spacedBy(spacing),
             Alignment.CenterHorizontally, content)
     }
 }
@@ -195,7 +196,7 @@ fun DuelFacingPage(
                 drawCircle(Palette.cloud, 60.dp.toPx(), Offset(size.width - 14.dp.toPx(), edge))
             }
         })
-        Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+        Column(Modifier.fillMaxSize().wideMargins(), horizontalAlignment = Alignment.CenterHorizontally) {
             header()
             BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
                 val viewport = maxHeight

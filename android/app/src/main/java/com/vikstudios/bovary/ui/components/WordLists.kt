@@ -7,7 +7,6 @@ import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -143,7 +142,7 @@ fun ListBody(title: String, isEmpty: Boolean, emptyMessage: String, content: Laz
         Text(tr(emptyMessage), style = serif(20, bold = false), color = Palette.muted, textAlign = TextAlign.Center,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 32.dp).padding(top = 120.dp))
     } else {
-        LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
+        LazyColumn(Modifier.fillMaxSize(), contentPadding = widePadding(top = 16.dp, bottom = 16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp), content = content)
     }
 }

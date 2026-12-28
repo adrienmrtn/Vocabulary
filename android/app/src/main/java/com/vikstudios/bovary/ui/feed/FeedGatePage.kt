@@ -51,6 +51,7 @@ import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.delay
@@ -58,7 +59,7 @@ import kotlinx.coroutines.delay
 /** The page after the fifteenth of the day for a free member: the feed stops here until Premium, or until midnight. */
 @Composable
 internal fun FeedGatePage(theme: AppTheme) {
-    FitColumn(Modifier.fillMaxSize().padding(horizontal = 28.dp)) {
+    FitColumn(Modifier.fillMaxSize().wideMargins().padding(horizontal = 28.dp)) {
         FeedSpacer(feedTopRoom())
         Image(painterResource(EmmaPose.THINK.image), contentDescription = null, modifier = Modifier.height(190.dp))
         Text(tr(DailyLimit.FEED.pitch), style = serif(32).copy(lineHeight = 39.sp), color = theme.text,

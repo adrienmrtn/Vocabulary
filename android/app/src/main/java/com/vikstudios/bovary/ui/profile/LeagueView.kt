@@ -60,6 +60,7 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 
@@ -74,7 +75,7 @@ fun LeagueView() {
     }
     val current = League.tier
     ScreenFrame("League") {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 8.dp, bottom = 30.dp),
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(horizontal = 20.dp).padding(top = 8.dp, bottom = 30.dp),
             Arrangement.spacedBy(18.dp), Alignment.CenterHorizontally) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 TierEmblem(current, 120.dp, Modifier.graphicsLayer {

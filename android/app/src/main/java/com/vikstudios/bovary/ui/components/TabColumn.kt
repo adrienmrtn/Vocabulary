@@ -27,7 +27,7 @@ fun TabColumn(content: @Composable ColumnScope.() -> Unit) {
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         Column(
             // No status bar inset here: the header's sky runs under it.
-            Modifier.fillMaxSize().imePadding().verticalScroll(scroll)
+            Modifier.fillMaxSize().imePadding().verticalScroll(scroll).wideMargins()
                 .padding(horizontal = 20.dp).padding(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
             content = content,

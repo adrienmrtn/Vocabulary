@@ -59,6 +59,7 @@ import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.tracked
@@ -72,7 +73,7 @@ fun ThemesScreen() {
         Analytics.screen("themes")
     }
     ScreenFrame("Themes") {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Text(tr("The theme colours the Words tab."), style = sans(15), color = Palette.muted)
             ThemeGrid()

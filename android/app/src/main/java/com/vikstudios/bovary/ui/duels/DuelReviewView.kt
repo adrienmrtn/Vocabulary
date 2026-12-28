@@ -6,7 +6,6 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -47,6 +46,8 @@ import com.vikstudios.bovary.data.duels.DuelReviewEntry
 import com.vikstudios.bovary.data.duels.DuelReviewStore
 import com.vikstudios.bovary.data.duels.DuelService
 import com.vikstudios.bovary.data.duels.duelText
+import com.vikstudios.bovary.ui.components.wideMargins
+import com.vikstudios.bovary.ui.components.widePadding
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelAvatar
 import com.vikstudios.bovary.ui.duels.kit.RoundIconButton
@@ -84,13 +85,13 @@ fun DuelReviewView(
     // From the history, a page opened over this one closes first: the system back is the sheet's own.
     if (!showsAdvice) BackHandler(onBack = onClose)
     Column(Modifier.fillMaxSize().background(DS.canvas)) {
-        Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 10.dp), Arrangement.spacedBy(12.dp),
+        Row(Modifier.fillMaxWidth().wideMargins().padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 10.dp), Arrangement.spacedBy(12.dp),
             Alignment.CenterVertically) {
             Text(duelText("duel.review.open"), style = slab(20), color = DS.ink, maxLines = 2, overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f).semantics { heading() })
             RoundIconButton(Icons.Filled.Close, duelText("duel.result.done"), onClick = onClose)
         }
-        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 28.dp),
+        LazyColumn(Modifier.weight(1f), contentPadding = widePadding(top = 8.dp, bottom = 28.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)) {
             if (showsAdvice) item { DuelAdviceCard(remember(entries) { DuelAdvice(entries) }, "history", limit = 6) }
             items(entries, key = { it.index }) { ReviewCard(it, questionCount, player, opponent) }

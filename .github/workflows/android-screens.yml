@@ -1,0 +1,67 @@
+name: Android on every screen
+
+# Builds the Android app, runs its unit tests, then shows it on a phone, a tablet and an open foldable,
+# with a tap on a word notification. The pictures are printed, small, in the log. Runs when this file changes, or by hand.
+on:
+  push:
+    branches: ["claude/modest-meitner-6ipcrt"]
+    paths: [".github/workflows/android-screens.yml"]
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 21}
+      - run: |
+          M="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)"; yes | "$M" --licenses > /dev/null || true
+          "$M" "platforms;android-37.2" "build-tools;37.0.0" > /dev/null
+          cd android && ./gradlew :app:testDebugUnitTest --console=plain
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        size: [phone, tablet, fold, wide]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 21}
+      - run: |
+          M="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)"; yes | "$M" --licenses > /dev/null || true
+          "$M" "platforms;android-37.2" "platforms;android-36" "build-tools;37.0.0" > /dev/null
+          cd android && ./gradlew :app:assembleDebug --console=plain -q; find . -name "*debug*.apk"
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          cat > look.sh <<'S'
+          A=com.vikstudios.bovary; adb install -r $(find android -name "*debug*.apk" | grep -v androidTest | head -1)
+          adb shell settings put global window_animation_scale 0
+          shot() { adb exec-out screencap -p > s.png; convert s.png -resize 900x900 -quality 55 $1.jpg; adb shell pidof $A >/dev/null || echo "DEAD $1"; echo "SHOT-BEGIN $1.jpg"; base64 -w 4000 $1.jpg; echo; echo "SHOT-END"; }
+          prefs() { printf '%s' "<?xml version='1.0' encoding='utf-8' standalone='yes' ?><map><boolean name=\"hasOnboarded\" value=\"true\" /><string name=\"appLanguage\">fr</string><int name=\"selectedTab\" value=\"$1\" /></map>" > p.xml
+            adb push p.xml /data/local/tmp/p.xml >/dev/null; adb shell "run-as $A mkdir -p shared_prefs; run-as $A cp /data/local/tmp/p.xml shared_prefs/bovary.xml"; }
+          adb shell am start -W -n $A/.MainActivity --ez noAnalytics true >/dev/null; sleep 40
+          case $1 in tablet) adb shell wm size 1600x2560; adb shell wm density 320;; fold) adb shell wm size 2076x2152; adb shell wm density 420;;
+            wide) adb shell wm size 2560x1600; adb shell wm density 320;; esac; sleep 5
+          for T in 0 1 2 3 4; do adb shell am force-stop $A; prefs $T; adb shell am start -W -n $A/.MainActivity >/dev/null; sleep 14; shot $1_$T; done
+          adb shell am force-stop $A; prefs 1; adb shell am start -W -n $A/.MainActivity --es notification word-0-0 --es lemma prolixe --es language fr >/dev/null; sleep 14; shot $1_notification
+          adb shell am start -n $A/.MainActivity --es notification word-0-1 --es lemma exhaustif --es language fr >/dev/null; sleep 6; shot $1_another
+          adb shell input keyevent 4; sleep 3; shot $1_back
+          adb shell am force-stop $A; adb shell pm clear $A >/dev/null; adb shell am start -W -n $A/.MainActivity >/dev/null; sleep 16; shot $1_onboarding
+          adb logcat -d | grep -A15 "FATAL EXCEPTION" | head -60
+          S
+          sed -i 's/^          //' look.sh; which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash look.sh ${{ matrix.size }}

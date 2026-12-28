@@ -357,7 +357,8 @@ fun ScreenHeader(
     eyebrow: String? = remember { todayLine() },
     trailing: @Composable () -> Unit = {},
 ) {
-    val bleed = 20.dp
+    // The page keeps to a column on a wide screen: the sky goes on to the edges.
+    val bleed = 20.dp + pageMargin()
     Box(
         Modifier
             .fillMaxWidth()
@@ -370,7 +371,7 @@ fun ScreenHeader(
             }
             .skyBackdrop(),
     ) {
-        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 20.dp, end = 20.dp, top = 14.dp, bottom = 62.dp),
+        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = bleed, end = bleed, top = 14.dp, bottom = 62.dp),
             verticalAlignment = Alignment.Bottom) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 if (eyebrow != null) {

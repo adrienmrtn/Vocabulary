@@ -56,6 +56,7 @@ import com.vikstudios.bovary.ui.components.LockedTopicNotice
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -111,7 +112,7 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         else -> GamePage.PLAY
     }
     val top = if (LocalInSheet.current) Modifier else Modifier.statusBarsPadding()
-    Crossfade(page, Modifier.fillMaxSize().background(Palette.cream).then(top), tween(300), label = "game") { shown ->
+    Crossfade(page, Modifier.fillMaxSize().background(Palette.cream).wideMargins().then(top), tween(300), label = "game") { shown ->
         when (shown) {
             GamePage.WAITING -> {}
             GamePage.EMPTY -> EmptyGame(session.mode)

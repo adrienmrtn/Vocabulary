@@ -27,6 +27,7 @@ import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Sheet
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCheckBadge
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
@@ -46,7 +47,7 @@ fun FriendLinkSheet(handle: String) {
     var sending by remember { mutableStateOf(false) }
     var feedback by remember { mutableStateOf<RequestFeedback?>(null) }
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 20.dp),
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(horizontal = 24.dp, vertical = 20.dp),
         Arrangement.spacedBy(14.dp), Alignment.CenterHorizontally) {
         FriendAvatar(null, handle, 72.dp, Modifier.padding(top = 10.dp).dsPopIn(0.1f))
         Text(duelText("profile.friendLink.title", handle), style = slab(20, FontWeight.SemiBold), color = DS.ink,

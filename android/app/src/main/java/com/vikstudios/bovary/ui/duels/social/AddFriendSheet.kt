@@ -30,6 +30,7 @@ import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Sheet
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCheckBadge
 import com.vikstudios.bovary.ui.duels.kit.DSOptionState
@@ -68,7 +69,7 @@ fun AddFriendSheet() {
         }
     }
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(18.dp)) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(20.dp), Arrangement.spacedBy(18.dp)) {
         SheetHeader(duelText("friends.add.title"))
         Text(duelText("friends.add.requestSubtitle"), style = sans(15), color = DS.inkSecondary)
         val state = when (feedback?.success) {

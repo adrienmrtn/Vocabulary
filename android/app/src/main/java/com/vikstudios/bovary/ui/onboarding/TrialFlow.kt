@@ -91,6 +91,7 @@ import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.pop
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.onboarding.kit.Mascot
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -139,7 +140,7 @@ internal fun TrialFlow(onFinish: () -> Unit) {
         go(TrialStage.entries[stage.ordinal - 1])
     }
     val density = LocalDensity.current
-    AnimatedContent(stage, Modifier.fillMaxSize().background(Palette.cream), transitionSpec = {
+    AnimatedContent(stage, Modifier.fillMaxSize().background(Palette.cream).wideMargins(600.dp), transitionSpec = {
         val into = with(density) { 48.dp.roundToPx() } * (if (forward) 1 else -1)
         val away = with(density) { 32.dp.roundToPx() } * (if (forward) -1 else 1)
         (fadeIn(tween(380, delayMillis = 100)) + slideInHorizontally(spring(dampingRatio = 0.9f, stiffness = 220f)) { into })

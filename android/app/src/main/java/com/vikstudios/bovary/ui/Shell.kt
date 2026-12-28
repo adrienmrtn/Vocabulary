@@ -39,6 +39,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -94,8 +95,11 @@ import com.vikstudios.bovary.data.duels.DuelLinkInbox
 import com.vikstudios.bovary.data.duels.DuelLiveService
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.components.FitText
+import com.vikstudios.bovary.ui.components.LocalPanelWidth
 import com.vikstudios.bovary.ui.components.MedalBannerHost
+import com.vikstudios.bovary.ui.components.PageWidth
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.social.DuelInviteBannerHost
 import com.vikstudios.bovary.ui.feed.FeedBars
 import com.vikstudios.bovary.ui.onboarding.findActivity
@@ -242,7 +246,7 @@ fun MainTabs() {
 private fun FloatingTabBar(selection: Int, onSelect: (Int) -> Unit) {
     Column(Modifier.fillMaxWidth().background(Color.White)) {
         Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
-        Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 6.dp)) {
+        Row(Modifier.fillMaxWidth().navigationBarsPadding().wideMargins().padding(horizontal = 6.dp)) {
             tabs.forEachIndexed { index, item ->
                 val on = index == selection
                 val tint by animateColorAsState(if (on) Palette.ink else Color(0xFF6B6661), tween(250), label = "tint")
@@ -288,7 +292,7 @@ private fun SheetPanel(entry: Nav.SheetEntry) {
                 Nav.sheets.remove(entry)
             })
         // Never under the status bar, whatever the screen's height.
-        AnimatedVisibility(appear, Modifier.align(Alignment.BottomCenter).statusBarsPadding().padding(top = 8.dp),
+        AnimatedVisibility(appear, Modifier.align(Alignment.BottomCenter).statusBarsPadding().padding(top = 8.dp).widthIn(max = PageWidth),
             enter = slideInVertically(tween(320)) { it }, exit = fadeOut()) {
             val shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
             Column(
@@ -317,7 +321,7 @@ private fun SheetPanel(entry: Nav.SheetEntry) {
                     Box(Modifier.size(36.dp, 5.dp).clip(CircleShape).background(Palette.line))
                 }
                 Box(Modifier.weight(1f, fill = !entry.sheet.compact).fillMaxWidth()) {
-                    CompositionLocalProvider(LocalInSheet provides true) {
+                    CompositionLocalProvider(LocalInSheet provides true, LocalPanelWidth provides PageWidth) {
                         val screen = entry.stack.lastOrNull()
                         if (screen != null) ScreenContent(screen) else SheetContent(entry.sheet)
                     }

@@ -85,6 +85,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.SPLASH_MILLIS
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.lessons.LessonPictures
 import com.vikstudios.bovary.ui.onboarding.kit.OnboardingProgress
 import com.vikstudios.bovary.ui.onboarding.kit.StoryPage
@@ -358,7 +359,7 @@ fun OnboardingView(onFinish: () -> Unit) {
                     // The trial draws from edge to edge, and keeps the room of the system bars itself.
                     val room = if (step == OnboardingStep.Trial) Modifier
                         else Modifier.navigationBarsPadding().padding(top = status + barHeight)
-                    Box(Modifier.fillMaxSize().then(room)) {
+                    Box(Modifier.fillMaxSize().wideMargins(600.dp).then(room)) {
                         Page(step, shown, { next() }, { trialDone() }, onLoggedIn = { returning ->
                             session.loggingIn = false
                             // An account that went through the onboarding before goes
@@ -379,7 +380,7 @@ fun OnboardingView(onFinish: () -> Unit) {
             if (!isTrial) {
                 // The bar keeps its place on every page, so the pages under it never jump.
                 Row(
-                    Modifier.statusBarsPadding().fillMaxWidth().height(barHeight)
+                    Modifier.statusBarsPadding().fillMaxWidth().wideMargins(600.dp).height(barHeight)
                         .padding(start = OnboardingLayout.side - 14.dp, end = OnboardingLayout.side)
                         .graphicsLayer { alpha = if (showsBar) 1f else 0f }
                         .then(if (showsBar) Modifier else Modifier.clearAndSetSemantics {}),
