@@ -117,6 +117,29 @@ jobs:
           make; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D $APP; try warm; try before
           git apply ../here/.github/artura-try.patch; make; xcrun simctl install $D $APP; try warm2; try after; sample ${O##* } 3 -file s.txt >/dev/null 2>&1; sed -n '/Call graph/,/Total number/p' s.txt | cut -c1-230 | head -260 | sed 's/^/STACK /'
           for F in noTop noSide noPage noDrift noHint noArt; do try $F -$F YES; done
+  hang2:
+    if: contains(github.event.head_commit.message, '[hangtwo]')
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: here}
+      - uses: actions/checkout@v4
+        with: {repository: adrienmrtn/artura, ref: main, path: artura}
+      - run: |
+          set +e
+          sudo xcode-select -s $(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -n 1); xcodebuild -version; cd artura; B=com.vikstudios.artura; git apply ../here/.github/artura-try.patch
+          xcodebuild -project Artura.xcodeproj -scheme Artura -destination 'generic/platform=iOS Simulator' -derivedDataPath build -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" | sort -u
+          xcrun simctl list devices available | grep -q "iPhone SE" || xcrun simctl create "iPhone SE" com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation
+          D=$(xcrun simctl list devices available | grep "iPhone SE" | tail -1 | grep -oE "[0-9A-F-]{36}"); xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null
+          try() { N=$1; shift; xcrun simctl terminate $D $B 2>/dev/null; O=$(xcrun simctl launch $D $B -noSplash YES "$@"); sleep 20; ps -o %cpu= -p ${O##* } | sed "s/^/PROBE $N cpu/"
+            xcrun simctl io $D screenshot $N.png >/dev/null 2>&1; sips -Z 900 -s format jpeg -s formatOptions 55 $N.png --out $N.jpg >/dev/null; echo "SHOT-BEGIN $N.jpg"; base64 -i $N.jpg | fold -w 4000; echo "SHOT-END"; }
+          stack() { sample ${O##* } 3 -file s.txt >/dev/null 2>&1; sed -n '/Call graph/,/Total number/p' s.txt | cut -c1-260 | head -220 | sed "s/^/STACK $1 /"; }
+          xcrun simctl install $D build/Build/Products/Debug-iphonesimulator/Artura.app
+          X="-onbName Max -onbStep trial -onbPreviewOffer YES -onbExitOffer YES"; BIG="-UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibility"
+          try warm; try side0 -demoProfile YES; try side -demoProfile YES -fakeSide YES; stack side
+          try exitL $X ${BIG}L; stack exitL; try exitM $X ${BIG}M; try exitXL $X ${BIG}XL; try exitXXL $X -UIPreferredContentSizeCategoryName UICTContentSizeCategoryXXL
+          for F in noTop noSide noPage noDrift noHint noArt; do try $F -demoProfile YES -fakeSide YES -$F YES; done
   oldxcode:
     if: contains(github.event.head_commit.message, '[oldxcode]')
     runs-on: macos-15-intel
@@ -230,3 +253,4 @@ jobs:
 # try 1798495374
 # try 1798495399
 # try 1798495532
+# try 1798496698
