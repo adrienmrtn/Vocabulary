@@ -1,0 +1,163 @@
+name: Artura try
+
+# Temporary: builds Artura's main with the patch next to this file, and takes pictures, before the change goes there.
+on:
+  push:
+    branches: ["claude/modest-meitner-6ipcrt"]
+    paths: [".github/workflows/artura-try.yml"]
+permissions: {contents: read}
+jobs:
+  ios:
+    if: contains(github.event.head_commit.message, '[ios]')
+    runs-on: xcode-27
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: here}
+      - uses: actions/checkout@v4
+        with: {repository: adrienmrtn/artura, ref: main, path: artura}
+      - run: |
+          set -o pipefail
+          sudo xcode-select -s /Applications/Xcode_27.2.app
+          cd artura; git apply ../here/.github/artura-try.patch
+          cp ../here/.github/artura-plan-check.swift main.swift; swiftc main.swift Artura/Services/ReminderPlan.swift -o ../plancheck && ../plancheck; rm main.swift
+          xcodebuild -project Artura.xcodeproj -scheme Artura -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "Artura/.*(error|warning):|error:|BUILD (SUCCEEDED|FAILED)" | sort -u
+      - run: |
+          set +e
+          cd artura; APP=$(find build/Build/Products -maxdepth 2 -name Artura.app | head -1); B=com.vikstudios.artura
+          pick() { xcrun simctl list devices available | grep "$1" | tail -1 | grep -oE "[0-9A-F-]{36}"; }
+          raw() { # name, args
+            N=$1; shift; xcrun simctl terminate $D $B 2>/dev/null; O=$(xcrun simctl launch $D $B "$@"); sleep 9
+            kill -0 ${O##* } 2>/dev/null || echo "DEAD $N"
+            xcrun simctl io $D screenshot $PANE $N.png >/dev/null 2>&1; sips -Z 900 -s format jpeg -s formatOptions 55 $N.png --out $N.jpg >/dev/null
+            echo "SHOT-BEGIN $N.jpg"; base64 -i $N.jpg | fold -w 4000; echo "SHOT-END"; }
+          one() { N=$1; shift; raw $N -demoProfile YES -noSplash YES "$@"; }
+          all() { one $1_home; one $1_explore -appTab explore; one $1_games -appTab games; one $1_review -appTab review; one $1_profile -appTab profile
+            one $1_lesson -openArtwork perle; one $1_plans -paywall plans; one $1_quizwall -paywall quiz; one $1_session -reviewSession YES; raw $1_hello -noSplash YES; }
+          up() { D=$(pick "$1"); echo "$1 $D"; xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D "$APP"; one warm; }
+          xcrun simctl list devices available | grep -E "iPhone|iPad"
+          PANE=""; up "iPad Pro 11"; all ipad; xcrun simctl shutdown $D
+          PANE=""; up "$(xcrun simctl list devices available | grep -oE 'iPhone 1[78][^(]*' | grep -v Duo | tail -1 | sed 's/ *$//')"; all phone; PHONE=$D
+          PANE="--display=1"; up "iPhone Duo"; all duo
+          open -a /Applications/Xcode_27.2.app/Contents/Applications/DeviceHub.app; sleep 40
+          cat > click.swift <<'S'
+          import CoreGraphics
+          import Foundation
+          let k = CGDisplayBounds(CGMainDisplayID()).width / 1400, p = CGPoint(x: 1016 * k, y: 928 * k)
+          for t in [CGEventType.mouseMoved, .leftMouseDown, .leftMouseUp] {
+            CGEvent(mouseEventSource: nil, mouseType: t, mouseCursorPosition: p, mouseButton: .left)?.post(tap: .cghidEventTap); usleep(200000)
+          }
+          S
+          swiftc click.swift -o click; ./click; sleep 8; PANE="--display=3"; all duoopen; xcrun simctl shutdown $D
+          echo "PHONE=$PHONE" >> $GITHUB_ENV; echo "APP=$PWD/$APP" >> $GITHUB_ENV
+      - name: Reminder, tapped with the app closed; iPad on its side
+        run: |
+          set +e
+          which xcodegen || brew install xcodegen >/dev/null; mkdir probe; cd probe; cp ../here/.github/artura-probe.swift Probe.swift
+          printf '%s\n' 'name: Probe' 'options: {deploymentTarget: {iOS: "17.0"}}' 'targets:' '  Probe:' '    type: bundle.ui-testing' '    platform: iOS' '    sources: [Probe.swift]' '    settings: {GENERATE_INFOPLIST_FILE: YES, PRODUCT_BUNDLE_IDENTIFIER: test.probe, TEST_TARGET_NAME: ""}' 'schemes:' '  Probe: {build: {targets: {Probe: all}}, test: {targets: [Probe]}}' > project.yml
+          xcodegen
+          pics() { rm -rf out; xcrun xcresulttool export attachments --path $1.xcresult --output-path out; python3 - <<'P'
+          import json,subprocess
+          for t in json.load(open('out/manifest.json')):
+              for a in t['attachments']:
+                  n=a['suggestedHumanReadableName'].split('_')[0]; f='out/'+a['exportedFileName']
+                  if not f.endswith(('png','jpg','jpeg','heic')): continue
+                  subprocess.run(['sips','-Z','900','-s','format','jpeg','-s','formatOptions','55',f,'--out','x.jpg'],stdout=subprocess.DEVNULL)
+                  print('SHOT-BEGIN',n+'.jpg'); print(subprocess.run('base64 -i x.jpg | fold -w 4000',shell=True,capture_output=True,text=True).stdout.strip()); print('SHOT-END',flush=True)
+          P
+          }
+          xcrun simctl bootstatus $PHONE -b >/dev/null
+          (for i in $(seq 60); do sleep 8; xcrun simctl push $PHONE com.vikstudios.artura - <<<'{"aps":{"alert":{"title":"probe","body":"probe"}},"artwork":"perle"}' >/dev/null 2>&1; done) & 
+          xcodebuild -project Probe.xcodeproj -scheme Probe -destination "id=$PHONE" -only-testing:Probe/ReminderProbe -resultBundlePath r.xcresult test 2>&1 | grep -E "error:|Test Case|TEST|PROBE"
+          kill %1; pics r
+          DATA=$(xcrun simctl getenv $PHONE HOME); python3 - "$DATA" <<'P'
+          import glob,plistlib,sys
+          for f in glob.glob(sys.argv[1]+'/Library/UserNotifications/*/PendingNotifications.plist'):
+              d=plistlib.load(open(f,'rb')); s=[x for x in d.get('$objects',[]) if isinstance(x,str)]
+              print('PENDING', len([x for x in s if x.startswith('artura.daily')])); print([x for x in s if ' · ' in x])
+          P
+          IPAD=$(xcrun simctl list devices available | grep "iPad Pro 11" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcodebuild -project Probe.xcodeproj -scheme Probe -destination "id=$IPAD" -only-testing:Probe/SidewaysProbe -resultBundlePath s.xcresult test 2>&1 | grep -E "error:|Test Case|TEST"
+          pics s
+  oldxcode:
+    if: contains(github.event.head_commit.message, '[oldxcode]')
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: here}
+      - uses: actions/checkout@v4
+        with: {repository: adrienmrtn/artura, ref: main, path: artura}
+      - run: |
+          set -o pipefail
+          sudo xcode-select -s /Applications/Xcode_16.4.app; cd artura; git apply ../here/.github/artura-try.patch
+          xcodebuild -project Artura.xcodeproj -scheme Artura -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" | sort -u
+  android:
+    if: contains(github.event.head_commit.message, '[android]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: here}
+      - uses: actions/checkout@v4
+        with: {repository: adrienmrtn/artura, ref: main, path: artura}
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 17}
+      - run: |
+          cd artura; git apply ../here/.github/artura-try.patch; cd android
+          ./gradlew :app:assembleDebug --console=plain -q 2>&1 | grep -v "^w:"; test ${PIPESTATUS[0]} = 0
+      - id: tests
+        run: |
+          cd artura/android; ./gradlew :app:testDebugUnitTest -Proborazzi.test.record=true --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
+          python3 - <<'P'
+          import glob,re
+          t=f=0
+          for x in glob.glob('app/build/test-results/testDebugUnitTest/*.xml'):
+              m=re.search(r'tests="(\d+)" skipped="\d+" failures="(\d+)" errors="(\d+)"',open(x).read()); t+=int(m[1]); f+=int(m[2])+int(m[3])
+          print('UNIT TESTS',t,'failed',f)
+          P
+          echo "result=$R" >> $GITHUB_OUTPUT
+          which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
+          for f in $(find . -name "wide_*.png" -path "*captures*"); do N=$(basename $f .png); convert $f -resize 900x900 -quality 60 x.jpg; echo "SHOT-BEGIN $N.jpg"; base64 -w 4000 x.jpg; echo; echo "SHOT-END"; done
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          cat > look.sh <<'S'
+          A=com.vikstudios.artura; adb install -r $(find artura/android/app/build/outputs/apk/debug -name "*.apk" | head -1)
+          adb shell settings put global window_animation_scale 0
+          shot() { adb exec-out screencap -p > s.png; convert s.png -resize 900x900 -quality 55 $1.jpg; adb shell pidof $A >/dev/null || echo "DEAD $1"; echo "SHOT-BEGIN $1.jpg"; base64 -w 4000 $1.jpg; echo; echo "SHOT-END"; }
+          go() { N=$1; shift; adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es demoProfile YES --es noSplash YES "$@" >/dev/null; sleep 11; shot $N; }
+          pages() {
+            for T in feed explore games review profile; do go $1_$T --es appTab $T; done
+            go $1_lesson -a android.intent.action.VIEW -d artura://artwork/perle
+            go $1_plans --es paywall plans; go $1_quizwall --es paywall quiz; go $1_session --es reviewSession YES; }
+          adb shell am start -W -n $A/.app.MainActivity --ez noAnalytics true >/dev/null; sleep 40; shot first
+          adb shell wm size 1600x2560; adb shell wm density 320; sleep 5; pages tablet
+          adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es noSplash YES >/dev/null; sleep 11; shot tablet_hello
+          adb shell wm size 2076x2152; adb shell wm density 420; sleep 5; pages fold
+          adb shell wm size 2560x1600; adb shell wm density 320; sleep 5; pages wide
+          adb shell wm size reset; adb shell wm density reset; sleep 5; pages phone
+          # The reminder, as its alarm sends it, then a tap with the app closed.
+          adb root; sleep 3; adb shell pm grant $A android.permission.POST_NOTIFICATIONS; adb shell am kill $A; adb shell input keyevent HOME; sleep 2
+          adb shell am broadcast -n $A/.services.ReminderReceiver --es kind daily; sleep 6; adb shell cmd statusbar expand-notifications; sleep 3; shot reminder
+          adb shell uiautomator dump /sdcard/u.xml >/dev/null; adb pull /sdcard/u.xml >/dev/null
+          python3 -c "import re;s=open('u.xml').read();print('PROBE',re.findall(r'text=\"([^\"]*(?: · |waiting)[^\"]*)\"',s));m=re.search(r'waiting\"[^>]*bounds=\"\[(\d+),(\d+)\]\[(\d+),(\d+)\]',s);open('tap','w').write('%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2) if m else '')"
+          adb shell am kill $A; adb shell input tap $(cat tap); sleep 14; shot remindertap
+          adb logcat -d | grep -A15 "FATAL EXCEPTION" | head -60
+          S
+          sed -i 's/^          //' look.sh; which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash look.sh
+      - run: test "${{ steps.tests.outputs.result }}" = 0
+# try 1798477623
+# try 1798479440

@@ -1,0 +1,2966 @@
+diff --git a/Artura.xcodeproj/project.pbxproj b/Artura.xcodeproj/project.pbxproj
+index 1b2ace27..87353d2e 100644
+--- a/Artura.xcodeproj/project.pbxproj
++++ b/Artura.xcodeproj/project.pbxproj
+@@ -403,7 +403,7 @@
+ 					"$(inherited)",
+ 					"@executable_path/Frameworks",
+ 				);
+-				MARKETING_VERSION = 2.7.1;
++				MARKETING_VERSION = 2.7.2;
+ 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.artura;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+ 				SWIFT_EMIT_LOC_STRINGS = YES;
+@@ -436,7 +436,7 @@
+ 					"$(inherited)",
+ 					"@executable_path/Frameworks",
+ 				);
+-				MARKETING_VERSION = 2.7.1;
++				MARKETING_VERSION = 2.7.2;
+ 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.artura;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+ 				SWIFT_EMIT_LOC_STRINGS = YES;
+@@ -461,7 +461,7 @@
+ 					"@executable_path/Frameworks",
+ 					"@executable_path/../../Frameworks",
+ 				);
+-				MARKETING_VERSION = 2.7.1;
++				MARKETING_VERSION = 2.7.2;
+ 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.artura.widget;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+ 				SKIP_INSTALL = YES;
+@@ -487,7 +487,7 @@
+ 					"@executable_path/Frameworks",
+ 					"@executable_path/../../Frameworks",
+ 				);
+-				MARKETING_VERSION = 2.7.1;
++				MARKETING_VERSION = 2.7.2;
+ 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.artura.widget;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+ 				SKIP_INSTALL = YES;
+diff --git a/Artura/App/ArturaApp.swift b/Artura/App/ArturaApp.swift
+index ec277c98..c7ee3ce5 100644
+--- a/Artura/App/ArturaApp.swift
++++ b/Artura/App/ArturaApp.swift
+@@ -1,4 +1,5 @@
+ import SwiftUI
++import UserNotifications
+ 
+ @main
+ struct ArturaApp: App {
+@@ -12,6 +13,8 @@ struct ArturaApp: App {
+ 
+     init() {
+         FontRegistrar.registerAll()
++        // Before the app has finished launching: iOS then gives it the reminder that opened it.
++        UNUserNotificationCenter.current().delegate = ReminderTap.shared
+     }
+ 
+     var body: some Scene {
+@@ -65,6 +68,10 @@ struct RootView: View {
+     @AppStorage(Appearance.key) private var appearance: Appearance = .light
+     @Environment(\.appLanguage) private var language
+     @Environment(\.scenePhase) private var scenePhase
++    @Environment(\.horizontalSizeClass) private var sizeClass
++    @State private var side = SideInsets()
++    @State private var screenWidth: CGFloat = 0
++    private var wide: Bool { sizeClass == .regular }
+     @State private var splash = !OnboardingDebug.flag("noSplash")
+ 
+     var body: some View {
+@@ -90,6 +97,7 @@ struct RootView: View {
+                 Analytics.flush()
+                 // A new day, perhaps: the feed and the widget show its artwork.
+                 content.becameActive()
++                Reminder.restore(on: user.profile.reminderOn, minutes: user.profile.reminderMinutes)
+                 // Progress saved from another phone comes back here too.
+                 Task { await user.refreshFromAccount() }
+             }
+@@ -100,7 +108,7 @@ struct RootView: View {
+             try? await Task.sleep(nanoseconds: 2_400_000_000)
+             withAnimation(.easeInOut(duration: 0.45)) { splash = false }
+         }
+-        // The widget was tapped: its lesson, as soon as the app can show it.
++        // The widget or a reminder was tapped: its lesson, as soon as the app can show it.
+         .onAppear(perform: openLinkedLesson)
+         .onChange(of: link.requested) { _, _ in openLinkedLesson() }
+         .onChange(of: splash) { _, _ in openLinkedLesson() }
+@@ -123,7 +131,7 @@ struct RootView: View {
+         // Once the main app has appeared and loaded the saved catalog.
+         DispatchQueue.main.async {
+             link.open(from: content) { artwork in
+-                CourseFlow(artwork: artwork)
++                CourseFlow(artwork: artwork, alwaysFree: true)
+                     .environmentObject(content)
+                     .environmentObject(user)
+                     .environmentObject(pro)
+@@ -148,14 +156,18 @@ struct RootView: View {
+                     .id(language)
+                     .transition(.opacity.combined(with: .scale(scale: 1.03)))
+             } else {
++                // On a wide screen, the onboarding keeps a phone width, centered. The rest uses the whole screen.
+                 OnboardingFlow()
++                    .environment(\.bleedWidth, wide ? screenWidth : nil)
++                    .frame(maxWidth: wide ? 520 : .infinity)
++                    .padding(.leading, wide ? max(0, side.trailing - side.leading) : 0)
++                    .padding(.trailing, wide ? max(0, side.leading - side.trailing) : 0)
+                     .transition(.opacity)
+             }
+         }
+-        // On iPad, the interface keeps a phone width, centered.
+-        .frame(maxWidth: 520)
+         .frame(maxWidth: .infinity)
+         .background(Palette.bg.ignoresSafeArea())
++        .background { SideReader { side = $0; screenWidth = $1 } }
+         .animation(.gentle, value: user.profile.onboarded)
+     }
+ }
+diff --git a/Artura/Core/Components.swift b/Artura/Core/Components.swift
+index 0dd2939d..19637435 100644
+--- a/Artura/Core/Components.swift
++++ b/Artura/Core/Components.swift
+@@ -120,6 +120,9 @@ struct StreakChip: View {
+             Text(days == 1 ? L("1 day") : L("%@ days", "\(days)"))
+                 .font(.figtree(14, .semibold))
+                 .foregroundStyle(Palette.ink)
++                // One line, whatever the room left between the buttons.
++                .lineLimit(1)
++                .minimumScaleFactor(0.7)
+         }
+         .padding(.horizontal, 12)
+         .frame(height: 36)
+@@ -226,12 +229,18 @@ struct SkyHeader<Content: View>: View {
+     var body: some View {
+         ZStack(alignment: .topLeading) {
+             Palette.sky
+-            Capsule().fill(Palette.skyLight).frame(width: 70, height: 26)
+-                .offset(x: drift ? 258 : 244, y: 52)
+-            Circle().fill(Palette.cloud).frame(width: 120, height: 120).offset(x: -30, y: height - 64)
+-            Circle().fill(Palette.cloud).frame(width: 110, height: 110).offset(x: 290, y: height - 58)
+-            Circle().fill(Palette.cloud).frame(width: 90, height: 90).offset(x: 350, y: height - 76)
+-            content()
++            GeometryReader { geo in
++                // Wider than a phone: the clouds on the right stay at the edge.
++                let more = max(0, geo.size.width - 440)
++                ZStack(alignment: .topLeading) {
++                    Capsule().fill(Palette.skyLight).frame(width: 70, height: 26)
++                        .offset(x: (drift ? 258 : 244) + more * 0.8, y: 52)
++                    Circle().fill(Palette.cloud).frame(width: 120, height: 120).offset(x: -30, y: height - 64)
++                    Circle().fill(Palette.cloud).frame(width: 110, height: 110).offset(x: 290 + more, y: height - 58)
++                    Circle().fill(Palette.cloud).frame(width: 90, height: 90).offset(x: 350 + more, y: height - 76)
++                }
++            }
++            ZStack(alignment: .topLeading) { content() }.pageColumn()
+         }
+         .frame(height: height)
+         .frame(maxWidth: .infinity)
+@@ -314,6 +323,7 @@ private struct ProLock: ViewModifier {
+                     .background(RoundedRectangle(cornerRadius: 24).fill(Palette.bg))
+                     .shadow(color: .black.opacity(0.12), radius: 24, y: 8)
+                     .padding(.horizontal, 28)
++                    .pageColumn(480)
+                 }
+                 .onAppear { Analytics.track("pro_lock_viewed", ["title": title]) }
+                 .fullScreenCover(isPresented: $showPaywall) {
+diff --git a/Artura/Core/WideLayout.swift b/Artura/Core/WideLayout.swift
+new file mode 100644
+index 00000000..b954f7b5
+--- /dev/null
++++ b/Artura/Core/WideLayout.swift
+@@ -0,0 +1,141 @@
++import SwiftUI
++
++// Wide screens: iPad and the open iPhone Duo. Headers cross the whole screen, texts and buttons stay in a
++// readable column in the middle. Everything follows the size class: the Duo is an iPhone, with an iPad's room.
++// Its clock and camera take a strip on one side, closed or open: the colors go under it, never the content.
++
++/// What the system keeps for itself on each side of the screen.
++struct SideInsets: Equatable, Sendable {
++    var leading: CGFloat = 0
++    var trailing: CGFloat = 0
++}
++
++private struct SideInsetsKey: EnvironmentKey {
++    static let defaultValue = SideInsets()
++}
++
++private struct BleedWidthKey: EnvironmentKey {
++    static let defaultValue: CGFloat? = nil
++}
++
++extension EnvironmentValues {
++    /// Set by `edgeToEdge()`, read by `pageColumn()`.
++    var sideInsets: SideInsets {
++        get { self[SideInsetsKey.self] }
++        set { self[SideInsetsKey.self] = newValue }
++    }
++
++    /// Width of the screen for what must leave the column of the onboarding (`bleeds()`). Nil on a phone.
++    var bleedWidth: CGFloat? {
++        get { self[BleedWidthKey.self] }
++        set { self[BleedWidthKey.self] = newValue }
++    }
++}
++
++private struct EdgeToEdge: ViewModifier {
++    @State private var side = SideInsets()
++
++    func body(content: Content) -> some View {
++        content
++            .environment(\.sideInsets, side)
++            .ignoresSafeArea(.container, edges: .horizontal)
++            .background { SideReader { insets, _ in side = insets } }
++    }
++}
++
++/// Reports the insets of the place where it is put, and the width of the screen.
++struct SideReader: View {
++    private struct Reading: Equatable, Sendable {
++        var side: SideInsets
++        var width: CGFloat
++    }
++
++    let onChange: (SideInsets, CGFloat) -> Void
++
++    var body: some View {
++        Color.clear.onGeometryChange(for: Reading.self) { proxy in
++            let insets = proxy.safeAreaInsets
++            return Reading(side: SideInsets(leading: insets.leading, trailing: insets.trailing),
++                           width: proxy.size.width + insets.leading + insets.trailing)
++        } action: { reading in
++            onChange(reading.side, reading.width)
++        }
++    }
++}
++
++private struct PageColumn: ViewModifier {
++    @Environment(\.sideInsets) private var side
++    @Environment(\.horizontalSizeClass) private var sizeClass
++    let maxWidth: CGFloat
++
++    func body(content: Content) -> some View {
++        // Wide: the same margin on both sides, so the column is in the middle of the screen.
++        let wide = sizeClass == .regular
++        let both = max(side.leading, side.trailing)
++        content
++            .frame(maxWidth: maxWidth, alignment: .leading)
++            .padding(.leading, wide ? both : side.leading)
++            .padding(.trailing, wide ? both : side.trailing)
++            .frame(maxWidth: .infinity)
++    }
++}
++
++private struct Bleeds: ViewModifier {
++    @Environment(\.bleedWidth) private var width
++
++    func body(content: Content) -> some View {
++        // Wider than its place, without making the column wider.
++        content.frame(width: width).frame(maxWidth: .infinity)
++    }
++}
++
++private struct InsideSides: ViewModifier {
++    @Environment(\.sideInsets) private var side
++
++    func body(content: Content) -> some View {
++        content
++            .padding(.leading, side.leading)
++            .padding(.trailing, side.trailing)
++    }
++}
++
++extension View {
++    /// For a whole screen: it goes from one edge to the other, and its `pageColumn()` parts keep clear of the sides.
++    func edgeToEdge() -> some View { modifier(EdgeToEdge()) }
++
++    /// Keeps the content in a readable column, in the middle of a wide screen. Changes nothing on a phone.
++    func pageColumn(_ maxWidth: CGFloat = 640) -> some View { modifier(PageColumn(maxWidth: maxWidth)) }
++
++    /// Full width in an `edgeToEdge()` screen, but not under the clock.
++    func insideSides() -> some View { modifier(InsideSides()) }
++
++    /// Crosses the whole screen from inside the onboarding column.
++    func bleeds() -> some View { modifier(Bleeds()) }
++}
++
++/// The whole painting, never cropped, at most `maxHeight` tall. For wide screens, where a full-width frame
++/// of a phone's height would only show a strip of it.
++struct WholePainting: View {
++    let artwork: Artwork
++    let maxHeight: CGFloat
++    @State private var ratio: CGFloat?
++
++    var body: some View {
++        let shape = ratio ?? 4 / 3
++        ArtImage(name: artwork.image)
++            .aspectRatio(shape, contentMode: .fit)
++            .clipShape(RoundedRectangle(cornerRadius: 16))
++            .zoomable(artwork)
++            .frame(maxWidth: maxHeight * shape)
++            .frame(maxWidth: .infinity)
++            .task(id: artwork.image) {
++                let picture: UIImage?
++                if artwork.image.hasPrefix("http") {
++                    picture = await ImageStore.shared.load(artwork.image)
++                } else {
++                    picture = UIImage(named: artwork.image)
++                }
++                if let size = picture?.size, size.width > 0, size.height > 0 { ratio = size.width / size.height }
++            }
++    }
++}
+diff --git a/Artura/Data/Models.swift b/Artura/Data/Models.swift
+index f3b413a2..21617c95 100644
+--- a/Artura/Data/Models.swift
++++ b/Artura/Data/Models.swift
+@@ -265,13 +265,15 @@ final class ContentStore: ObservableObject {
+         activateCatalog()
+     }
+ 
+-    /// Gives the widget the artworks of the coming days. Nothing before the catalog: it has the bundled ones.
++    /// Gives the widget and the reminders the artworks of the coming days. Nothing before the catalog: it has the bundled ones.
+     @MainActor
+     private func updateWidget() {
+         guard usesCatalog else { return }
+-        WidgetFeed.update(DailyRule.days(WidgetFeed.daysAhead).compactMap { day in
++        let days = DailyRule.days(WidgetFeed.daysAhead).compactMap { day in
+             artworkOfTheDay(on: day).map { (day: day, artwork: $0) }
+-        })
++        }
++        WidgetFeed.update(days)
++        Reminder.update(days)
+     }
+ 
+     var allFacts: [(fact: Fact, artwork: Artwork)] {
+diff --git a/Artura/Feed/HomeFeedView.swift b/Artura/Feed/HomeFeedView.swift
+index 05a227b3..b33c4d90 100644
+--- a/Artura/Feed/HomeFeedView.swift
++++ b/Artura/Feed/HomeFeedView.swift
+@@ -63,6 +63,7 @@ struct HomeFeedView: View {
+                             FeedCard(artwork: art,
+                                      isDaily: !filter.isActive && art.id == content.artworkOfTheDay?.id,
+                                      showHint: index == 0 && items.count > 1,
++                                     sideBySide: geo.size.width >= 700 && geo.size.width > geo.size.height,
+                                      onOpen: { course = art })
+                                 .frame(width: geo.size.width, height: geo.size.height)
+                                 // The next paintings load while this one is on screen: no waiting when scrolling.
+@@ -173,9 +174,11 @@ struct HomeFeedView: View {
+             }
+             barButton("books.vertical", label: L("My library")) { sheet = .library(.favorites) }
+ 
+-            Spacer(minLength: 0)
+-            StreakChip(days: user.streak)
+-            Spacer(minLength: 0)
++            HStack(spacing: 0) {
++                Spacer(minLength: 0)
++                StreakChip(days: user.streak)
++                Spacer(minLength: 0)
++            }
+ 
+             barButton("clock.arrow.circlepath", label: L("History")) { sheet = .library(.history) }
+             barButton("line.3.horizontal.decrease", label: filter.isActive ? L("Filter, %@ active", "\(filter.count)") : L("Filter"),
+@@ -185,6 +188,7 @@ struct HomeFeedView: View {
+         .padding(.horizontal, 16)
+         .padding(.top, 6)
+         .padding(.bottom, 10)
++        .pageColumn(FeedCard.wideColumn)
+         // Blue header behind the buttons, up to the top of the screen.
+         .background(Palette.sky.ignoresSafeArea(edges: .top))
+     }
+@@ -242,6 +246,9 @@ struct FeedCard: View {
+     var isDaily: Bool = false
+     /// Shows the "swipe up" hint (first card only).
+     var showHint: Bool = false
++    /// The painting and its texts side by side, on a screen wider than tall (open iPhone Duo, iPad on its side).
++    var sideBySide: Bool = false
++    static let wideColumn: CGFloat = 1040
+     let onOpen: () -> Void
+ 
+     @State private var burst = false
+@@ -259,118 +266,32 @@ struct FeedCard: View {
+             // Room for the top bar, which floats above the feed.
+             Color.clear.frame(height: 68)
+ 
+-            ArtImage(name: artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
+-                .frame(minHeight: 160, maxHeight: .infinity)
+-                .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+-                .overlay(alignment: .topLeading) {
+-                    if isDaily {
+-                        // White pill over the artwork in both appearances.
+-                        TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
++            if sideBySide {
++                // Wide and not very tall: the painting on one side, what it is on the other.
++                HStack(spacing: 32) {
++                    painting
++                    VStack(spacing: 0) {
++                        Spacer(minLength: 0)
++                        texts
++                        openButton
++                        actions
++                        Spacer(minLength: 0)
+                     }
++                    .frame(maxWidth: 360)
+                 }
+-                .overlay(alignment: .topTrailing) {
+-                    if read {
+-                        HStack(spacing: 5) {
+-                            Image(systemName: "checkmark").font(.system(size: 11, weight: .bold))
+-                            Text(L("Read")).font(.figtree(13, .semibold))
+-                        }
+-                        .foregroundStyle(.white)
+-                        .padding(.horizontal, 10)
+-                        .frame(height: 28)
+-                        .background(Capsule().fill(Palette.green))
+-                        .padding(12)
+-                    }
+-                }
+-                .overlay {
+-                    // Heart that pops when the artwork is liked with a double tap.
+-                    Image(systemName: "heart.fill")
+-                        .font(.system(size: 96))
+-                        .foregroundStyle(.white)
+-                        .shadow(color: .black.opacity(0.25), radius: 12, y: 4)
+-                        .scaleEffect(burst ? 1 : 0.4)
+-                        .opacity(burst ? 0.95 : 0)
+-                        .allowsHitTesting(false)
+-                }
+-                .contentShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+-                .onTapGesture(count: 2) { likeWithBurst() }
+-                .onTapGesture {
+-                    // A tap opens the painting full screen, where it can be zoomed.
+-                    Haptics.tap()
+-                    zoomed = ZoomTarget(artwork)
+-                }
+-                .zoomViewer($zoomed)
+-                .accessibilityElement(children: .ignore)
+-                .accessibilityLabel("\(artwork.title), \(artwork.artist)")
+-                .accessibilityHint(L("Opens the painting full screen"))
+-                .accessibilityAddTraits(.isButton)
+-
+-            VStack(spacing: 6) {
+-                Text(artwork.title)
+-                    .font(.figtree(26, .semibold))
+-                    .foregroundStyle(Palette.ink)
+-                    .multilineTextAlignment(.center)
+-                    .lineLimit(2)
+-                    .minimumScaleFactor(0.8)
+-                Text(artwork.meta)
+-                    .font(.figtree(15, .medium))
+-                    .foregroundStyle(Palette.muted)
+-                Text(artwork.teaser)
+-                    .font(.figtree(15))
+-                    .foregroundStyle(Palette.muted)
+-                    .multilineTextAlignment(.center)
+-                    .lineLimit(2)
+-                    .padding(.top, 2)
++                .padding(.top, 16)
++            } else {
++                painting
++                texts
++                openButton
++                actions
+             }
+-            .padding(.top, 14)
+ 
+-            Button {
+-                onOpen()
+-            } label: {
+-                HStack(spacing: 8) {
+-                    Text(read ? L("Read the story again") : L("Discover the story"))
+-                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
+-                }
+-            }
+-            .buttonStyle(.primary)
+-            .padding(.top, 14)
+-
+-            HStack(spacing: 18) {
+-                ArtworkShareLink(artwork: artwork) {
+-                    RoundActionLabel(symbol: "square.and.arrow.up")
+-                }
+-                Button {
+-                    Haptics.press()
+-                    withAnimation(.bouncy) { user.toggleFavorite(artwork.id) }
+-                } label: {
+-                    RoundActionLabel(symbol: liked ? "heart.fill" : "heart", tint: liked ? Palette.orange : Palette.ink)
+-                        .scaleEffect(liked ? 1.06 : 1)
+-                }
+-                .buttonStyle(.pressable)
+-                .accessibilityLabel(liked ? L("Remove from favorites") : L("Add to favorites"))
+-                Button {
+-                    Haptics.press()
+-                    withAnimation(.bouncy) { user.toggleSaved(artwork.id) }
+-                } label: {
+-                    RoundActionLabel(symbol: saved ? "bookmark.fill" : "bookmark", tint: saved ? Palette.blue : Palette.ink)
+-                        .scaleEffect(saved ? 1.06 : 1)
+-                }
+-                .buttonStyle(.pressable)
+-                .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
+-            }
+-            .padding(.top, 12)
+-
+-            // Swipe hint under the first card.
+-            Image(systemName: "chevron.compact.up")
+-                .font(.system(size: 22, weight: .semibold))
+-                .foregroundStyle(Palette.muted)
+-                .offset(y: nudge ? -3 : 3)
+-                .opacity(showHint ? 0.8 : 0)
+-                .frame(height: 22)
+-                .padding(.top, 4)
+-                .accessibilityHidden(true)
++            swipeHint
+         }
+         .padding(.horizontal, 24)
+         .padding(.bottom, 6)
++        .pageColumn(sideBySide ? Self.wideColumn : 640)
+         .onAppear {
+             guard !reduceMotion else { return }
+             withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
+@@ -378,6 +299,126 @@ struct FeedCard: View {
+         }
+     }
+ 
++    private var painting: some View {
++        ArtImage(name: artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
++            .frame(minHeight: 160, maxHeight: .infinity)
++            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
++            .overlay(alignment: .topLeading) {
++                if isDaily {
++                    // White pill over the artwork in both appearances.
++                    TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
++                }
++            }
++            .overlay(alignment: .topTrailing) {
++                if read {
++                    HStack(spacing: 5) {
++                        Image(systemName: "checkmark").font(.system(size: 11, weight: .bold))
++                        Text(L("Read")).font(.figtree(13, .semibold))
++                    }
++                    .foregroundStyle(.white)
++                    .padding(.horizontal, 10)
++                    .frame(height: 28)
++                    .background(Capsule().fill(Palette.green))
++                    .padding(12)
++                }
++            }
++            .overlay {
++                // Heart that pops when the artwork is liked with a double tap.
++                Image(systemName: "heart.fill")
++                    .font(.system(size: 96))
++                    .foregroundStyle(.white)
++                    .shadow(color: .black.opacity(0.25), radius: 12, y: 4)
++                    .scaleEffect(burst ? 1 : 0.4)
++                    .opacity(burst ? 0.95 : 0)
++                    .allowsHitTesting(false)
++            }
++            .contentShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
++            .onTapGesture(count: 2) { likeWithBurst() }
++            .onTapGesture {
++                // A tap opens the painting full screen, where it can be zoomed.
++                Haptics.tap()
++                zoomed = ZoomTarget(artwork)
++            }
++            .zoomViewer($zoomed)
++            .accessibilityElement(children: .ignore)
++            .accessibilityLabel("\(artwork.title), \(artwork.artist)")
++            .accessibilityHint(L("Opens the painting full screen"))
++            .accessibilityAddTraits(.isButton)
++    }
++
++    private var texts: some View {
++        VStack(spacing: 6) {
++            Text(artwork.title)
++                .font(.figtree(26, .semibold))
++                .foregroundStyle(Palette.ink)
++                .multilineTextAlignment(.center)
++                .lineLimit(sideBySide ? 4 : 2)
++                .minimumScaleFactor(0.8)
++            Text(artwork.meta)
++                .font(.figtree(15, .medium))
++                .foregroundStyle(Palette.muted)
++            Text(artwork.teaser)
++                .font(.figtree(15))
++                .foregroundStyle(Palette.muted)
++                .multilineTextAlignment(.center)
++                .lineLimit(sideBySide ? 5 : 2)
++                .padding(.top, 2)
++        }
++        .padding(.top, 14)
++    }
++
++    private var openButton: some View {
++        Button {
++            onOpen()
++        } label: {
++            HStack(spacing: 8) {
++                Text(read ? L("Read the story again") : L("Discover the story"))
++                Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
++            }
++        }
++        .buttonStyle(.primary)
++        .padding(.top, 14)
++    }
++
++    private var actions: some View {
++        HStack(spacing: 18) {
++            ArtworkShareLink(artwork: artwork) {
++                RoundActionLabel(symbol: "square.and.arrow.up")
++            }
++            Button {
++                Haptics.press()
++                withAnimation(.bouncy) { user.toggleFavorite(artwork.id) }
++            } label: {
++                RoundActionLabel(symbol: liked ? "heart.fill" : "heart", tint: liked ? Palette.orange : Palette.ink)
++                    .scaleEffect(liked ? 1.06 : 1)
++            }
++            .buttonStyle(.pressable)
++            .accessibilityLabel(liked ? L("Remove from favorites") : L("Add to favorites"))
++            Button {
++                Haptics.press()
++                withAnimation(.bouncy) { user.toggleSaved(artwork.id) }
++            } label: {
++                RoundActionLabel(symbol: saved ? "bookmark.fill" : "bookmark", tint: saved ? Palette.blue : Palette.ink)
++                    .scaleEffect(saved ? 1.06 : 1)
++            }
++            .buttonStyle(.pressable)
++            .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
++        }
++        .padding(.top, 12)
++    }
++
++    private var swipeHint: some View {
++        // Swipe hint under the first card.
++        Image(systemName: "chevron.compact.up")
++            .font(.system(size: 22, weight: .semibold))
++            .foregroundStyle(Palette.muted)
++            .offset(y: nudge ? -3 : 3)
++            .opacity(showHint ? 0.8 : 0)
++            .frame(height: 22)
++            .padding(.top, 4)
++            .accessibilityHidden(true)
++    }
++
+     private func likeWithBurst() {
+         Haptics.success()
+         if !liked { user.toggleFavorite(artwork.id) }
+@@ -447,5 +488,6 @@ struct FeedEndCard: View {
+             Spacer(minLength: 24)
+         }
+         .padding(.horizontal, 24)
++        .pageColumn()
+     }
+ }
+diff --git a/Artura/Learn/LessonPaywall.swift b/Artura/Learn/LessonPaywall.swift
+index 160aee36..33e252bf 100644
+--- a/Artura/Learn/LessonPaywall.swift
++++ b/Artura/Learn/LessonPaywall.swift
+@@ -60,104 +60,108 @@ struct LessonPaywall: View {
+                 }
+                 .ignoresSafeArea(edges: .top)
+ 
+-            VStack(spacing: 10) {
+-                Text(title)
+-                    .font(.figtree(28, .bold))
+-                    .foregroundStyle(Palette.ink)
+-                    .fixedSize(horizontal: false, vertical: true)
+-                Text(subtitle)
+-                    .font(.aBody)
+-                    .foregroundStyle(Palette.muted)
+-                    .fixedSize(horizontal: false, vertical: true)
+-                if showsNextLessonTimer {
+-                    TimelineView(.periodic(from: .now, by: 1)) { context in
+-                        HStack(spacing: 6) {
+-                            Image(systemName: "clock.fill").font(.system(size: 13, weight: .semibold))
+-                            Text(L("Next free lesson in %@", timeLeft(at: context.date)))
+-                                .font(.figtree(15, .semibold))
+-                                .monospacedDigit()
++            VStack(spacing: 0) {
++                VStack(spacing: 10) {
++                    Text(title)
++                        .font(.figtree(28, .bold))
++                        .foregroundStyle(Palette.ink)
++                        .fixedSize(horizontal: false, vertical: true)
++                    Text(subtitle)
++                        .font(.aBody)
++                        .foregroundStyle(Palette.muted)
++                        .fixedSize(horizontal: false, vertical: true)
++                    if showsNextLessonTimer {
++                        TimelineView(.periodic(from: .now, by: 1)) { context in
++                            HStack(spacing: 6) {
++                                Image(systemName: "clock.fill").font(.system(size: 13, weight: .semibold))
++                                Text(L("Next free lesson in %@", timeLeft(at: context.date)))
++                                    .font(.figtree(15, .semibold))
++                                    .monospacedDigit()
++                            }
++                            .foregroundStyle(Palette.blueText)
++                            .padding(.horizontal, 14)
++                            .frame(height: 34)
++                            .background(Capsule().fill(Palette.mist))
+                         }
+-                        .foregroundStyle(Palette.blueText)
+-                        .padding(.horizontal, 14)
+-                        .frame(height: 34)
+-                        .background(Capsule().fill(Palette.mist))
++                        .padding(.top, 4)
+                     }
+-                    .padding(.top, 4)
+                 }
+-            }
+-            .multilineTextAlignment(.center)
+-            .padding(.horizontal, 24)
+-            .padding(.top, -24)
+-            .appearUp(0.05)
++                .multilineTextAlignment(.center)
++                .padding(.horizontal, 24)
++                .padding(.top, -24)
++                .appearUp(0.05)
+ 
+-            VStack(alignment: .leading, spacing: 10) {
+-                Text(L("With Artura Pro, you also unlock:"))
+-                    .font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
+-                ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
+-                    HStack(spacing: 10) {
+-                        Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
+-                        Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++                VStack(alignment: .leading, spacing: 10) {
++                    Text(L("With Artura Pro, you also unlock:"))
++                        .font(.figtree(15, .semibold)).foregroundStyle(Palette.ink)
++                    ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
++                        HStack(spacing: 10) {
++                            Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
++                            Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++                        }
++                        .appearUp(0.1 + 0.06 * Double(i))
+                     }
+-                    .appearUp(0.1 + 0.06 * Double(i))
+                 }
+-            }
+-            .padding(16)
+-            .frame(maxWidth: .infinity, alignment: .leading)
+-            .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
+-            .padding(.horizontal, 24)
+-            .padding(.top, 16)
++                .padding(16)
++                .frame(maxWidth: .infinity, alignment: .leading)
++                .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
++                .padding(.horizontal, 24)
++                .padding(.top, 16)
+ 
+-            Spacer(minLength: 8)
++                Spacer(minLength: 8)
+ 
+-            VStack(spacing: 2) {
+-                if let error = pro.lastError {
+-                    Text(error).font(.aCaption).foregroundStyle(Palette.red)
+-                        .multilineTextAlignment(.center)
+-                        .padding(.bottom, 4)
+-                }
+-                Button {
+-                    purchase()
+-                } label: {
+-                    if pro.isPurchasing {
+-                        ProgressView().tint(.white)
+-                    } else {
+-                        Text(pro.yearly.flatMap { TrialOffer($0) } == nil ? L("Unlock Artura Pro") : L("Start free trial"))
++                VStack(spacing: 2) {
++                    if let error = pro.lastError {
++                        Text(error).font(.aCaption).foregroundStyle(Palette.red)
++                            .multilineTextAlignment(.center)
++                            .padding(.bottom, 4)
+                     }
+-                }
+-                .buttonStyle(.primary)
+-                .disabled(pro.yearly == nil || pro.isPurchasing)
+-                .opacity(pro.yearly == nil ? 0.4 : 1)
++                    Button {
++                        purchase()
++                    } label: {
++                        if pro.isPurchasing {
++                            ProgressView().tint(.white)
++                        } else {
++                            Text(pro.yearly.flatMap { TrialOffer($0) } == nil ? L("Unlock Artura Pro") : L("Start free trial"))
++                        }
++                    }
++                    .buttonStyle(.primary)
++                    .disabled(pro.yearly == nil || pro.isPurchasing)
++                    .opacity(pro.yearly == nil ? 0.4 : 1)
+ 
+-                Text(priceLine ?? L("Price unavailable"))
+-                    .font(.figtree(14))
+-                    .foregroundStyle(Palette.muted)
+-                    .padding(.top, 8)
++                    Text(priceLine ?? L("Price unavailable"))
++                        .font(.figtree(14))
++                        .foregroundStyle(Palette.muted)
++                        .padding(.top, 8)
+ 
+-                TextLinkButton(title: closeTitle) {
+-                    Analytics.track("paywall_closed", ["kind": "lesson", "title": title, "artwork": artwork.id])
+-                    if !pro.isPro { PromoCenter.shared.fire(.afterPaywall, delay: 0.8) }
+-                    onClose()
+-                }
+-                    .opacity(canClose ? 1 : 0)
+-                    .disabled(!canClose)
+-                Button(L("Restore purchases")) {
+-                    Task {
+-                        await pro.restore()
+-                        if pro.isPro {
+-                            Haptics.success()
+-                            onUnlocked()
++                    TextLinkButton(title: closeTitle) {
++                        Analytics.track("paywall_closed", ["kind": "lesson", "title": title, "artwork": artwork.id])
++                        if !pro.isPro { PromoCenter.shared.fire(.afterPaywall, delay: 0.8) }
++                        onClose()
++                    }
++                        .opacity(canClose ? 1 : 0)
++                        .disabled(!canClose)
++                    Button(L("Restore purchases")) {
++                        Task {
++                            await pro.restore()
++                            if pro.isPro {
++                                Haptics.success()
++                                onUnlocked()
++                            }
+                         }
+                     }
++                    .font(.figtree(12))
++                    .foregroundStyle(Palette.muted)
++                    .frame(minHeight: 36)
+                 }
+-                .font(.figtree(12))
+-                .foregroundStyle(Palette.muted)
+-                .frame(minHeight: 36)
++                .padding(.horizontal, 24)
++                .padding(.bottom, 4)
+             }
+-            .padding(.horizontal, 24)
+-            .padding(.bottom, 4)
++            .pageColumn()
+         }
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
+         .background(Palette.bg)
++        .edgeToEdge()
+         .task {
+             if pro.products.isEmpty { await pro.loadProducts() }
+         }
+diff --git a/Artura/Learn/LessonView.swift b/Artura/Learn/LessonView.swift
+index aaafd9e4..3a96d1ba 100644
+--- a/Artura/Learn/LessonView.swift
++++ b/Artura/Learn/LessonView.swift
+@@ -18,6 +18,9 @@ struct LessonView: View {
+     let onBack: () -> Void
+     let onFinish: () -> Void
+ 
++    @Environment(\.horizontalSizeClass) private var sizeClass
++    /// Height of the part that scrolls.
++    @State private var readingHeight: CGFloat = 0
+     @State private var revealed = 0
+     @State private var taps = 0
+     /// Interactive block opened full screen on the painting.
+@@ -58,6 +61,7 @@ struct LessonView: View {
+                 }
+             }
+             .padding(.horizontal, 24)
++            .pageColumn()
+ 
+             ScrollViewReader { proxy in
+                 ScrollView {
+@@ -67,10 +71,14 @@ struct LessonView: View {
+                             Text(artwork.title).font(.figtree(28, .semibold)).foregroundStyle(Palette.ink)
+                             Text("\(artwork.meta) · \(artwork.museum)").font(.aSmall).foregroundStyle(Palette.muted)
+                         }
+-                        ArtImage(name: artwork.image)
+-                            .frame(height: 270)
+-                            .clipShape(RoundedRectangle(cornerRadius: 16))
+-                            .zoomable(artwork)
++                        if sizeClass == .regular {
++                            WholePainting(artwork: artwork, maxHeight: min(560, max(270, readingHeight * 0.62)))
++                        } else {
++                            ArtImage(name: artwork.image)
++                                .frame(height: 270)
++                                .clipShape(RoundedRectangle(cornerRadius: 16))
++                                .zoomable(artwork)
++                        }
+                         if let credit = artwork.credit {
+                             Text(credit).font(.figtree(11)).foregroundStyle(Palette.muted)
+                         }
+@@ -91,8 +99,10 @@ struct LessonView: View {
+                     }
+                     .padding(.horizontal, 24)
+                     .padding(.top, 4)
++                    .pageColumn()
+                 }
+                 .scrollIndicators(.hidden)
++                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { readingHeight = $0 }
+                 .onChange(of: revealed) { _, newValue in
+                     guard newValue > 0 else { return }
+                     // The block just revealed moves to the center right away.
+@@ -129,6 +139,7 @@ struct LessonView: View {
+             .buttonStyle(.primary)
+             .padding(.horizontal, 24)
+             .padding(.bottom, 16)
++            .pageColumn()
+         }
+         .padding(.top, 8)
+         .background(Palette.bg)
+@@ -141,6 +152,8 @@ struct LessonView: View {
+                     withAnimation(.easeInOut(duration: 0.3)) { self.studio = nil }
+                 }
+                 .id(studio)
++                .insideSides()
++                .background(Color(hex: 0x0E0D0C).ignoresSafeArea())
+                 .transition(.opacity)
+             }
+         }
+@@ -197,7 +210,7 @@ struct LessonView: View {
+         case "image":
+             VStack(alignment: .leading, spacing: 6) {
+                 ArtImage(name: artwork.image, zoom: block.zoom ?? 2, anchor: block.unitAnchor)
+-                    .frame(height: 220)
++                    .frame(height: sizeClass == .regular ? 340 : 220)
+                     .clipShape(RoundedRectangle(cornerRadius: 16))
+                     .zoomable(artwork)
+                 if let caption = block.caption {
+diff --git a/Artura/Learn/QuizView.swift b/Artura/Learn/QuizView.swift
+index 5f25abbe..62c1ffae 100644
+--- a/Artura/Learn/QuizView.swift
++++ b/Artura/Learn/QuizView.swift
+@@ -7,6 +7,8 @@ struct QuizView: View {
+     /// Called at the end with the number of correct answers.
+     let onFinish: (Int) -> Void
+ 
++    @Environment(\.horizontalSizeClass) private var sizeClass
++    @State private var screenHeight: CGFloat = 0
+     @State private var index = 0
+     @State private var selected: Int? = nil
+     @State private var score = 0
+@@ -40,10 +42,14 @@ struct QuizView: View {
+             .id("q\(index)")
+             .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
+ 
+-            ArtImage(name: artwork.image)
+-                .frame(height: 190)
+-                .clipShape(RoundedRectangle(cornerRadius: 16))
+-                .zoomable(artwork)
++            if sizeClass == .regular {
++                WholePainting(artwork: artwork, maxHeight: screenHeight > 800 ? 360 : 190)
++            } else {
++                ArtImage(name: artwork.image)
++                    .frame(height: 190)
++                    .clipShape(RoundedRectangle(cornerRadius: 16))
++                    .zoomable(artwork)
++            }
+ 
+             VStack(spacing: 10) {
+                 ForEach(Array(question.options.enumerated()), id: \.offset) { i, option in
+@@ -57,7 +63,9 @@ struct QuizView: View {
+         }
+         .padding(.horizontal, 24)
+         .padding(.top, 8)
++        .pageColumn()
+         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
++        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { screenHeight = $0 }
+         .background(Palette.bg)
+         .overlay(alignment: .bottom) {
+             if selected != nil {
+@@ -120,6 +128,7 @@ struct QuizView: View {
+         .padding(.top, 34)
+         .padding(.bottom, 16)
+         .frame(maxWidth: .infinity, alignment: .leading)
++        .pageColumn()
+         .background(ArcTopShape().fill(Palette.mist).ignoresSafeArea(edges: .bottom))
+     }
+ 
+diff --git a/Artura/Main/ExploreView.swift b/Artura/Main/ExploreView.swift
+index 6e304354..38dde7bc 100644
+--- a/Artura/Main/ExploreView.swift
++++ b/Artura/Main/ExploreView.swift
+@@ -85,6 +85,7 @@ struct ExploreView: View {
+                 .padding(.horizontal, 24)
+                 .padding(.top, -30)
+                 .padding(.bottom, 24)
++                .pageColumn()
+             }
+         }
+         .scrollIndicators(.hidden)
+diff --git a/Artura/Main/GamesView.swift b/Artura/Main/GamesView.swift
+index 202ffec9..fa497d16 100644
+--- a/Artura/Main/GamesView.swift
++++ b/Artura/Main/GamesView.swift
+@@ -40,6 +40,7 @@ enum GameKind: String, Identifiable, CaseIterable {
+ 
+ struct GamesView: View {
+     @EnvironmentObject private var user: UserStore
++    @Environment(\.horizontalSizeClass) private var sizeClass
+     @State private var game: GameKind?
+ 
+     /// The daily challenge rotates through the four games.
+@@ -53,7 +54,7 @@ struct GamesView: View {
+             VStack(alignment: .leading, spacing: 12) {
+                 ZStack(alignment: .topLeading) {
+                     ArtImage(name: "ill_musee", anchor: UnitPoint(x: 0.5, y: 0.1))
+-                        .frame(height: 160)
++                        .frame(height: sizeClass == .regular ? 230 : 160)
+                         .clipShape(ArcHeaderShape())
+                     // White pill over the illustration in both appearances, so the text stays dark.
+                     Text(L("Games"))
+@@ -64,6 +65,7 @@ struct GamesView: View {
+                         .background(Capsule().fill(.white))
+                         .padding(.leading, 16)
+                         .padding(.top, 60)
++                        .pageColumn()
+                 }
+ 
+                 VStack(alignment: .leading, spacing: 12) {
+@@ -80,6 +82,7 @@ struct GamesView: View {
+                 .padding(.horizontal, 24)
+                 .padding(.top, -20)
+                 .padding(.bottom, 24)
++                .pageColumn()
+             }
+         }
+         .scrollIndicators(.hidden)
+@@ -211,9 +214,11 @@ struct GameHost: View {
+                     }
+                     .id(round)
+                 }
++                .pageColumn()
+                 .transition(.opacity)
+             }
+         }
++        .edgeToEdge()
+         .onAppear { Haptics.soft() }
+     }
+ 
+diff --git a/Artura/Main/LessonLink.swift b/Artura/Main/LessonLink.swift
+index a39f8d14..af453dd9 100644
+--- a/Artura/Main/LessonLink.swift
++++ b/Artura/Main/LessonLink.swift
+@@ -1,13 +1,16 @@
+ import SwiftUI
+ import UIKit
+ 
+-/// The lesson asked for from the widget (`WidgetLink`). It waits until the app can show it: after the launch
++/// The lesson asked for from the widget (`WidgetLink`) or a reminder (`ReminderTap`). It waits until the app can show it: after the launch
+ /// screen, the onboarding, the catalog. It then opens above whatever is on screen, which is found again on closing.
+ @MainActor
+ final class LessonLink: ObservableObject {
+     static let shared = LessonLink()
+ 
+-    /// Id of the artwork to open.
++    /// Stands for the artwork of the day the app is opened, whatever it is (reminders without a name).
++    nonisolated static let today = "today"
++
++    /// Id of the artwork to open, or `today`.
+     @Published private(set) var requested: String?
+     private var opening: Task<Void, Never>?
+ 
+@@ -16,14 +19,16 @@ final class LessonLink: ObservableObject {
+         requested = AppDebug.string("openArtwork")
+     }
+ 
+-    func request(_ id: String) {
+-        Analytics.track("widget_opened", ["artwork": id])
++    func request(_ id: String, from source: String = "widget") {
++        Analytics.track("\(source)_opened", ["artwork": id])
+         requested = id
+     }
+ 
+     /// Opens the lesson asked for, if there is one. `screen` gives the lesson the environment of the app.
+     func open<Screen: View>(from content: ContentStore, screen: @escaping (Artwork) -> Screen) {
+-        guard let id = requested, let artwork = content.artwork(id) else { return }
++        guard let asked = requested,
++              let artwork = asked == Self.today ? content.artworkOfTheDay : content.artwork(asked) else { return }
++        let id = artwork.id
+         requested = nil
+         opening?.cancel()
+         // Already reading it: the lesson stays where it was.
+diff --git a/Artura/Main/MainTabView.swift b/Artura/Main/MainTabView.swift
+index 9aab8767..d84a2e58 100644
+--- a/Artura/Main/MainTabView.swift
++++ b/Artura/Main/MainTabView.swift
+@@ -83,10 +83,12 @@ struct MainTabView: View {
+             }
+             .padding(.horizontal, 8)
+             .padding(.top, 6)
++            .pageColumn()
+             .background(Palette.bg.ignoresSafeArea(edges: .bottom))
+             .overlay(alignment: .top) { Rectangle().fill(Color(light: 0xEFE9E5, dark: 0x2E2B29)).frame(height: 1) }
+         }
+         .background(Palette.bg)
++        .edgeToEdge()
+         .onAppear {
+             content.activateCatalog()
+             // A special offer may appear a few seconds after arriving (see `PromoCenter`).
+@@ -102,14 +104,17 @@ struct CourseFlow: View {
+     @EnvironmentObject private var content: ContentStore
+     @Environment(\.dismiss) private var dismiss
+     let artwork: Artwork
++    /// Opened from the widget or a reminder: read in full, whatever was read before today.
++    private let alwaysFree: Bool
+ 
+     @State private var ready: Artwork?
+     @State private var failed = false
+     @State private var attempt = 0
+     @StateObject private var opened: OpenLesson
+ 
+-    init(artwork: Artwork) {
++    init(artwork: Artwork, alwaysFree: Bool = false) {
+         self.artwork = artwork
++        self.alwaysFree = alwaysFree
+         _opened = StateObject(wrappedValue: OpenLesson(artwork.id))
+         _ready = State(initialValue: artwork.lesson.isEmpty ? nil : artwork)
+     }
+@@ -118,12 +123,13 @@ struct CourseFlow: View {
+         ZStack {
+             Palette.bg.ignoresSafeArea()
+             if let ready {
+-                CourseContent(artwork: ready)
++                CourseContent(artwork: ready, alwaysFree: alwaysFree || artwork.id == content.artworkOfTheDay?.id)
+                     .transition(.opacity)
+             } else {
+                 waiting
+             }
+         }
++        .edgeToEdge()
+         .onAppear { Haptics.press() }
+         .task(id: attempt) {
+             guard ready == nil else { return }
+@@ -178,6 +184,7 @@ struct CourseFlow: View {
+         }
+         .padding(.horizontal, 24)
+         .padding(.top, 8)
++        .pageColumn()
+     }
+ }
+ 
+@@ -196,6 +203,8 @@ private struct CourseContent: View {
+     @Environment(\.dismiss) private var dismiss
+     @Environment(\.requestReview) private var requestReview
+     let artwork: Artwork
++    /// The artwork of the day, and the one of the widget or a reminder, are always free.
++    let alwaysFree: Bool
+ 
+     @State private var phase = 0
+     @State private var score = 0
+@@ -252,7 +261,7 @@ private struct CourseContent: View {
+         .onAppear {
+             user.markOpened(artwork.id)
+             RatingPrompt.noteOpened(artwork.id)
+-            if !pro.isPro { freeToday = user.claimFreeLesson(artwork.id) }
++            if !pro.isPro { freeToday = user.claimFreeLesson(artwork.id) || alwaysFree }
+         }
+         .fullScreenCover(item: $wall) { kind in
+             switch kind {
+@@ -327,6 +336,7 @@ struct ResultView: View {
+             .multilineTextAlignment(.center)
+             .padding(.horizontal, 24)
+             .padding(.bottom, 16)
++            .pageColumn()
+         }
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
+         .background(Palette.bg)
+diff --git a/Artura/Main/ProfileView.swift b/Artura/Main/ProfileView.swift
+index 193efb21..72208e99 100644
+--- a/Artura/Main/ProfileView.swift
++++ b/Artura/Main/ProfileView.swift
+@@ -98,6 +98,7 @@ struct ProfileView: View {
+                 .padding(.horizontal, 24)
+                 .padding(.top, -30)
+                 .padding(.bottom, 24)
++                .pageColumn()
+             }
+         }
+         .defaultScrollAnchor(AppDebug.string("profileScroll") == "bottom" ? .bottom : .top)
+diff --git a/Artura/Main/PromoOfferScreen.swift b/Artura/Main/PromoOfferScreen.swift
+index 7dd2bffd..3e8df030 100644
+--- a/Artura/Main/PromoOfferScreen.swift
++++ b/Artura/Main/PromoOfferScreen.swift
+@@ -126,6 +126,7 @@ struct PromoOfferScreen: View {
+             actions
+             Spacer(minLength: 0)
+         }
++        .frame(maxWidth: 520)
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
+         .background(Color.white.ignoresSafeArea())
+     }
+diff --git a/Artura/Onboarding/OnboardingFlow.swift b/Artura/Onboarding/OnboardingFlow.swift
+index 64d84240..897e1e00 100644
+--- a/Artura/Onboarding/OnboardingFlow.swift
++++ b/Artura/Onboarding/OnboardingFlow.swift
+@@ -509,6 +509,7 @@ struct HeroScaffold<Content: View>: View {
+             ArtImage(name: image, zoom: drift ? 1.07 : 1)
+                 .frame(height: imageHeight)
+                 .clipShape(ArcHeaderShape())
++                .bleeds()
+                 .ignoresSafeArea(edges: .top)
+ 
+             VStack(spacing: 10) {
+diff --git a/Artura/Onboarding/OnboardingIntro.swift b/Artura/Onboarding/OnboardingIntro.swift
+index 6d4faae4..b6c18ee3 100644
+--- a/Artura/Onboarding/OnboardingIntro.swift
++++ b/Artura/Onboarding/OnboardingIntro.swift
+@@ -284,7 +284,7 @@ struct QuotesScreen: View {
+         .padding(.horizontal, 24)
+         .padding(.bottom, 16)
+         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+-        .background(Color.black.ignoresSafeArea())
++        .background(Color.black.bleeds().ignoresSafeArea())
+         .contentShape(Rectangle())
+         .onTapGesture(perform: advance)
+         .accessibilityAddTraits(.isButton)
+diff --git a/Artura/Onboarding/OnboardingPaywall.swift b/Artura/Onboarding/OnboardingPaywall.swift
+index 1e39ceff..325b0a59 100644
+--- a/Artura/Onboarding/OnboardingPaywall.swift
++++ b/Artura/Onboarding/OnboardingPaywall.swift
+@@ -1147,75 +1147,80 @@ struct PaywallScreen: View {
+                 .accessibilityLabel(L("Close and continue for free"))
+                 .padding(.trailing, 16)
+                 .padding(.top, 8)
++                .insideSides()
+             }
+ 
+-            VStack(spacing: 14) {
+-                Text(L("Start your %@ days of Artura Pro", "\(pro.trialDays)"))
+-                    .font(.aTitleSmall).foregroundStyle(Palette.ink).multilineTextAlignment(.center)
+-
+-                VStack(alignment: .leading, spacing: 9) {
+-                    ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
+-                        HStack(spacing: 10) {
+-                            Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
+-                            Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++            VStack(spacing: 0) {
++                VStack(spacing: 14) {
++                    Text(L("Start your %@ days of Artura Pro", "\(pro.trialDays)"))
++                        .font(.aTitleSmall).foregroundStyle(Palette.ink).multilineTextAlignment(.center)
++
++                    VStack(alignment: .leading, spacing: 9) {
++                        ForEach(Array(benefits.enumerated()), id: \.offset) { i, benefit in
++                            HStack(spacing: 10) {
++                                Image(systemName: "checkmark").font(.system(size: 14, weight: .bold)).foregroundStyle(Palette.green)
++                                Text(benefit).font(.figtree(15)).foregroundStyle(Palette.ink)
++                            }
++                            .appearUp(0.06 * Double(i))
+                         }
+-                        .appearUp(0.06 * Double(i))
+                     }
+-                }
+-                .frame(maxWidth: .infinity, alignment: .leading)
+-                .padding(.horizontal, 6)
++                    .frame(maxWidth: .infinity, alignment: .leading)
++                    .padding(.horizontal, 6)
+ 
+-                planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.yearly?.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
+-                    yearlySelected = true
+-                }
+-                planRow(title: L("Monthly"), price: pro.monthly.map { L("%@ per month", $0.displayPrice) }, badge: nil, selected: !yearlySelected) {
+-                    yearlySelected = false
+-                }
+-                if let error = pro.lastError {
+-                    Text(error).font(.aCaption).foregroundStyle(Palette.red)
+-                }
+-            }
+-            .padding(.horizontal, 24)
+-            .padding(.top, -20)
+-
+-            Spacer(minLength: 12)
+-
+-            VStack(spacing: 2) {
+-                Button {
+-                    purchase()
+-                } label: {
+-                    if pro.isPurchasing {
+-                        ProgressView().tint(.white)
+-                    } else if let product = selectedProduct, product.trialDays == nil {
+-                        // The monthly plan has no free trial.
+-                        Text(L("Continue"))
+-                    } else {
+-                        Text(L("Start free trial"))
++                    planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.yearly?.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
++                        yearlySelected = true
++                    }
++                    planRow(title: L("Monthly"), price: pro.monthly.map { L("%@ per month", $0.displayPrice) }, badge: nil, selected: !yearlySelected) {
++                        yearlySelected = false
++                    }
++                    if let error = pro.lastError {
++                        Text(error).font(.aCaption).foregroundStyle(Palette.red)
+                     }
+                 }
+-                .buttonStyle(.primary)
+-                .disabled(selectedProduct == nil || pro.isPurchasing)
+-                .opacity(selectedProduct == nil ? 0.4 : 1)
+-
+-                TextLinkButton(title: L("Not now"), action: close)
+-                Button(L("Restore purchases")) {
+-                    Task {
+-                        await pro.restore()
+-                        if pro.isPro {
+-                            Haptics.success()
+-                            onClose()
++                .padding(.horizontal, 24)
++                .padding(.top, -20)
++
++                Spacer(minLength: 12)
++
++                VStack(spacing: 2) {
++                    Button {
++                        purchase()
++                    } label: {
++                        if pro.isPurchasing {
++                            ProgressView().tint(.white)
++                        } else if let product = selectedProduct, product.trialDays == nil {
++                            // The monthly plan has no free trial.
++                            Text(L("Continue"))
++                        } else {
++                            Text(L("Start free trial"))
+                         }
+                     }
++                    .buttonStyle(.primary)
++                    .disabled(selectedProduct == nil || pro.isPurchasing)
++                    .opacity(selectedProduct == nil ? 0.4 : 1)
++
++                    TextLinkButton(title: L("Not now"), action: close)
++                    Button(L("Restore purchases")) {
++                        Task {
++                            await pro.restore()
++                            if pro.isPro {
++                                Haptics.success()
++                                onClose()
++                            }
++                        }
++                    }
++                    .font(.figtree(12))
++                    .foregroundStyle(Palette.muted)
++                    .frame(minHeight: 44)
+                 }
+-                .font(.figtree(12))
+-                .foregroundStyle(Palette.muted)
+-                .frame(minHeight: 44)
++                .padding(.horizontal, 24)
++                .padding(.bottom, 4)
+             }
+-            .padding(.horizontal, 24)
+-            .padding(.bottom, 4)
++            .pageColumn()
+         }
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
+         .background(Palette.bg)
++        .edgeToEdge()
+         .task {
+             if pro.products.isEmpty { await pro.loadProducts() }
+         }
+diff --git a/Artura/Onboarding/OnboardingSetup.swift b/Artura/Onboarding/OnboardingSetup.swift
+index 085d3bf8..e3e620f5 100644
+--- a/Artura/Onboarding/OnboardingSetup.swift
++++ b/Artura/Onboarding/OnboardingSetup.swift
+@@ -777,6 +777,7 @@ struct AccountScreen: View {
+                 ArtImage(name: "ill_galerie", anchor: UnitPoint(x: 0.5, y: 0.7))
+                     .frame(height: 320)
+                     .clipShape(ArcHeaderShape())
++                    .bleeds()
+                     .ignoresSafeArea(edges: .top)
+                 HStack {
+                     Button(action: onBack) {
+diff --git a/Artura/Review/ReviewSessionView.swift b/Artura/Review/ReviewSessionView.swift
+index e600d33f..a26abfcd 100644
+--- a/Artura/Review/ReviewSessionView.swift
++++ b/Artura/Review/ReviewSessionView.swift
+@@ -4,6 +4,7 @@ import SwiftUI
+ struct ReviewSessionView: View {
+     @EnvironmentObject private var user: UserStore
+     @Environment(\.dismiss) private var dismiss
++    @Environment(\.horizontalSizeClass) private var sizeClass
+     let deck: ReviewDeck
+ 
+     @State private var index = 0
+@@ -32,8 +33,10 @@ struct ReviewSessionView: View {
+                         .id(index)
+                         .transition(.opacity)
+                 }
++                .pageColumn()
+             }
+         }
++        .edgeToEdge()
+         .onAppear { Haptics.soft() }
+     }
+ 
+@@ -71,7 +74,7 @@ struct ReviewSessionView: View {
+ 
+                     if let image = card.image {
+                         ArtImage(name: image, anchor: card.anchor)
+-                            .frame(height: card.statement == nil ? 200 : 150)
++                            .frame(height: (card.statement == nil ? 200 : 150) * (sizeClass == .regular ? 1.4 : 1))
+                             .clipShape(RoundedRectangle(cornerRadius: 20))
+                     }
+                     if let statement = card.statement {
+diff --git a/Artura/Review/ReviewView.swift b/Artura/Review/ReviewView.swift
+index cb5bb29e..b037c47e 100644
+--- a/Artura/Review/ReviewView.swift
++++ b/Artura/Review/ReviewView.swift
+@@ -65,6 +65,7 @@ struct ReviewView: View {
+                 .padding(.horizontal, 24)
+                 .padding(.top, -30)
+                 .padding(.bottom, 24)
++                .pageColumn()
+             }
+         }
+         .scrollIndicators(.hidden)
+diff --git a/Artura/Services/ReminderPlan.swift b/Artura/Services/ReminderPlan.swift
+new file mode 100644
+index 00000000..acacc062
+--- /dev/null
++++ b/Artura/Services/ReminderPlan.swift
+@@ -0,0 +1,56 @@
++import Foundation
++
++/// When the daily reminders ring, and about which artwork. Dates only: nothing here talks to iOS.
++///
++/// - The coming days whose artwork is known: one reminder each, which names it.
++/// - Later days, if the app stays closed: a reminder without a name, which opens the artwork of that day. iOS
++///   can't start a repeating reminder later than today, so these repeat each month, on the days of the month
++///   that the named ones leave free; the days they take come back once each, as far as iOS keeps them
++///   (64 reminders in all, one of them for the end of the free trial).
++enum ReminderPlan {
++    struct Item: Equatable {
++        var date: DateComponents
++        var repeats = false
++        /// Position in the days given to `items`; nil for a reminder without a name.
++        var named: Int?
++    }
++
++    static let limit = 60
++
++    /// `days`: the coming days whose artwork is known, starting today. `minutes`: time chosen, since midnight.
++    static func items(days: [Date], minutes: Int, now: Date = Date(), timeZone: TimeZone = .current) -> [Item] {
++        var calendar = Calendar(identifier: .gregorian)
++        calendar.timeZone = timeZone
++        func at(_ day: Date, monthly: Bool = false) -> DateComponents {
++            var parts = calendar.dateComponents(monthly ? [.day] : [.year, .month, .day], from: day)
++            // No time zone in the date: the reminder follows the clock of a traveller.
++            parts.calendar = Calendar(identifier: .gregorian)
++            parts.hour = minutes / 60
++            parts.minute = minutes % 60
++            return parts
++        }
++        let today = calendar.startOfDay(for: now)
++        let passed = calendar.component(.hour, from: now) * 60 + calendar.component(.minute, from: now) >= minutes
++
++        var items: [Item] = []
++        var named = Set<Int>()
++        for (index, day) in days.enumerated() where day > today || (day == today && !passed) {
++            items.append(Item(date: at(day), named: index))
++            named.insert(calendar.component(.day, from: day))
++        }
++        // The first day without a name.
++        let first = days.last.flatMap { calendar.date(byAdding: .day, value: 1, to: $0) } ?? (passed
++            ? calendar.date(byAdding: .day, value: 1, to: today) ?? today : today)
++        var monthly = Set<Int>()
++        for offset in 0..<120 {
++            guard items.count < limit, let day = calendar.date(byAdding: .day, value: offset, to: first) else { break }
++            let number = calendar.component(.day, from: day)
++            if !named.contains(number) {
++                if monthly.insert(number).inserted { items.append(Item(date: at(day, monthly: true), repeats: true)) }
++            } else {
++                items.append(Item(date: at(day)))
++            }
++        }
++        return items
++    }
++}
+diff --git a/Artura/Services/Services.swift b/Artura/Services/Services.swift
+index c6e0fe26..6254a114 100644
+--- a/Artura/Services/Services.swift
++++ b/Artura/Services/Services.swift
+@@ -4,29 +4,71 @@ import UserNotifications
+ 
+ // MARK: - Reminders
+ 
++/// Used from the main thread only.
+ enum Reminder {
++    /// What a reminder opens, in its `userInfo` (`ReminderTap`): the id of an artwork, or `LessonLink.today`.
++    static let artworkKey = "artwork"
++    private static let daily = "artura.daily"
++
++    /// Time chosen, in minutes since midnight. Nil when the reminder is off.
++    private static var minutes: Int?
++    /// The artworks of the coming days, as the widget has them.
++    private static var days: [(day: Date, artwork: Artwork)] = []
++
+     static func requestPermission() async -> Bool {
+         let center = UNUserNotificationCenter.current()
+         return (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
+     }
+ 
+-    /// Schedules the daily notification at the chosen time (minutes since midnight).
+-    static func scheduleDaily(atMinutes minutes: Int) {
+-        let center = UNUserNotificationCenter.current()
+-        center.removePendingNotificationRequests(withIdentifiers: ["artura.daily"])
+-        let content = UNMutableNotificationContent()
+-        content.title = L("Your artwork of the day is waiting")
+-        content.body = L("Five minutes to look, understand, and remember.")
+-        content.sound = .default
+-        var components = DateComponents()
+-        components.hour = minutes / 60
+-        components.minute = minutes % 60
+-        let trigger = UNCalendarNotificationTrigger(dateMatching: components, repeats: true)
+-        center.add(UNNotificationRequest(identifier: "artura.daily", content: content, trigger: trigger))
++    /// Schedules the daily reminders at the chosen time (minutes since midnight).
++    static func scheduleDaily(atMinutes chosen: Int) {
++        minutes = chosen
++        plan()
+     }
+ 
+     static func cancelDaily() {
+-        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["artura.daily"])
++        minutes = nil
++        removeDaily()
++    }
++
++    /// The setting saved in the profile, each time the app comes to the front.
++    static func restore(on: Bool, minutes chosen: Int) {
++        guard on else { return }
++        scheduleDaily(atMinutes: chosen)
++    }
++
++    /// The artworks of the coming days, in the app's language: the reminders name them.
++    static func update(_ coming: [(day: Date, artwork: Artwork)]) {
++        days = coming
++        plan()
++    }
++
++    /// All the reminders are written again each time: always the artworks and the language of now, never twice the same day.
++    private static func plan() {
++        guard let minutes else { return }
++        removeDaily()
++        let center = UNUserNotificationCenter.current()
++        for (index, item) in ReminderPlan.items(days: days.map(\.day), minutes: minutes).enumerated() {
++            let content = UNMutableNotificationContent()
++            content.title = L("Your artwork of the day is waiting")
++            if let named = item.named {
++                let artwork = days[named].artwork
++                content.body = "\(artwork.title) · \(artwork.artist)"
++                content.userInfo = [artworkKey: artwork.id]
++            } else {
++                content.body = L("Five minutes to look, understand, and remember.")
++                content.userInfo = [artworkKey: LessonLink.today]
++            }
++            content.sound = .default
++            let trigger = UNCalendarNotificationTrigger(dateMatching: item.date, repeats: item.repeats)
++            center.add(UNNotificationRequest(identifier: "\(daily).\(index)", content: content, trigger: trigger))
++        }
++    }
++
++    private static func removeDaily() {
++        // "artura.daily" alone: the reminder of the versions before 2.7.2, the same every day.
++        let ids = [daily] + (0..<ReminderPlan.limit).map { "\(daily).\($0)" }
++        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ids)
+     }
+ 
+     /// Notifies one day before the free trial ends (3 days by default).
+@@ -42,6 +84,20 @@ enum Reminder {
+     }
+ }
+ 
++/// A reminder was tapped: the lesson of its artwork opens (`LessonLink`), even if the app was closed.
++final class ReminderTap: NSObject, UNUserNotificationCenterDelegate {
++    static let shared = ReminderTap()
++
++    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
++                                withCompletionHandler completionHandler: @escaping () -> Void) {
++        let id = response.notification.request.content.userInfo[Reminder.artworkKey] as? String
++        if let id, response.actionIdentifier == UNNotificationDefaultActionIdentifier {
++            Task { @MainActor in LessonLink.shared.request(id, from: "reminder") }
++        }
++        completionHandler()
++    }
++}
++
+ // MARK: - Artura Pro subscription (StoreKit 2)
+ 
+ /// The 3 products the paywalls show. They come from RevenueCat's current offering, so a price or free
+diff --git a/android/app/build.gradle.kts b/android/app/build.gradle.kts
+index 7e4a0cf4..cbf6e977 100644
+--- a/android/app/build.gradle.kts
++++ b/android/app/build.gradle.kts
+@@ -25,8 +25,8 @@ android {
+         targetSdk = 36
+         // Each upload to Google Play needs a higher number (153 is online). This one is used by Android Studio:
+         // raise it before each upload. The release workflow passes its own (200 + its run number).
+-        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 154
+-        versionName = "2.7.1"
++        versionCode = System.getenv("ANDROID_VERSION_CODE")?.toIntOrNull() ?: 155
++        versionName = "2.7.2"
+     }
+ 
+     signingConfigs {
+diff --git a/android/app/src/main/AndroidManifest.xml b/android/app/src/main/AndroidManifest.xml
+index d9d590a4..f39185b9 100644
+--- a/android/app/src/main/AndroidManifest.xml
++++ b/android/app/src/main/AndroidManifest.xml
+@@ -45,10 +45,13 @@
+             <intent-filter>
+                 <action android:name="android.intent.action.BOOT_COMPLETED" />
+                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
++                <action android:name="android.intent.action.TIME_SET" />
++                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+             </intent-filter>
+         </receiver>
+ 
+         <!-- "Artwork of the day" home screen widget (widget/ArturaWidget.kt). -->
++        <receiver android:name=".widget.WidgetMidnightReceiver" android:exported="false" />
+         <receiver
+             android:name=".widget.DailyArtworkWidgetReceiver"
+             android:exported="true"
+diff --git a/android/app/src/main/java/com/vikstudios/artura/app/MainActivity.kt b/android/app/src/main/java/com/vikstudios/artura/app/MainActivity.kt
+index 5ab8ef09..312a1e8c 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/app/MainActivity.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/app/MainActivity.kt
+@@ -113,7 +113,7 @@ class MainActivity : ComponentActivity() {
+             AppGraph.user.applyDebug { OnboardingDebug.prepare(AppDebug.prepare(it)) }
+             // A web purchase link that opened the app (not again when the screen is recreated).
+             RevenueCatBridge.redeem(intent)
+-            // The widget was tapped: its lesson.
++            // The widget or a reminder was tapped: its lesson.
+             LessonLink.read(intent)
+         }
+         val graph = AppGraph
+@@ -215,14 +215,17 @@ fun RootView() {
+ 
+     CompositionLocalProvider(LocalCoverHost provides host) {
+         Box(Modifier.fillMaxSize().background(Palette.bg), contentAlignment = Alignment.TopCenter) {
+-            // On tablets, the interface keeps a phone width, centered.
+-            Box(Modifier.widthIn(max = 520.dp).fillMaxSize()) {
++            Box(Modifier.fillMaxSize()) {
+                 AnimatedContent(
+                     targetState = user.profile.onboarded,
+                     transitionSpec = { fadeIn(tween(240)) togetherWith fadeOut(tween(240)) },
+                     label = "root",
+                 ) { onboarded ->
+-                    if (onboarded) MainTabView() else OnboardingFlow()
++                    if (onboarded) MainTabView()
++                    // On tablets, the onboarding keeps a phone width, centered. The rest uses the whole screen.
++                    else Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
++                        Box(Modifier.widthIn(max = 520.dp).fillMaxSize()) { OnboardingFlow() }
++                    }
+                 }
+                 LinkedLesson(ready = !splash && user.profile.onboarded)
+                 CoverLayer(host)
+diff --git a/android/app/src/main/java/com/vikstudios/artura/core/Components.kt b/android/app/src/main/java/com/vikstudios/artura/core/Components.kt
+index aa26a73c..906b2aeb 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/core/Components.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/core/Components.kt
+@@ -1,5 +1,7 @@
+ package com.vikstudios.artura.core
+ 
++import androidx.compose.foundation.layout.fillMaxHeight
++import androidx.compose.ui.unit.coerceAtLeast
+ import androidx.compose.ui.unit.LayoutDirection
+ import androidx.compose.ui.platform.LocalLayoutDirection
+ import androidx.compose.runtime.CompositionLocalProvider
+@@ -223,7 +225,7 @@ fun StreakChip(days: Int) {
+         horizontalArrangement = Arrangement.spacedBy(6.dp),
+     ) {
+         Icon(Icons.Rounded.LocalFireDepartment, null, tint = Palette.orange, modifier = Modifier.size(20.dp))
+-        Text(if (days == 1) L("1 day") else L("%@ days", "$days"), style = figtree(14, FontWeight.SemiBold), color = Palette.ink)
++        Text(if (days == 1) L("1 day") else L("%@ days", "$days"), style = figtree(14, FontWeight.SemiBold), color = Palette.ink, maxLines = 1)
+     }
+ }
+ 
+@@ -351,12 +353,14 @@ fun RemoteImage(
+ fun SkyHeader(height: Dp = 196.dp, content: @Composable () -> Unit) {
+     val drift by rememberInfiniteTransition(label = "sky").animateFloat(
+         0f, 1f, infiniteRepeatable(tween(4000), RepeatMode.Reverse), label = "drift")
+-    Box(Modifier.fillMaxWidth().height(height).clip(ArcHeaderShape).background(Palette.sky)) {
+-        Box(Modifier.offset(x = (244 + 14 * drift).dp, y = 52.dp).size(70.dp, 26.dp).clip(CircleShape).background(Palette.skyLight))
++    BoxWithConstraints(Modifier.fillMaxWidth().height(height).clip(ArcHeaderShape).background(Palette.sky)) {
++        // Wider than a phone: the clouds on the right stay at the edge.
++        val more = (maxWidth - 440.dp).coerceAtLeast(0.dp)
++        Box(Modifier.offset(x = (244 + 14 * drift).dp + more * 0.8f, y = 52.dp).size(70.dp, 26.dp).clip(CircleShape).background(Palette.skyLight))
+         Box(Modifier.offset(x = (-30).dp, y = height - 64.dp).size(120.dp).clip(CircleShape).background(Palette.cloud))
+-        Box(Modifier.offset(x = 290.dp, y = height - 58.dp).size(110.dp).clip(CircleShape).background(Palette.cloud))
+-        Box(Modifier.offset(x = 350.dp, y = height - 76.dp).size(90.dp).clip(CircleShape).background(Palette.cloud))
+-        content()
++        Box(Modifier.offset(x = 290.dp + more, y = height - 58.dp).size(110.dp).clip(CircleShape).background(Palette.cloud))
++        Box(Modifier.offset(x = 350.dp + more, y = height - 76.dp).size(90.dp).clip(CircleShape).background(Palette.cloud))
++        Box(Modifier.fillMaxHeight().pageColumn()) { content() }
+     }
+ }
+ 
+@@ -396,7 +400,7 @@ fun ProLocked(title: String, message: (trialDays: Int) -> String, content: @Comp
+                     .pointerInput(Unit) {}
+             )
+             Column(
+-                Modifier.align(Alignment.Center).padding(horizontal = 28.dp).fillMaxWidth()
++                Modifier.align(Alignment.Center).pageColumn(480.dp).padding(horizontal = 28.dp).fillMaxWidth()
+                     .shadow(24.dp, RoundedCornerShape(24.dp)).clip(RoundedCornerShape(24.dp)).background(Palette.bg).padding(22.dp),
+                 horizontalAlignment = Alignment.CenterHorizontally,
+                 verticalArrangement = Arrangement.spacedBy(12.dp),
+diff --git a/android/app/src/main/java/com/vikstudios/artura/core/WideLayout.kt b/android/app/src/main/java/com/vikstudios/artura/core/WideLayout.kt
+new file mode 100644
+index 00000000..d53be61d
+--- /dev/null
++++ b/android/app/src/main/java/com/vikstudios/artura/core/WideLayout.kt
+@@ -0,0 +1,83 @@
++package com.vikstudios.artura.core
++
++import android.graphics.drawable.Drawable
++import androidx.compose.foundation.layout.Box
++import androidx.compose.foundation.layout.aspectRatio
++import androidx.compose.foundation.layout.fillMaxWidth
++import androidx.compose.foundation.layout.widthIn
++import androidx.compose.foundation.layout.wrapContentWidth
++import androidx.compose.foundation.shape.RoundedCornerShape
++import androidx.compose.runtime.Composable
++import androidx.compose.runtime.LaunchedEffect
++import androidx.compose.runtime.getValue
++import androidx.compose.runtime.mutableFloatStateOf
++import androidx.compose.runtime.remember
++import androidx.compose.runtime.setValue
++import androidx.compose.ui.Alignment
++import androidx.compose.ui.Modifier
++import androidx.compose.ui.composed
++import androidx.compose.ui.draw.clip
++import androidx.compose.ui.draw.drawBehind
++import androidx.compose.ui.geometry.Offset
++import androidx.compose.ui.geometry.Size
++import androidx.compose.ui.graphics.Color
++import androidx.compose.ui.layout.layout
++import androidx.compose.ui.platform.LocalConfiguration
++import androidx.compose.ui.platform.LocalContext
++import androidx.compose.ui.unit.Dp
++import androidx.compose.ui.unit.dp
++import androidx.core.content.ContextCompat
++import coil.imageLoader
++import coil.request.ImageRequest
++import com.vikstudios.artura.data.Artwork
++
++// Wide screens (tablets, open foldables), port of WideLayout.swift: headers cross the whole screen, texts and
++// buttons stay in a readable column in the middle.
++
++/** True from 600 dp: tablets and open foldables. */
++@Composable
++fun isWideScreen(): Boolean = LocalConfiguration.current.screenWidthDp >= 600
++
++/** Keeps the content in a readable column, in the middle of a wide screen. Changes nothing on a phone. */
++fun Modifier.pageColumn(max: Dp = 640.dp): Modifier =
++    fillMaxWidth().wrapContentWidth(Alignment.CenterHorizontally).widthIn(max = max).fillMaxWidth()
++
++/** Crosses the whole screen from inside the onboarding column. */
++fun Modifier.bleeds(): Modifier = composed {
++    val screen = LocalConfiguration.current.screenWidthDp
++    if (screen < 600) Modifier
++    else Modifier.layout { measurable, constraints ->
++        val width = maxOf(screen.dp.roundToPx(), constraints.maxWidth)
++        val placeable = measurable.measure(constraints.copy(minWidth = width, maxWidth = width))
++        layout(constraints.maxWidth, placeable.height) { placeable.place((constraints.maxWidth - placeable.width) / 2, 0) }
++    }
++}
++
++/** A color behind the content and beyond the onboarding column, on both sides. */
++fun Modifier.bleedingBackground(color: Color): Modifier = drawBehind {
++    drawRect(color, Offset(-size.width * 3, 0f), Size(size.width * 7, size.height))
++}
++
++/**
++ * The whole painting, never cropped, at most `maxHeight` tall. For wide screens, where a full-width frame of a
++ * phone's height would only show a strip of it.
++ */
++@Composable
++fun WholePainting(artwork: Artwork, maxHeight: Dp, modifier: Modifier = Modifier) {
++    val context = LocalContext.current
++    var ratio by remember(artwork.image) { mutableFloatStateOf(4f / 3f) }
++    val id = if (artwork.image.startsWith("http")) 0 else drawableId(artwork.image)
++    LaunchedEffect(artwork.image) {
++        val picture: Drawable? = if (id != 0) ContextCompat.getDrawable(context, id)
++        else context.imageLoader.execute(ImageRequest.Builder(context).data(artwork.image).build()).drawable
++        if (picture != null && picture.intrinsicWidth > 0 && picture.intrinsicHeight > 0) {
++            ratio = picture.intrinsicWidth.toFloat() / picture.intrinsicHeight
++        }
++    }
++    Box(modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
++        ArtImage(
++            artwork.image,
++            Modifier.widthIn(max = maxHeight * ratio).fillMaxWidth().aspectRatio(ratio).clip(RoundedCornerShape(16.dp)).zoomable(artwork),
++        )
++    }
++}
+diff --git a/android/app/src/main/java/com/vikstudios/artura/feed/FeedFilter.kt b/android/app/src/main/java/com/vikstudios/artura/feed/FeedFilter.kt
+index cde1e929..aa01f57a 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/feed/FeedFilter.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/feed/FeedFilter.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.feed
+ 
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.animation.animateColorAsState
+ import androidx.compose.animation.core.Animatable
+ import androidx.compose.animation.core.tween
+@@ -177,7 +178,7 @@ fun SheetPanel(onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Uni
+             Column(
+                 Modifier
+                     .weight(1f)
+-                    .fillMaxWidth()
++                    .pageColumn()
+                     .graphicsLayer { translationY = drag.value }
+                     .background(Palette.bg, RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp))
+                     .clickable(remember { MutableInteractionSource() }, null) {}
+diff --git a/android/app/src/main/java/com/vikstudios/artura/feed/HomeFeedView.kt b/android/app/src/main/java/com/vikstudios/artura/feed/HomeFeedView.kt
+index ce3f4dc7..6c17a824 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/feed/HomeFeedView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/feed/HomeFeedView.kt
+@@ -1,5 +1,8 @@
+ package com.vikstudios.artura.feed
+ 
++import androidx.compose.foundation.layout.fillMaxHeight
++import androidx.compose.foundation.layout.BoxWithConstraints
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.animation.core.Animatable
+ import androidx.compose.animation.core.RepeatMode
+ import androidx.compose.animation.core.animateFloat
+@@ -217,7 +220,7 @@ fun HomeFeedView(onExplore: () -> Unit, onReview: () -> Unit) {
+             // Blue header behind the buttons, up to the top of the screen.
+             Spacer(Modifier.windowInsetsTopHeight(WindowInsets.statusBars))
+             Row(
+-                Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 10.dp),
++                Modifier.pageColumn(1040.dp).padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 10.dp),
+                 verticalAlignment = Alignment.CenterVertically,
+                 horizontalArrangement = Arrangement.spacedBy(8.dp),
+             ) {
+@@ -305,14 +308,9 @@ fun FeedCard(artwork: Artwork, isDaily: Boolean = false, showHint: Boolean = fal
+         }
+     }
+ 
+-    Column(Modifier.fillMaxSize().padding(horizontal = 24.dp).padding(bottom = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+-        // Room for the top bar, which floats above the feed.
+-        Spacer(Modifier.height(68.dp))
+-
++    val painting: @Composable (Modifier) -> Unit = { modifier ->
+         Box(
+-            Modifier
+-                .fillMaxWidth()
+-                .weight(1f)
++            modifier
+                 .heightIn(min = 160.dp)
+                 .clip(RoundedCornerShape(28.dp))
+                 .semantics { contentDescription = "${artwork.title}, ${artwork.artist}" }
+@@ -355,13 +353,15 @@ fun FeedCard(artwork: Artwork, isDaily: Boolean = false, showHint: Boolean = fal
+                     .shadow(0.dp),
+             )
+         }
++    }
+ 
++    val texts: @Composable (Boolean) -> Unit = { sideBySide ->
+         Column(Modifier.padding(top = 14.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+             Text(artwork.title, style = figtree(26, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center,
+-                maxLines = 2, overflow = TextOverflow.Ellipsis)
++                maxLines = if (sideBySide) 4 else 2, overflow = TextOverflow.Ellipsis)
+             Text(artwork.meta, style = figtree(15, FontWeight.Medium), color = Palette.muted, textAlign = TextAlign.Center)
+             Text(artwork.teaser, style = figtree(15), color = Palette.muted, textAlign = TextAlign.Center,
+-                maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
++                maxLines = if (sideBySide) 4 else 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
+         }
+ 
+         PillButton(Modifier.padding(top = 14.dp), onClick = onOpen) {
+@@ -392,13 +392,39 @@ fun FeedCard(artwork: Artwork, isDaily: Boolean = false, showHint: Boolean = fal
+                 description = if (saved) L("Remove from saved") else L("Save for later"),
+             )
+         }
++    }
++
++    BoxWithConstraints(Modifier.fillMaxSize()) {
++        // Wide and not very tall (open foldable, tablet on its side): the painting on one side, its texts on the other.
++        val sideBySide = maxWidth >= 700.dp && maxWidth > maxHeight
++        Column(
++            Modifier.fillMaxSize().pageColumn(if (sideBySide) 1040.dp else 640.dp).padding(horizontal = 24.dp).padding(bottom = 6.dp),
++            horizontalAlignment = Alignment.CenterHorizontally,
++        ) {
++            // Room for the top bar, which floats above the feed.
++            Spacer(Modifier.height(68.dp))
+ 
+-        // Swipe hint under the first card.
+-        Icon(
+-            Icons.Rounded.KeyboardArrowUp, null, tint = Palette.muted,
+-            modifier = Modifier.padding(top = 4.dp).height(22.dp).width(30.dp)
+-                .graphicsLayer { translationY = nudge * density; alpha = if (showHint) 0.8f else 0f },
+-        )
++            if (sideBySide) {
++                Row(
++                    Modifier.weight(1f).padding(top = 16.dp),
++                    horizontalArrangement = Arrangement.spacedBy(32.dp),
++                    verticalAlignment = Alignment.CenterVertically,
++                ) {
++                    painting(Modifier.weight(1f).fillMaxHeight())
++                    Column(Modifier.width(360.dp), horizontalAlignment = Alignment.CenterHorizontally) { texts(true) }
++                }
++            } else {
++                painting(Modifier.fillMaxWidth().weight(1f))
++                texts(false)
++            }
++
++            // Swipe hint under the first card.
++            Icon(
++                Icons.Rounded.KeyboardArrowUp, null, tint = Palette.muted,
++                modifier = Modifier.padding(top = 4.dp).height(22.dp).width(30.dp)
++                    .graphicsLayer { translationY = nudge * density; alpha = if (showHint) 0.8f else 0f },
++            )
++        }
+     }
+ 
+     val target = zoomed
+@@ -419,7 +445,7 @@ fun FeedEndCard(filtered: Boolean, empty: Boolean, onClearFilter: () -> Unit, on
+     val detail = if (filtered) L("Clear the filter to see every artwork again.")
+     else L("A new artwork arrives tomorrow. Until then, review what you've learned.")
+ 
+-    Column(Modifier.fillMaxSize().padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
++    Column(Modifier.fillMaxSize().pageColumn().padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+         Spacer(Modifier.weight(1f).heightIn(min = 70.dp))
+         MascotBubble(150.dp) {
+             Text(title, style = figtree(24, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)
+diff --git a/android/app/src/main/java/com/vikstudios/artura/games/GameHost.kt b/android/app/src/main/java/com/vikstudios/artura/games/GameHost.kt
+index 4aed19c6..c132f0c2 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/games/GameHost.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/games/GameHost.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.games
+ 
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.animation.AnimatedContent
+ import androidx.compose.animation.fadeIn
+ import androidx.compose.animation.fadeOut
+@@ -120,7 +121,7 @@ fun GameHost(kind: GameKind, onDismiss: () -> Unit) {
+                 onDone = onDismiss,
+             )
+         } else {
+-            Column(Modifier.fillMaxSize().background(Palette.bg).statusBarsPadding().navigationBarsPadding()) {
++            Column(Modifier.fillMaxSize().background(Palette.bg).pageColumn().statusBarsPadding().navigationBarsPadding()) {
+                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                     Box(
+                         Modifier.size(44.dp).clip(CircleShape).background(Palette.card).pressable { onDismiss() },
+diff --git a/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt b/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt
+index 2c589c87..b03bb538 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.learn
+ 
++import com.vikstudios.artura.core.pageColumn
+ import android.app.Activity
+ import androidx.compose.animation.core.animateFloatAsState
+ import androidx.compose.animation.core.tween
+@@ -122,7 +123,7 @@ fun LessonPaywall(
+         }
+ 
+         Column(
+-            Modifier.padding(horizontal = 24.dp).offset(y = (-24).dp).appearUp(0.05),
++            Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-24).dp).appearUp(0.05),
+             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp),
+         ) {
+             Text(title, style = figtree(28, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
+@@ -131,7 +132,7 @@ fun LessonPaywall(
+         }
+ 
+         Column(
+-            Modifier.padding(horizontal = 24.dp).fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Palette.card).padding(16.dp),
++            Modifier.pageColumn().padding(horizontal = 24.dp).clip(RoundedCornerShape(16.dp)).background(Palette.card).padding(16.dp),
+             verticalArrangement = Arrangement.spacedBy(10.dp),
+         ) {
+             Text(L("With Artura Pro, you also unlock:"), style = figtree(15, FontWeight.SemiBold), color = Palette.ink)
+@@ -145,7 +146,7 @@ fun LessonPaywall(
+ 
+         Spacer(Modifier.weight(1f).heightIn(min = 8.dp))
+ 
+-        Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
++        Column(Modifier.pageColumn().padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
+             verticalArrangement = Arrangement.spacedBy(2.dp)) {
+             pro.lastError?.let {
+                 Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center, modifier = Modifier.padding(bottom = 4.dp))
+diff --git a/android/app/src/main/java/com/vikstudios/artura/learn/LessonView.kt b/android/app/src/main/java/com/vikstudios/artura/learn/LessonView.kt
+index 81015781..c259f046 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/learn/LessonView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/learn/LessonView.kt
+@@ -1,5 +1,10 @@
+ package com.vikstudios.artura.learn
+ 
++import androidx.compose.ui.unit.coerceIn
++import androidx.compose.ui.platform.LocalDensity
++import com.vikstudios.artura.core.WholePainting
++import com.vikstudios.artura.core.isWideScreen
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.animation.AnimatedVisibility
+ import androidx.compose.animation.core.tween
+ import androidx.compose.animation.fadeIn
+@@ -161,7 +166,7 @@ fun LessonView(
+             verticalArrangement = Arrangement.spacedBy(10.dp),
+         ) {
+             Row(
+-                Modifier.fillMaxWidth().padding(start = 12.dp, end = 24.dp).height(44.dp),
++                Modifier.pageColumn().padding(start = 12.dp, end = 24.dp).height(44.dp),
+                 verticalAlignment = Alignment.CenterVertically,
+                 horizontalArrangement = Arrangement.spacedBy(12.dp),
+             ) {
+@@ -187,6 +192,7 @@ fun LessonView(
+                     .fillMaxWidth()
+                     .onGloballyPositioned { viewport = it.size.height }
+                     .verticalScroll(scroll)
++                    .pageColumn()
+                     .padding(horizontal = 24.dp)
+                     .padding(top = 4.dp),
+                 verticalArrangement = Arrangement.spacedBy(16.dp),
+@@ -196,7 +202,8 @@ fun LessonView(
+                     Text(artwork.title, style = figtree(28, FontWeight.SemiBold), color = Palette.ink)
+                     Text("${artwork.meta} · ${artwork.museum}", style = AType.small, color = Palette.muted)
+                 }
+-                ArtImage(artwork.image, Modifier.fillMaxWidth().height(270.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
++                if (isWideScreen()) WholePainting(artwork, with(LocalDensity.current) { (viewport * 0.62f).toDp() }.coerceIn(270.dp, 560.dp))
++                else ArtImage(artwork.image, Modifier.fillMaxWidth().height(270.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
+                 artwork.credit?.let { Text(it, style = figtree(11), color = Palette.muted) }
+ 
+                 lesson.take(revealed).forEachIndexed { index, block ->
+@@ -217,7 +224,7 @@ fun LessonView(
+ 
+             PillButton(
+                 if (isDone) finishText else L("Continue"),
+-                Modifier.padding(horizontal = 24.dp).padding(bottom = 16.dp),
++                Modifier.pageColumn().padding(horizontal = 24.dp).padding(bottom = 16.dp),
+             ) {
+                 if (isDone) {
+                     Haptics.success()
+@@ -300,7 +307,7 @@ private fun BlockView(artwork: Artwork, block: LessonBlock) {
+         "image" -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+             ArtImage(
+                 artwork.image,
+-                Modifier.fillMaxWidth().height(220.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork),
++                Modifier.fillMaxWidth().height(if (isWideScreen()) 340.dp else 220.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork),
+                 zoom = (block.zoom ?: 2.0).toFloat(), anchor = block.unitAnchor,
+             )
+             block.caption?.let { Text(it, style = AType.caption, color = Palette.muted) }
+diff --git a/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt b/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt
+index 77905e1b..1f83b6fb 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt
+@@ -1,5 +1,9 @@
+ package com.vikstudios.artura.learn
+ 
++import androidx.compose.ui.platform.LocalConfiguration
++import com.vikstudios.artura.core.WholePainting
++import com.vikstudios.artura.core.isWideScreen
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.animation.AnimatedContent
+ import androidx.compose.animation.AnimatedVisibility
+ import androidx.compose.animation.core.Animatable
+@@ -120,7 +124,7 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
+ 
+     Box(Modifier.fillMaxSize().background(Palette.bg)) {
+         Column(
+-            Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
++            Modifier.fillMaxSize().pageColumn().statusBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
+             verticalArrangement = Arrangement.spacedBy(14.dp),
+         ) {
+             Row(
+@@ -152,7 +156,8 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
+                 }
+             }
+ 
+-            ArtImage(artwork.image, Modifier.fillMaxWidth().height(190.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
++            if (isWideScreen()) WholePainting(artwork, if (LocalConfiguration.current.screenHeightDp > 800) 360.dp else 190.dp)
++            else ArtImage(artwork.image, Modifier.fillMaxWidth().height(190.dp).clip(RoundedCornerShape(16.dp)).zoomable(artwork))
+ 
+             Column(
+                 Modifier.fillMaxWidth().graphicsLayer { translationX = shake.value.dp.toPx() },
+@@ -176,6 +181,7 @@ fun QuizView(artwork: Artwork, onBack: () -> Unit, onFinish: (Int) -> Unit) {
+                     .fillMaxWidth()
+                     .background(Palette.mist, ArcTopShape)
+                     .navigationBarsPadding()
++                    .pageColumn()
+                     .padding(horizontal = 24.dp)
+                     .padding(top = 34.dp, bottom = 16.dp),
+                 verticalArrangement = Arrangement.spacedBy(12.dp),
+diff --git a/android/app/src/main/java/com/vikstudios/artura/main/ExploreView.kt b/android/app/src/main/java/com/vikstudios/artura/main/ExploreView.kt
+index 6bc6365e..51de9cb8 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/main/ExploreView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/main/ExploreView.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.main
+ 
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.foundation.background
+ import androidx.compose.foundation.horizontalScroll
+ import androidx.compose.foundation.layout.Arrangement
+@@ -157,7 +158,7 @@ fun ExploreView() {
+             }
+         }
+ 
+-        val pad = Modifier.padding(horizontal = 24.dp).offset(y = (-16).dp)
++        val pad = Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-16).dp)
+         if (searching) {
+             if (results.isEmpty()) {
+                 item { Text(L("No artwork matches “%@”.", query), style = AType.body, color = Palette.muted, modifier = pad.padding(top = 24.dp)) }
+diff --git a/android/app/src/main/java/com/vikstudios/artura/main/GamesView.kt b/android/app/src/main/java/com/vikstudios/artura/main/GamesView.kt
+index d0ac4adb..ed0935b3 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/main/GamesView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/main/GamesView.kt
+@@ -1,5 +1,7 @@
+ package com.vikstudios.artura.main
+ 
++import com.vikstudios.artura.core.isWideScreen
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.foundation.background
+ import androidx.compose.foundation.border
+ import androidx.compose.foundation.layout.Arrangement
+@@ -72,16 +74,18 @@ private fun GamesContent() {
+     val daily = GameKind.listed[(ContentStore.dayOrdinal() % GameKind.listed.size).toInt()]
+ 
+     Column(Modifier.fillMaxSize().background(Palette.bg).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+-        Box(Modifier.fillMaxWidth().height(160.dp)) {
++        Box(Modifier.fillMaxWidth().height(if (isWideScreen()) 230.dp else 160.dp)) {
+             ArtImage("ill_musee", Modifier.matchParentSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.1f))
+-            Box(
+-                Modifier.padding(start = 16.dp, top = 60.dp).height(40.dp).clip(CircleShape).background(Palette.bg).padding(horizontal = 16.dp),
+-                contentAlignment = Alignment.Center,
+-            ) { Text(L("Games"), style = figtree(22, FontWeight.SemiBold), color = Palette.ink) }
++            Box(Modifier.pageColumn()) {
++                Box(
++                    Modifier.padding(start = 16.dp, top = 60.dp).height(40.dp).clip(CircleShape).background(Palette.bg).padding(horizontal = 16.dp),
++                    contentAlignment = Alignment.Center,
++                ) { Text(L("Games"), style = figtree(22, FontWeight.SemiBold), color = Palette.ink) }
++            }
+         }
+ 
+         Column(
+-            Modifier.padding(horizontal = 24.dp).offset(y = (-20).dp).padding(bottom = 4.dp),
++            Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-20).dp).padding(bottom = 4.dp),
+             verticalArrangement = Arrangement.spacedBy(12.dp),
+         ) {
+             WeekCard(user)
+diff --git a/android/app/src/main/java/com/vikstudios/artura/main/LessonLink.kt b/android/app/src/main/java/com/vikstudios/artura/main/LessonLink.kt
+index e5700e36..fc9ef2dc 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/main/LessonLink.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/main/LessonLink.kt
+@@ -18,20 +18,24 @@ import com.vikstudios.artura.data.Artwork
+ import com.vikstudios.artura.services.Analytics
+ 
+ /**
+- * The lesson asked for from the widget. It waits until the app can show it: after the launch screen, the
++ * The lesson asked for from the widget or a reminder. It waits until the app can show it: after the launch screen, the
+  * onboarding, the catalog. It then opens above whatever is on screen, which is found again on closing.
+  */
+ object LessonLink {
+-    /** Id of the artwork to open. */
++    /** Stands for the artwork of the day the app is opened, whatever it is (reminders without a name). */
++    const val today = "today"
++
++    /** Id of the artwork to open, or `today`. */
+     var requested by mutableStateOf<String?>(null)
+ 
+     /** The lessons on screen. */
+     val open = mutableStateListOf<String>()
+ 
+-    /** What a tap on the widget starts: the app already open is brought back, not opened twice. */
+-    fun intent(context: Context, id: String): Intent = Intent(context, MainActivity::class.java)
++    /** What a tap on the widget or a reminder starts: the app already open is brought back, not opened twice. */
++    fun intent(context: Context, id: String, from: String = "widget"): Intent = Intent(context, MainActivity::class.java)
+         .setAction(Intent.ACTION_VIEW)
+         .setData(Uri.Builder().scheme("artura").authority("artwork").appendPath(id).build())
++        .putExtra("from", from)
+         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+ 
+     fun read(intent: Intent?) {
+@@ -40,12 +44,12 @@ object LessonLink {
+         // Reopened from the recent apps: the same intent comes back, the tap is an old one.
+         if (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return
+         val id = link.lastPathSegment ?: return
+-        Analytics.track("widget_opened", mapOf("artwork" to id))
++        Analytics.track(if (intent.getStringExtra("from") == "reminder") "reminder_opened" else "widget_opened", mapOf("artwork" to id))
+         requested = id
+     }
+ }
+ 
+-/** Shows the lesson asked for from the widget once the app is `ready`. Placed once, at the root. */
++/** Shows the lesson asked for from the widget or a reminder once the app is `ready`. Placed once, at the root. */
+ @Composable
+ fun LinkedLesson(ready: Boolean) {
+     val content = LocalContent.current
+@@ -54,9 +58,9 @@ fun LinkedLesson(ready: Boolean) {
+     LaunchedEffect(LessonLink.requested, ready, content.artworks.size) {
+         val id = LessonLink.requested ?: return@LaunchedEffect
+         if (!ready) return@LaunchedEffect
+-        val artwork = content.artwork(id) ?: return@LaunchedEffect
++        val artwork = (if (id == LessonLink.today) content.artworkOfTheDay else content.artwork(id)) ?: return@LaunchedEffect
+         // Already reading it: the lesson stays where it was.
+-        if (id !in LessonLink.open) {
++        if (artwork.id !in LessonLink.open) {
+             lesson = artwork
+             visible = true
+         }
+@@ -65,6 +69,6 @@ fun LinkedLesson(ready: Boolean) {
+     val shown = lesson ?: return
+     // A new cover for each artwork, so that it opens above the others.
+     key(shown.id) {
+-        FullScreenCover(visible, onDismiss = { visible = false }) { CourseFlow(shown) { visible = false } }
++        FullScreenCover(visible, onDismiss = { visible = false }) { CourseFlow(shown, alwaysFree = true) { visible = false } }
+     }
+ }
+diff --git a/android/app/src/main/java/com/vikstudios/artura/main/MainTabView.kt b/android/app/src/main/java/com/vikstudios/artura/main/MainTabView.kt
+index a491696b..98d66d9d 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/main/MainTabView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/main/MainTabView.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.main
+ 
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.runtime.DisposableEffect
+ import androidx.compose.animation.AnimatedContent
+ import androidx.compose.animation.core.animateFloatAsState
+@@ -154,7 +155,7 @@ fun MainTabView() {
+ 
+         Column(Modifier.fillMaxWidth().background(Palette.bg)) {
+             Box(Modifier.fillMaxWidth().height(1.dp).background(if (Palette.isDark) hexColor(0x2E2B29) else hexColor(0xEFE9E5)))
+-            Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp).padding(top = 6.dp).navigationBarsPadding()) {
++            Row(Modifier.pageColumn().padding(horizontal = 8.dp).padding(top = 6.dp).navigationBarsPadding()) {
+                 AppTab.entries.forEach { item ->
+                     val selected = tab == item
+                     val scale by animateFloatAsState(if (selected) 1.06f else 1f, Anim.snappy(), label = "tab")
+@@ -185,7 +186,12 @@ fun MainTabView() {
+  * Present it with `FullScreenCover(visible, onDismiss) { CourseFlow(artwork, onDismiss) }`.
+  */
+ @Composable
+-fun CourseFlow(artwork: Artwork, onDismiss: () -> Unit) {
++fun CourseFlow(
++    artwork: Artwork,
++    /** Opened from the widget or a reminder: read in full, whatever was read before today. */
++    alwaysFree: Boolean = false,
++    onDismiss: () -> Unit,
++) {
+     val content = LocalContent.current
+     var ready by remember { mutableStateOf(if (artwork.lesson.isEmpty()) null else artwork) }
+     var failed by remember { mutableStateOf(false) }
+@@ -208,10 +214,10 @@ fun CourseFlow(artwork: Artwork, onDismiss: () -> Unit) {
+     Box(Modifier.fillMaxSize().background(Palette.bg)) {
+         val r = ready
+         if (r != null) {
+-            CourseContent(r, onDismiss)
++            CourseContent(r, alwaysFree || artwork.id == content.artworkOfTheDay?.id, onDismiss)
+         } else {
+             Column(
+-                Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
++                Modifier.fillMaxSize().pageColumn().statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp).padding(top = 8.dp),
+                 horizontalAlignment = Alignment.CenterHorizontally,
+                 verticalArrangement = Arrangement.spacedBy(16.dp),
+             ) {
+@@ -247,7 +253,12 @@ private enum class LessonWall {
+ }
+ 
+ @Composable
+-private fun CourseContent(artwork: Artwork, onDismiss: () -> Unit) {
++private fun CourseContent(
++    artwork: Artwork,
++    /** The artwork of the day, and the one of the widget or a reminder, are always free. */
++    alwaysFree: Boolean,
++    onDismiss: () -> Unit,
++) {
+     val user = LocalUser.current
+     val pro = LocalPro.current
+     var phase by rememberSaveable { mutableIntStateOf(0) }
+@@ -261,7 +272,7 @@ private fun CourseContent(artwork: Artwork, onDismiss: () -> Unit) {
+     LaunchedEffect(Unit) {
+         user.markOpened(artwork.id)
+         RatingPrompt.noteOpened(context, artwork.id)
+-        if (!pro.isPro) freeToday = user.claimFreeLesson(artwork.id)
++        if (!pro.isPro) freeToday = user.claimFreeLesson(artwork.id) || alwaysFree
+     }
+ 
+     AnimatedContent(
+@@ -362,7 +373,7 @@ fun ResultView(
+         if (celebrate) Haptics.success() else Haptics.soft()
+     }
+     Column(
+-        Modifier.fillMaxSize().background(Palette.bg).statusBarsPadding().navigationBarsPadding()
++        Modifier.fillMaxSize().background(Palette.bg).pageColumn().statusBarsPadding().navigationBarsPadding()
+             .padding(horizontal = 24.dp).padding(bottom = 16.dp),
+         horizontalAlignment = Alignment.CenterHorizontally,
+         verticalArrangement = Arrangement.spacedBy(16.dp),
+diff --git a/android/app/src/main/java/com/vikstudios/artura/main/ProfileView.kt b/android/app/src/main/java/com/vikstudios/artura/main/ProfileView.kt
+index 38b5eadc..8bca44b8 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/main/ProfileView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/main/ProfileView.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.main
+ 
++import com.vikstudios.artura.core.pageColumn
+ import android.Manifest
+ import android.os.Build
+ import androidx.activity.compose.rememberLauncherForActivityResult
+@@ -139,7 +140,7 @@ fun ProfileView() {
+         }
+ 
+         Column(
+-            Modifier.padding(horizontal = 24.dp).offset(y = (-16).dp).padding(bottom = 10.dp),
++            Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-16).dp).padding(bottom = 10.dp),
+             verticalArrangement = Arrangement.spacedBy(14.dp),
+         ) {
+             Text(L("Choose your avatar"), style = AType.heading, color = Palette.ink)
+diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt
+index 3d5f7693..93f5cc9c 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.onboarding
+ 
++import androidx.compose.animation.SizeTransform
+ import androidx.compose.animation.AnimatedContent
+ import androidx.compose.animation.AnimatedVisibility
+ import androidx.compose.animation.core.tween
+@@ -197,7 +198,9 @@ fun OnboardingFlow() {
+                 val outX = with(density) { (-32 * side).dp.roundToPx() }
+                 (slideInHorizontally(tween(550, delayMillis = 100, easing = Anim.glideEasing)) { inX } +
+                     fadeIn(tween(550, delayMillis = 100, easing = Anim.glideEasing))) togetherWith
+-                    (slideOutHorizontally(tween(180)) { outX } + fadeOut(tween(180)))
++                    (slideOutHorizontally(tween(180)) { outX } + fadeOut(tween(180))) using
++                    // The pictures wider than the column (tablets) are not cut while the screens change.
++                    SizeTransform(clip = false)
+             },
+             modifier = Modifier.weight(1f).fillMaxWidth(),
+             label = "onboarding",
+diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
+index 4f901688..03c9b443 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.onboarding
+ 
++import com.vikstudios.artura.core.bleedingBackground
+ import androidx.compose.animation.AnimatedVisibility
+ import androidx.compose.animation.core.RepeatMode
+ import androidx.compose.animation.core.animateFloat
+@@ -319,7 +320,7 @@ fun QuotesScreen(onBack: () -> Unit, onNext: () -> Unit) {
+         }
+     }
+ 
+-    Box(Modifier.fillMaxSize().background(Color.Black).tapAnywhere { advance() }) {
++    Box(Modifier.fillMaxSize().bleedingBackground(Color.Black).tapAnywhere { advance() }) {
+         Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp).padding(bottom = 16.dp)) {
+             Box(
+                 Modifier.padding(top = 8.dp).offset(x = (-12).dp).size(44.dp).pressable { onBack() },
+diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingKit.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingKit.kt
+index ea5734b7..75de395d 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingKit.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingKit.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.onboarding
+ 
++import com.vikstudios.artura.core.bleeds
+ import androidx.compose.animation.AnimatedVisibility
+ import androidx.compose.animation.animateContentSize
+ import androidx.compose.animation.core.LinearEasing
+@@ -637,7 +638,7 @@ fun HeroScaffold(
+ ) {
+     val zoom = breathing(1.07f, 8000)
+     Column(Modifier.fillMaxSize().background(Palette.bg), horizontalAlignment = Alignment.CenterHorizontally) {
+-        ArtImage(image, Modifier.fillMaxWidth().height(imageHeight).clip(ArcHeaderShape), zoom = zoom)
++        ArtImage(image, Modifier.bleeds().fillMaxWidth().height(imageHeight).clip(ArcHeaderShape), zoom = zoom)
+         Column(
+             Modifier.padding(horizontal = 24.dp).offset(y = (-28).dp),
+             horizontalAlignment = Alignment.CenterHorizontally,
+diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
+index 77bcf3e3..1d93f7ea 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.onboarding
+ 
++import com.vikstudios.artura.core.pageColumn
+ import android.app.Activity
+ import androidx.compose.animation.core.Animatable
+ import androidx.compose.animation.core.FastOutSlowInEasing
+@@ -999,7 +1000,7 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+         }
+ 
+         Column(
+-            Modifier.padding(horizontal = 24.dp).offset(y = (-20).dp),
++            Modifier.pageColumn().padding(horizontal = 24.dp).offset(y = (-20).dp),
+             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp),
+         ) {
+             Text(L("Start your %@ days of Artura Pro", "${pro.trialDays}"), style = AType.titleSmall, color = Palette.ink, textAlign = TextAlign.Center)
+@@ -1018,7 +1019,7 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+ 
+         Spacer(Modifier.weight(1f).heightIn(min = 12.dp))
+ 
+-        Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
++        Column(Modifier.pageColumn().padding(horizontal = 24.dp).padding(bottom = 4.dp), horizontalAlignment = Alignment.CenterHorizontally,
+             verticalArrangement = Arrangement.spacedBy(2.dp)) {
+             PillButton(Modifier.graphicsLayer { alpha = if (selected == null) 0.4f else 1f },
+                 enabled = selected != null && !pro.isPurchasing, onClick = { purchase() }) {
+diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
+index 4f9f7a7b..2832ba43 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.onboarding
+ 
++import com.vikstudios.artura.core.bleeds
+ import android.Manifest
+ import android.app.Activity
+ import android.content.ContextWrapper
+@@ -751,7 +752,7 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false
+     Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding().padding(bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+         // Grainy illustration at the top, under a tilted arc.
+         Box(Modifier.fillMaxWidth().height(320.dp)) {
+-            ArtImage("ill_galerie", Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.7f))
++            ArtImage("ill_galerie", Modifier.bleeds().fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.7f))
+             Box(
+                 Modifier.statusBarsPadding().padding(start = 16.dp, top = 8.dp).size(44.dp)
+                     .semantics { contentDescription = L("Back") }
+diff --git a/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt b/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt
+index eb447d48..b5a6eed0 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt
+@@ -1,5 +1,7 @@
+ package com.vikstudios.artura.review
+ 
++import com.vikstudios.artura.core.isWideScreen
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.animation.AnimatedContent
+ import androidx.compose.animation.AnimatedVisibility
+ import androidx.compose.animation.core.animateFloatAsState
+@@ -99,7 +101,7 @@ fun ReviewSessionView(deck: ReviewDeck, onDismiss: () -> Unit) {
+                 onDone = onDismiss,
+             )
+         } else {
+-            Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
++            Column(Modifier.fillMaxSize().pageColumn().statusBarsPadding().navigationBarsPadding()) {
+                 // Header
+                 Row(
+                     Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 8.dp),
+@@ -141,6 +143,7 @@ fun ReviewSessionView(deck: ReviewDeck, onDismiss: () -> Unit) {
+ 
+ @Composable
+ private fun Question(card: ReviewCard, picked: String?, onPick: (ReviewCard.Choice) -> Unit) {
++    val taller = if (isWideScreen()) 1.4f else 1f
+     Column(
+         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 8.dp),
+         verticalArrangement = Arrangement.spacedBy(12.dp),
+@@ -148,7 +151,7 @@ private fun Question(card: ReviewCard, picked: String?, onPick: (ReviewCard.Choi
+         TagPill(card.kind)
+         Text(card.prompt, style = AType.titleSmall, color = Palette.ink)
+         card.image?.let {
+-            ArtImage(it, Modifier.fillMaxWidth().height(if (card.statement == null) 200.dp else 150.dp).clip(RoundedCornerShape(20.dp)),
++            ArtImage(it, Modifier.fillMaxWidth().height((if (card.statement == null) 200.dp else 150.dp) * taller).clip(RoundedCornerShape(20.dp)),
+                 anchor = card.anchor)
+         }
+         card.statement?.let { Text(it, style = figtree(19, FontWeight.SemiBold), color = Palette.ink) }
+diff --git a/android/app/src/main/java/com/vikstudios/artura/review/ReviewView.kt b/android/app/src/main/java/com/vikstudios/artura/review/ReviewView.kt
+index 4282eaf2..69fc8692 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/review/ReviewView.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/review/ReviewView.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.review
+ 
++import com.vikstudios.artura.core.pageColumn
+ import androidx.compose.foundation.background
+ import androidx.compose.foundation.horizontalScroll
+ import androidx.compose.foundation.layout.Arrangement
+@@ -119,7 +120,7 @@ private fun ReviewContent() {
+             }
+         }
+         Column(
+-            Modifier.offset(y = (-16).dp).padding(horizontal = 24.dp).padding(bottom = 24.dp),
++            Modifier.pageColumn().offset(y = (-16).dp).padding(horizontal = 24.dp).padding(bottom = 24.dp),
+             verticalArrangement = Arrangement.spacedBy(16.dp),
+         ) {
+             SegmentedPicker(modes, if (practice) modes[1] else modes[0], onSelect = { practice = it == modes[1] })
+diff --git a/android/app/src/main/java/com/vikstudios/artura/services/Reminder.kt b/android/app/src/main/java/com/vikstudios/artura/services/Reminder.kt
+index 075781cf..02b9e009 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/services/Reminder.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/services/Reminder.kt
+@@ -1,5 +1,9 @@
+ package com.vikstudios.artura.services
+ 
++import java.time.LocalDate
++import com.vikstudios.artura.widget.WidgetMidnight
++import com.vikstudios.artura.widget.WidgetFeed
++import com.vikstudios.artura.main.LessonLink
+ import android.Manifest
+ import android.app.AlarmManager
+ import android.app.NotificationChannel
+@@ -25,6 +29,11 @@ object Reminder {
+     private const val dailyCode = 1
+     private const val trialCode = 2
+     private const val prefsKey = "artura.reminder.minutes"
++    /** When the notice of the end of the trial is due, until it is shown. */
++    private const val trialKey = "artura.reminder.trial"
++    private const val dayMillis = 24L * 3600 * 1000
++
++    private fun prefs(context: Context) = context.getSharedPreferences("artura", Context.MODE_PRIVATE)
+ 
+     /** Android 13+ asks for the permission at run time; the screen calls `PermissionRequester` and reports the answer here. */
+     fun isAllowed(context: Context): Boolean =
+@@ -42,7 +51,7 @@ object Reminder {
+ 
+     /** Schedules the daily notification at the chosen time (minutes since midnight). */
+     fun scheduleDaily(context: Context, minutes: Int) {
+-        context.getSharedPreferences("artura", Context.MODE_PRIVATE).edit().putInt(prefsKey, minutes).apply()
++        prefs(context).edit().putInt(prefsKey, minutes).apply()
+         val alarms = context.getSystemService(AlarmManager::class.java)
+         val next = Calendar.getInstance().apply {
+             set(Calendar.HOUR_OF_DAY, minutes / 60)
+@@ -55,33 +64,59 @@ object Reminder {
+     }
+ 
+     fun cancelDaily(context: Context) {
+-        context.getSharedPreferences("artura", Context.MODE_PRIVATE).edit().remove(prefsKey).apply()
++        prefs(context).edit().remove(prefsKey).apply()
+         context.getSystemService(AlarmManager::class.java).cancel(pending(context, "daily", dailyCode))
+     }
+ 
+     /** Notifies one day before the free trial ends (3 days by default). */
+     fun scheduleTrialEnding(context: Context, trialDays: Int = 3) {
+-        val alarms = context.getSystemService(AlarmManager::class.java)
+-        val at = System.currentTimeMillis() + maxOf(1, trialDays - 1) * 24L * 3600 * 1000
+-        alarms.set(AlarmManager.RTC_WAKEUP, at, pending(context, "trial", trialCode))
++        val at = System.currentTimeMillis() + maxOf(1, trialDays - 1) * dayMillis
++        prefs(context).edit().putLong(trialKey, at).apply()
++        setTrial(context, at)
+     }
+ 
+-    /** After a reboot, alarms are gone: put the daily one back. */
+-    fun restore(context: Context) {
+-        val prefs = context.getSharedPreferences("artura", Context.MODE_PRIVATE)
++    private fun setTrial(context: Context, at: Long) =
++        context.getSystemService(AlarmManager::class.java).set(AlarmManager.RTC_WAKEUP, at, pending(context, "trial", trialCode))
++
++    /**
++     * Alarms are gone after a reboot or an update of the app, and at the wrong hour once the clock or the time
++     * zone has changed: put them back.
++     */
++    fun restore(context: Context, now: Long = System.currentTimeMillis()) {
++        val prefs = prefs(context)
+         if (prefs.contains(prefsKey)) scheduleDaily(context, prefs.getInt(prefsKey, 510))
++        val trial = prefs.getLong(trialKey, 0)
++        when {
++            trial == 0L -> {}
++            // Due while the phone was off: shown now. Later than a day, the trial is over: too late.
++            now - trial < dayMillis -> setTrial(context, trial)
++            else -> prefs.edit().remove(trialKey).apply()
++        }
++    }
++
++    /** The daily alarm rang: set again from the chosen time, which a change to summer or winter time shifts. */
++    fun rang(context: Context, kind: String) {
++        val prefs = prefs(context)
++        if (kind == "trial") prefs.edit().remove(trialKey).apply()
++        else if (prefs.contains(prefsKey)) scheduleDaily(context, prefs.getInt(prefsKey, 510))
+     }
+ 
+     fun show(context: Context, kind: String) {
+         AppLanguage.init(context)
+         ensureChannel(context)
+         if (!isAllowed(context)) return
+-        val (title, body) = if (kind == "trial")
+-            L("Your free trial ends tomorrow") to L("Keep going with Artura Pro, or cancel in one tap.")
+-        else
+-            L("Your artwork of the day is waiting") to L("Five minutes to look, understand, and remember.")
+-        val open = PendingIntent.getActivity(context, 0, Intent(context, MainActivity::class.java)
+-            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP), PendingIntent.FLAG_IMMUTABLE)
++        // The artwork the app has prepared for today, as on the widget. A tap opens its lesson.
++        val artwork = if (kind == "trial") null else WidgetFeed.load(context)[LocalDate.now().toString()]
++        val (title, body) = when {
++            kind == "trial" -> L("Your free trial ends tomorrow") to L("Keep going with Artura Pro, or cancel in one tap.")
++            artwork != null -> L("Your artwork of the day is waiting") to "${artwork.title} · ${artwork.artist}"
++            else -> L("Your artwork of the day is waiting") to L("Five minutes to look, understand, and remember.")
++        }
++        val tap = if (kind == "trial") Intent(context, MainActivity::class.java)
++            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
++        else LessonLink.intent(context, artwork?.id ?: LessonLink.today, from = "reminder")
++        val open = PendingIntent.getActivity(context, if (kind == "trial") trialCode else dailyCode, tap,
++            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+         val notification = NotificationCompat.Builder(context, channelId)
+             .setSmallIcon(R.drawable.ic_notification)
+             .setContentTitle(title)
+@@ -98,8 +133,17 @@ object Reminder {
+ class ReminderReceiver : BroadcastReceiver() {
+     override fun onReceive(context: Context, intent: Intent) {
+         when (intent.action) {
+-            Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED -> Reminder.restore(context)
+-            else -> Reminder.show(context, intent.getStringExtra("kind") ?: "daily")
++            Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED,
++            Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED -> {
++                Reminder.restore(context)
++                // Perhaps another day already.
++                WidgetMidnight.redraw(context, goAsync())
++            }
++            else -> {
++                val kind = intent.getStringExtra("kind") ?: "daily"
++                Reminder.show(context, kind)
++                Reminder.rang(context, kind)
++            }
+         }
+     }
+ }
+diff --git a/android/app/src/main/java/com/vikstudios/artura/widget/ArturaWidget.kt b/android/app/src/main/java/com/vikstudios/artura/widget/ArturaWidget.kt
+index 22d56b64..48444026 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/widget/ArturaWidget.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/widget/ArturaWidget.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.widget
+ 
++import android.appwidget.AppWidgetManager
+ import com.vikstudios.artura.main.LessonLink
+ import androidx.glance.appwidget.action.actionStartActivity
+ import androidx.glance.LocalContext
+@@ -56,7 +57,7 @@ import kotlinx.coroutines.withContext
+ // The "Artwork of the day" home screen widget (port of ArturaWidget.swift and DailyArtworkWidgetView.swift).
+ // The app prepares the artworks of the coming days (WidgetFeed); until it has been opened once, they come from
+ // the bundled content.json.
+-// It is redrawn every hour (appwidget-provider updatePeriodMillis): the artwork changes with the day.
++// It is redrawn at midnight (WidgetMidnight), and every hour in case that alarm is late (updatePeriodMillis).
+ 
+ class DailyArtworkWidget : GlanceAppWidget() {
+     companion object {
+@@ -183,5 +184,11 @@ private fun loadPicture(context: Context, artwork: DailyArtwork): Bitmap? {
+ 
+ class DailyArtworkWidgetReceiver : GlanceAppWidgetReceiver() {
+     override val glanceAppWidget: GlanceAppWidget = DailyArtworkWidget()
++
++    // When a widget is added, after a reboot, and every hour.
++    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
++        super.onUpdate(context, appWidgetManager, appWidgetIds)
++        WidgetMidnight.schedule(context)
++    }
+ }
+ 
+diff --git a/android/app/src/main/java/com/vikstudios/artura/widget/WidgetFeed.kt b/android/app/src/main/java/com/vikstudios/artura/widget/WidgetFeed.kt
+index 3fc23669..1ba8fb9b 100644
+--- a/android/app/src/main/java/com/vikstudios/artura/widget/WidgetFeed.kt
++++ b/android/app/src/main/java/com/vikstudios/artura/widget/WidgetFeed.kt
+@@ -1,5 +1,6 @@
+ package com.vikstudios.artura.widget
+ 
++import kotlinx.coroutines.flow.update
+ import android.content.Context
+ import android.graphics.Bitmap
+ import android.graphics.BitmapFactory
+@@ -38,7 +39,7 @@ object WidgetFeed {
+     private val serializer = MapSerializer(String.serializer(), DailyArtwork.serializer())
+ 
+     private val changes = MutableStateFlow(0)
+-    /** Goes up each time the prepared days change: a widget being drawn reads them again. */
++    /** Goes up each time the prepared days, or the day, change: a widget being drawn reads them again. */
+     val revision: StateFlow<Int> get() = changes
+ 
+     private fun folder(context: Context) = File(context.filesDir, "Widget").apply { mkdirs() }
+@@ -73,12 +74,7 @@ object WidgetFeed {
+         remote.firstOrNull()?.let { savePicture(context, it) }
+         coroutineContext.ensureActive()
+         replace(daysFile(context)) { it.writeText(AppJson.encodeToString(serializer, prepared)) }
+-        changes.value += 1
+-        try {
+-            DailyArtworkWidget().updateAll(context)
+-        } catch (e: CancellationException) {
+-            throw e
+-        } catch (_: Exception) {}
++        redraw(context)
+ 
+         remote.drop(1).forEach {
+             coroutineContext.ensureActive()
+@@ -90,6 +86,16 @@ object WidgetFeed {
+         folder(context).listFiles().orEmpty().filter { it.name.endsWith(".jpg") && it.name !in kept }.forEach { it.delete() }
+     }
+ 
++    /** Draws the widgets on the home screen again, even those Glance still keeps alive. */
++    suspend fun redraw(context: Context) {
++        changes.update { it + 1 }
++        try {
++            DailyArtworkWidget().updateAll(context)
++        } catch (e: CancellationException) {
++            throw e
++        } catch (_: Exception) {}
++    }
++
+     /** Downloads and reduces a picture, unless it is already there. */
+     private fun savePicture(context: Context, artwork: Artwork) {
+         val file = pictureFile(context, artwork.id)
+diff --git a/android/app/src/main/java/com/vikstudios/artura/widget/WidgetMidnight.kt b/android/app/src/main/java/com/vikstudios/artura/widget/WidgetMidnight.kt
+new file mode 100644
+index 00000000..39922622
+--- /dev/null
++++ b/android/app/src/main/java/com/vikstudios/artura/widget/WidgetMidnight.kt
+@@ -0,0 +1,51 @@
++package com.vikstudios.artura.widget
++
++import android.app.AlarmManager
++import android.app.PendingIntent
++import android.appwidget.AppWidgetManager
++import android.content.BroadcastReceiver
++import android.content.ComponentName
++import android.content.Context
++import android.content.Intent
++import kotlinx.coroutines.CoroutineScope
++import kotlinx.coroutines.Dispatchers
++import kotlinx.coroutines.launch
++import java.time.LocalDate
++import java.time.ZoneId
++
++/**
++ * Changes the artwork of the widget at midnight. Android gives no exact alarm without a permission: this one rings
++ * within ten minutes of midnight, or when the phone is next woken up, so before anyone can see yesterday's artwork for long.
++ */
++object WidgetMidnight {
++    private const val window = 10 * 60 * 1000L
++
++    fun next(today: LocalDate = LocalDate.now(), zone: ZoneId = ZoneId.systemDefault()): Long =
++        today.plusDays(1).atStartOfDay(zone).toInstant().toEpochMilli() + 1000
++
++    /** Only while a widget is on the home screen. One alarm: setting it again replaces it. */
++    fun schedule(context: Context) {
++        val widgets = AppWidgetManager.getInstance(context)
++            .getAppWidgetIds(ComponentName(context, DailyArtworkWidgetReceiver::class.java))
++        if (widgets.isEmpty()) return
++        val pending = PendingIntent.getBroadcast(context, 3, Intent(context, WidgetMidnightReceiver::class.java),
++            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
++        context.getSystemService(AlarmManager::class.java).setWindow(AlarmManager.RTC, next(), window, pending)
++    }
++
++    /** Draws the widgets again with the artwork of now, and waits for the next midnight. */
++    fun redraw(context: Context, result: BroadcastReceiver.PendingResult?) {
++        schedule(context)
++        CoroutineScope(Dispatchers.Default).launch {
++            try {
++                WidgetFeed.redraw(context.applicationContext)
++            } finally {
++                result?.finish()
++            }
++        }
++    }
++}
++
++class WidgetMidnightReceiver : BroadcastReceiver() {
++    override fun onReceive(context: Context, intent: Intent) = WidgetMidnight.redraw(context, goAsync())
++}
+diff --git a/android/app/src/test/java/com/vikstudios/artura/ReminderTest.kt b/android/app/src/test/java/com/vikstudios/artura/ReminderTest.kt
+new file mode 100644
+index 00000000..8654dec8
+--- /dev/null
++++ b/android/app/src/test/java/com/vikstudios/artura/ReminderTest.kt
+@@ -0,0 +1,101 @@
++package com.vikstudios.artura
++
++import android.Manifest
++import android.app.AlarmManager
++import android.app.Application
++import android.app.NotificationManager
++import android.content.Context
++import android.content.Intent
++import androidx.test.core.app.ApplicationProvider
++import com.vikstudios.artura.app.AppGraph
++import com.vikstudios.artura.core.AppLanguage
++import com.vikstudios.artura.main.LessonLink
++import com.vikstudios.artura.services.Analytics
++import com.vikstudios.artura.services.Reminder
++import com.vikstudios.artura.widget.WidgetMidnight
++import org.junit.Assert.assertEquals
++import org.junit.Assert.assertTrue
++import org.junit.Before
++import org.junit.Test
++import org.junit.runner.RunWith
++import org.robolectric.RobolectricTestRunner
++import org.robolectric.Shadows.shadowOf
++import java.io.File
++import java.time.LocalDate
++import java.time.ZoneId
++import java.time.ZonedDateTime
++
++/** The daily reminder names the artwork of the day and opens it; the alarms come back when Android drops them. */
++@RunWith(RobolectricTestRunner::class)
++class ReminderTest {
++    private val context: Context get() = ApplicationProvider.getApplicationContext()
++    private val alarms get() = shadowOf(context.getSystemService(AlarmManager::class.java))
++    private val prefs get() = context.getSharedPreferences("artura", Context.MODE_PRIVATE)
++    private val days get() = File(context.filesDir, "Widget/days.json")
++
++    @Before fun start() {
++        AppGraph.init(context)
++        Analytics.disabled = true
++        AppLanguage.set("en")
++        LessonLink.requested = null
++        prefs.edit().clear().commit()
++        days.delete()
++        shadowOf(context as Application).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
++    }
++
++    /** Text of the reminder shown, and the artwork a tap on it asks for. */
++    private fun shown(): Pair<String, String?> {
++        Reminder.show(context, "daily")
++        val notification = shadowOf(context.getSystemService(NotificationManager::class.java)).allNotifications.last()
++        LessonLink.read(shadowOf(notification.contentIntent).savedIntent)
++        return notification.extras.getCharSequence("android.text").toString() to LessonLink.requested
++    }
++
++    @Test fun theReminderNamesTheArtworkOfTheDay() {
++        days.parentFile!!.mkdirs()
++        days.writeText("""{"${LocalDate.now()}":{"id":"perle","title":"Girl with a Pearl Earring","artist":"Johannes Vermeer",""" +
++            """"yearLabel":"1665","image":"perle","teaser":"t"}}""")
++        assertEquals("Girl with a Pearl Earring · Johannes Vermeer" to "perle", shown())
++    }
++
++    @Test fun withoutAPreparedDayItOpensTheArtworkOfThatDay() {
++        days.parentFile!!.mkdirs()
++        days.writeText("{}")
++        assertEquals("Five minutes to look, understand, and remember." to LessonLink.today, shown())
++    }
++
++    @Test fun theAlarmsComeBack() {
++        Reminder.scheduleDaily(context, 9 * 60)
++        Reminder.scheduleTrialEnding(context, 3)
++        Reminder.restore(context)
++        // Still one of each.
++        assertEquals(listOf("daily", "trial"), kinds())
++        // The trial notice was shown: it does not come back.
++        Reminder.rang(context, "trial")
++        val manager = context.getSystemService(AlarmManager::class.java)
++        alarms.scheduledAlarms.toList().forEach { manager.cancel(it.operation!!) }
++        assertEquals(emptyList<String>(), kinds())
++        Reminder.restore(context)
++        assertEquals(listOf("daily"), kinds())
++        Reminder.cancelDaily(context)
++        Reminder.restore(context)
++        assertEquals(emptyList<String>(), kinds())
++    }
++
++    private fun kinds() = alarms.scheduledAlarms
++        .mapNotNull { shadowOf(it.operation).savedIntent.getStringExtra("kind") }.sorted()
++
++    @Test fun androidTellsWhenTheClockChanges() {
++        for (action in listOf(Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED,
++            Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED)) {
++            val receivers = context.packageManager.queryBroadcastReceivers(Intent(action).setPackage(context.packageName), 0)
++            assertTrue(action, receivers.any { it.activityInfo.name.endsWith("ReminderReceiver") })
++        }
++    }
++
++    @Test fun theWidgetChangesAtMidnightEvenWhenTheClockDoes() {
++        val paris = ZoneId.of("Europe/Paris")
++        assertEquals(ZonedDateTime.of(2027, 3, 29, 0, 0, 1, 0, paris).toInstant().toEpochMilli(),
++            WidgetMidnight.next(LocalDate.of(2027, 3, 28), paris))
++    }
++}
+diff --git a/android/app/src/test/java/com/vikstudios/artura/WideCaptures.kt b/android/app/src/test/java/com/vikstudios/artura/WideCaptures.kt
+new file mode 100644
+index 00000000..160c3dd4
+--- /dev/null
++++ b/android/app/src/test/java/com/vikstudios/artura/WideCaptures.kt
+@@ -0,0 +1,94 @@
++package com.vikstudios.artura
++
++import androidx.compose.foundation.layout.Box
++import androidx.compose.foundation.layout.fillMaxSize
++import androidx.compose.foundation.layout.widthIn
++import androidx.compose.material3.LocalTextStyle
++import androidx.compose.material3.MaterialTheme
++import androidx.compose.runtime.Composable
++import androidx.compose.runtime.CompositionLocalProvider
++import androidx.compose.runtime.remember
++import androidx.compose.ui.Alignment
++import androidx.compose.ui.Modifier
++import androidx.compose.ui.test.junit4.createComposeRule
++import androidx.compose.ui.test.onRoot
++import androidx.compose.ui.unit.dp
++import androidx.test.core.app.ApplicationProvider
++import com.github.takahirom.roborazzi.captureRoboImage
++import com.vikstudios.artura.app.AppGraph
++import com.vikstudios.artura.app.CoverHost
++import com.vikstudios.artura.app.CoverLayer
++import com.vikstudios.artura.app.LocalContent
++import com.vikstudios.artura.app.LocalCoverHost
++import com.vikstudios.artura.app.LocalPro
++import com.vikstudios.artura.app.LocalUser
++import com.vikstudios.artura.core.AType
++import com.vikstudios.artura.core.Palette
++import com.vikstudios.artura.games.GameHost
++import com.vikstudios.artura.games.GameKind
++import com.vikstudios.artura.learn.LessonPaywall
++import com.vikstudios.artura.learn.LessonView
++import com.vikstudios.artura.learn.QuizView
++import com.vikstudios.artura.onboarding.AccountScreen
++import com.vikstudios.artura.onboarding.OnboardingFlow
++import com.vikstudios.artura.onboarding.PaywallScreen
++import com.vikstudios.artura.review.ReviewDeck
++import com.vikstudios.artura.review.ReviewSessionView
++import com.vikstudios.artura.services.Analytics
++import org.junit.Rule
++import org.junit.Test
++import org.junit.runner.RunWith
++import org.robolectric.RobolectricTestRunner
++import org.robolectric.annotation.Config
++
++/** Captures on a tablet: headers from edge to edge, the rest in a column (android/captures/wide_*.png). */
++@RunWith(RobolectricTestRunner::class)
++@Config(qualifiers = "w800dp-h1280dp-hdpi")
++class WideCaptures {
++    @get:Rule val rule = createComposeRule()
++
++    private fun capture(name: String, content: @Composable () -> Unit) {
++        AppGraph.init(ApplicationProvider.getApplicationContext())
++        Analytics.disabled = true
++        rule.mainClock.autoAdvance = false
++        rule.setContent {
++            val host = remember { CoverHost() }
++            CompositionLocalProvider(
++                LocalContent provides AppGraph.content,
++                LocalUser provides AppGraph.user,
++                LocalPro provides AppGraph.pro,
++                LocalCoverHost provides host,
++            ) {
++                MaterialTheme(colorScheme = captureColorScheme()) {
++                    CompositionLocalProvider(LocalTextStyle provides AType.body.copy(color = Palette.ink)) {
++                        content()
++                        CoverLayer(host)
++                    }
++                }
++            }
++        }
++        rule.mainClock.advanceTimeBy(6000)
++        rule.onRoot().captureRoboImage("../captures/wide_$name$captureSuffix.png")
++    }
++
++    /** The column of MainActivity. */
++    @Composable private fun Onboarding(content: @Composable () -> Unit) =
++        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) { Box(Modifier.widthIn(max = 520.dp).fillMaxSize()) { content() } }
++
++    private val painting get() = AppGraph.run { init(ApplicationProvider.getApplicationContext()); content.artwork("nuit")!! }
++
++    @Test fun hello() = capture("hello") { Onboarding { OnboardingFlow() } }
++    @Test fun account() = capture("account") { Onboarding { AccountScreen({}, {}) } }
++    @Test fun lesson() = painting.let { capture("lesson") { LessonView(it, onBack = {}, onFinish = {}) } }
++    @Test fun paywall() = capture("paywall") { PaywallScreen {} }
++    @Test fun lessonPaywall() = capture("paywall_lesson") {
++        LessonPaywall(AppGraph.content.artwork("nuit")!!, "The quiz is part of Artura Pro",
++            "Test what you just read about The Starry Night, and remember it for good.", "Not now", 0, {}, {})
++    }
++    @Test fun quiz() = painting.let { capture("quiz") { QuizView(it, onBack = {}, onFinish = {}) } }
++    @Test fun session() = painting.let {
++        val all = AppGraph.content.artworks
++        capture("session") { ReviewSessionView(ReviewDeck.daily(listOf(it), all)) {} }
++    }
++    @Test fun game() = capture("game") { GameHost(GameKind.TrueFalse) {} }
++}
+diff --git a/project.yml b/project.yml
+index 52857bfb..2e2ca4c9 100644
+--- a/project.yml
++++ b/project.yml
+@@ -25,7 +25,7 @@ targets:
+     settings:
+       base:
+         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.artura
+-        MARKETING_VERSION: "2.7"
++        MARKETING_VERSION: "2.7.2"
+         CURRENT_PROJECT_VERSION: "33"
+         SWIFT_VERSION: "5.0"
+         TARGETED_DEVICE_FAMILY: "1,2"
+@@ -94,7 +94,7 @@ targets:
+     settings:
+       base:
+         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.artura.widget
+-        MARKETING_VERSION: "2.7"
++        MARKETING_VERSION: "2.7.2"
+         CURRENT_PROJECT_VERSION: "33"
+         SWIFT_VERSION: "5.0"
+         TARGETED_DEVICE_FAMILY: "1,2"
