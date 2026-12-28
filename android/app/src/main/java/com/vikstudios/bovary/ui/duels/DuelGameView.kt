@@ -15,6 +15,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -85,13 +86,16 @@ fun DuelGameView(model: DuelGameModel, player: DuelPlayerIdentity, onAbandon: ()
     var confirmQuit by rememberSaveable { mutableStateOf(false) }
     BackHandler { confirmQuit = true }
     val covered = model.phase == DuelPhase.ROUND_INTRO || model.phase == DuelPhase.SUDDEN_DEATH_INTRO
-    Box(Modifier.fillMaxSize().background(DS.canvas)) {
+    BoxWithConstraints(Modifier.fillMaxSize().background(DS.canvas)) {
+        // On a short screen everything tightens, so the four answers fit
+        // without a scroll while the clock runs.
+        val tight = maxHeight < 700.dp
         // Under an announcement, the question is neither read nor tapped.
         Column(Modifier.fillMaxSize().wideMargins().then(if (covered) Modifier.clearAndSetSemantics {} else Modifier)) {
             TopBar(model) { confirmQuit = true }
-            DuelScoreBlock(model, player, Modifier.padding(horizontal = 24.dp).padding(top = 14.dp))
-            QuestionArea(model, Modifier.weight(1f))
-            VerdictBanner(model, Modifier.padding(start = 24.dp, end = 24.dp, top = 6.dp, bottom = 10.dp))
+            DuelScoreBlock(model, player, Modifier.padding(horizontal = 24.dp).padding(top = if (tight) 6.dp else 14.dp), tight)
+            QuestionArea(model, tight, Modifier.weight(1f))
+            VerdictBanner(model, Modifier.padding(start = 24.dp, end = 24.dp, top = if (tight) 2.dp else 6.dp, bottom = if (tight) 4.dp else 10.dp))
         }
         Overlay(model.phase == DuelPhase.ROUND_INTRO) {
             // Kept while it fades out, once the round has begun.
@@ -154,7 +158,7 @@ private fun TopBar(model: DuelGameModel, onQuit: () -> Unit) {
 
 /** The question and its answers; the next one pushes it aside, in the direction of the language. */
 @Composable
-private fun QuestionArea(model: DuelGameModel, modifier: Modifier) {
+private fun QuestionArea(model: DuelGameModel, tight: Boolean, modifier: Modifier) {
     AnimatedContent(DuelQuestionState.of(model), modifier.fillMaxWidth(), contentKey = { it.index }, transitionSpec = {
         if (reducedMotion) fadeIn() togetherWith fadeOut()
         else (slideIntoContainer(SlideDirection.Start, tween(350)) + fadeIn(tween(350))) togetherWith
@@ -162,11 +166,11 @@ private fun QuestionArea(model: DuelGameModel, modifier: Modifier) {
     }, label = "question") { state ->
         val question = state.question
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())
-            .padding(start = 24.dp, end = 24.dp, top = 20.dp, bottom = 12.dp),
-            Arrangement.spacedBy(12.dp), Alignment.CenterHorizontally) {
+            .padding(start = 24.dp, end = 24.dp, top = if (tight) 10.dp else 20.dp, bottom = if (tight) 4.dp else 12.dp),
+            Arrangement.spacedBy(if (tight) 8.dp else 12.dp), Alignment.CenterHorizontally) {
             QuestionEyebrow(state)
             if (question.kind == DuelQuestionKind.PORTRAIT) {
-                DuelQuestionPicture(question.imageUrl, Modifier.widthIn(max = 280.dp).height(230.dp))
+                DuelQuestionPicture(question.imageUrl, Modifier.widthIn(max = 280.dp).height(if (tight) 160.dp else 230.dp))
             }
             if (question.instruction.isNotEmpty()) {
                 Text(question.instruction, style = sans(15, FontWeight.SemiBold), color = DS.inkSecondary, textAlign = TextAlign.Center)
@@ -181,13 +185,13 @@ private fun QuestionArea(model: DuelGameModel, modifier: Modifier) {
                 Text(it, style = sans(16, FontWeight.SemiBold), color = DS.accent, textAlign = TextAlign.Center,
                     modifier = Modifier.background(DS.accentTint, RoundedCornerShape(12.dp)).padding(horizontal = 14.dp, vertical = 8.dp))
             }
-            Spacer(Modifier.height(4.dp))
+            if (!tight) Spacer(Modifier.height(4.dp))
             // A question on its way out no longer takes an answer.
             val live = state.index == model.index
             if (question.kind == DuelQuestionKind.SLIDER) {
                 DuelSliderAnswer(state, { if (live) model.setSlider(it) }, { if (live) model.nudgeSlider(it) }, { if (live) model.lockSlider() })
             } else {
-                DuelChoiceAnswers(state) { if (live) model.choose(it) }
+                DuelChoiceAnswers(state, tight) { if (live) model.choose(it) }
             }
         }
     }

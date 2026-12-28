@@ -17,6 +17,10 @@ struct DuelGameView: View {
     /// curseur) : c'est alors le bandeau de verdict qui tremble.
     @State private var verdictShake = 0
 
+    /// Écran peu haut (petit iPhone, iPhone Duo ouvert) : tout se resserre, pour que les
+    /// quatre réponses tiennent sans faire défiler pendant que le chrono tourne.
+    @State private var tight = false
+
     private var opponent: DuelOpponent { model.match.opponent }
 
     var body: some View {
@@ -26,22 +30,23 @@ struct DuelGameView: View {
             VStack(spacing: 0) {
                 topBar
                     .padding(.horizontal, 24)
-                    .padding(.top, 8)
+                    .padding(.top, tight ? 2 : 8)
                 scoreBlock
                     .padding(.horizontal, 24)
-                    .padding(.top, 14)
+                    .padding(.top, tight ? 6 : 14)
                 ScrollView {
                     questionArea
                         .padding(.horizontal, 24)
-                        .padding(.top, 20)
-                        .padding(.bottom, 12)
+                        .padding(.top, tight ? 10 : 20)
+                        .padding(.bottom, tight ? 4 : 12)
                 }
                 .scrollBounceBehavior(.basedOnSize)
                 verdictBanner
                     .padding(.horizontal, 24)
-                    .padding(.top, 6)
-                    .padding(.bottom, 10)
+                    .padding(.top, tight ? 2 : 6)
+                    .padding(.bottom, tight ? 4 : 10)
             }
+            .onGeometryChange(for: Bool.self) { $0.size.height < 700 } action: { tight = $0 }
 
             if model.phase == .roundIntro, let intro = model.roundIntro {
                 // Le bouton de l'annonce vibre de lui-même.
@@ -132,7 +137,7 @@ struct DuelGameView: View {
     // MARK: - Bloc de score
 
     private var scoreBlock: some View {
-        VStack(spacing: 12) {
+        VStack(spacing: tight ? 8 : 12) {
             HStack(alignment: .center, spacing: 8) {
                 DuelScoreSide(
                     avatarId: player.avatarId,
@@ -173,9 +178,9 @@ struct DuelGameView: View {
                 opponentName: opponent.handle
             )
         }
-        .padding(.top, 14)
+        .padding(.top, tight ? 8 : 14)
         .padding(.horizontal, 14)
-        .padding(.bottom, 12)
+        .padding(.bottom, tight ? 8 : 12)
         .background(
             RoundedRectangle(cornerRadius: 20, style: .continuous).fill(DuelTheme.scoreBlock)
         )
@@ -223,7 +228,7 @@ struct DuelGameView: View {
         let question = model.question
         let long: Bool = question.shownQuestion.count > 90
         let questionStyle: Font.TextStyle = (question.kind == .portrait || long) ? .title2 : .title
-        return VStack(spacing: 12) {
+        return VStack(spacing: tight ? 8 : 12) {
             questionEyebrow
 
             if question.kind == .portrait {
@@ -231,7 +236,7 @@ struct DuelGameView: View {
                 // Sans touches : elle ne doit pas couvrir les réponses.
                 DuelQuestionImage(url: question.imageURL)
                     .frame(maxWidth: 280)
-                    .frame(height: 230)
+                    .frame(height: tight ? 160 : 230)
                     .allowsHitTesting(false)
             }
 
@@ -265,12 +270,12 @@ struct DuelGameView: View {
                     .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(DS.accentTint))
             }
 
-            Color.clear.frame(height: 4)
+            if !tight { Color.clear.frame(height: 4) }
 
             if question.kind == .slider {
                 DuelSliderAnswer(model: model, question: question)
             } else {
-                DuelChoiceAnswers(model: model, question: question)
+                DuelChoiceAnswers(model: model, question: question, tight: tight)
             }
         }
         .id(model.index)

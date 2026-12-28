@@ -111,7 +111,7 @@ data class DuelQuestionState(
 
 /** The answers to pick from: a column, a grid of two under a picture, two large tiles for true or false. */
 @Composable
-fun DuelChoiceAnswers(state: DuelQuestionState, onChoose: (Int) -> Unit) {
+fun DuelChoiceAnswers(state: DuelQuestionState, tight: Boolean = false, onChoose: (Int) -> Unit) {
     val options = state.question.shownOptions
     val twoColumns = state.question.kind != DuelQuestionKind.MCQ
     val trueFalse = state.question.kind == DuelQuestionKind.TRUE_FALSE
@@ -120,9 +120,9 @@ fun DuelChoiceAnswers(state: DuelQuestionState, onChoose: (Int) -> Unit) {
         OptionButton(state, index, options[index], twoColumns,
             icon = if (!trueFalse) null else if (index == 0) Icons.Filled.Check else Icons.Filled.Close,
             modifier.dsShake(if (mistaken) 1 else 0).dsStagger(index, step = 0.05f, base = 0.06f, lift = 10.dp)
-                .heightIn(min = if (trueFalse) 84.dp else if (twoColumns) 60.dp else 56.dp)) { onChoose(index) }
+                .heightIn(min = if (trueFalse) { if (tight) 64.dp else 84.dp } else if (twoColumns) { if (tight) 50.dp else 60.dp } else if (tight) 48.dp else 56.dp)) { onChoose(index) }
     }
-    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(if (tight) 8.dp else 10.dp)) {
         if (!twoColumns) {
             options.indices.forEach { option(it, Modifier.fillMaxWidth()) }
         } else {

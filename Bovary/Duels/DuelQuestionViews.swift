@@ -163,6 +163,8 @@ struct DuelChoiceAnswers: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let model: DuelGameModel
     let question: DuelQuestion
+    /// Écran peu haut : des cartes plus basses.
+    var tight = false
 
     /// S'incrémente quand le mauvais choix du joueur est dévoilé : sa carte tremble.
     @State private var shakes = 0
@@ -215,19 +217,19 @@ struct DuelChoiceAnswers: View {
             case .trueFalse:
                 HStack(spacing: 12) {
                     ForEach(Array(options.enumerated()), id: \.offset) { index, text in
-                        button(index, text: text, systemImage: index == 0 ? "checkmark" : "xmark", minHeight: 84, compact: true)
+                        button(index, text: text, systemImage: index == 0 ? "checkmark" : "xmark", minHeight: tight ? 64 : 84, compact: true)
                     }
                 }
             case .portrait:
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
                     ForEach(Array(options.enumerated()), id: \.offset) { index, text in
-                        button(index, text: text, minHeight: 60, compact: true)
+                        button(index, text: text, minHeight: tight ? 50 : 60, compact: true)
                     }
                 }
             default:
-                VStack(spacing: 10) {
+                VStack(spacing: tight ? 8 : 10) {
                     ForEach(Array(options.enumerated()), id: \.offset) { index, text in
-                        button(index, text: text)
+                        button(index, text: text, minHeight: tight ? 46 : 56)
                     }
                 }
             }
