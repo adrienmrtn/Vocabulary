@@ -1,0 +1,45 @@
+name: Look at the languages
+
+# Pictures only, printed small in the log: Bovary in the languages with their own script and the newest ones,
+# on a small and a recent iPhone. Runs when this file changes, or by hand.
+on:
+  push:
+    branches: ["claude/modest-meitner-6ipcrt"]
+    paths: [".github/workflows/look-languages.yml"]
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  look:
+    runs-on: macos-15
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {label: se, device: "iPhone SE (3rd generation)", languages: "fr ar ja el", screens: "home explore lesson paywall"}
+          - {label: a, device: "iPhone 16", languages: "ar he ja zh-Hans ko", screens: "home explore practice duels lesson paywall"}
+          - {label: b, device: "iPhone 16", languages: "bg el lt lv et ru", screens: "home explore practice duels lesson paywall"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"; xcodebuild -version
+          set -o pipefail
+          xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
+      - run: |
+          set +e
+          APP=build/Build/Products/Debug-iphonesimulator/Bovary.app; B=com.vikstudios.bovary; D=
+          xcrun simctl list runtimes
+          for RT in $(xcrun simctl list runtimes | grep iOS | grep -v unavailable | grep -oE "com.apple[^ ]*" | sort -rV); do
+            D=$(xcrun simctl create look "${{ matrix.device }}" $RT) && break; done
+          [ -n "$D" ] || { echo "NO DEVICE"; exit 1; }
+          xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D $APP || exit 1
+          xcrun simctl launch $D $B -hasOnboarded YES >/dev/null; sleep 40
+          for L in ${{ matrix.languages }}; do for P in ${{ matrix.screens }}; do
+            T=0; X=""; case $P in explore) T=1;; practice) T=2;; duels) T=3;; lesson) X=lessonend;; paywall) X=trialpaywall;; esac
+            xcrun simctl terminate $D $B 2>/dev/null; O=$(xcrun simctl launch $D $B -hasOnboarded YES -appLanguage $L -screenshotTab $T ${X:+-screenshotScreen $X}); sleep 10
+            kill -0 ${O##* } 2>/dev/null || echo "DEAD $L $P"
+            F=${L}_$P; xcrun simctl io $D screenshot $F.png >/dev/null 2>&1
+            sips -Z 900 -s format jpeg -s formatOptions 50 $F.png --out $F.jpg >/dev/null
+            echo "SHOT-BEGIN $F.jpg"; base64 -i $F.jpg | fold -w 4000; echo "SHOT-END"
+          done; done
