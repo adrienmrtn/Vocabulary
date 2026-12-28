@@ -13,21 +13,21 @@ permissions:
 jobs:
   store-build:
     runs-on: macos-15
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: |
           sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"; xcodebuild -version
           set -o pipefail
           xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
-            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
           tar czf store.tgz -C build/Build/Products/Debug-iphonesimulator Bovary.app
       - uses: actions/upload-artifact@v4
         with: {name: store, path: store.tgz, retention-days: 3}
   look:
     needs: store-build
     runs-on: xcode-27
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -38,14 +38,17 @@ jobs:
           mkdir -p store all; tar xzf store.tgz -C store
           set -o pipefail
           xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
-            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO TARGETED_DEVICE_FAMILY=1,2 build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule TARGETED_DEVICE_FAMILY=1,2 build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
           cp -R build/Build/Products/Debug-iphonesimulator/Bovary.app all/ || true
       - name: What the simulator can do
         run: |
-          xcrun simctl list devices available | grep -E "^--|Duo|iPad"
-          xcrun simctl help 2>&1 | head -90; xcrun simctl help io 2>&1 | head -60; xcrun simctl help ui 2>&1 | head -60
-          ls /Applications/Xcode_27.2.app/Contents/Developer/usr/bin | grep -iE "sim|device|hub" || true
-          xcrun devicectl --help 2>&1 | head -40; xcrun devicectl device --help 2>&1 | head -60
+          set +e
+          for C in simulate orientation settings capture; do echo "== $C"; xcrun devicectl device $C --help 2>&1 | head -40; done
+          for C in $(xcrun devicectl device simulate --help 2>&1 | grep -oE "^  [a-z][a-z-]+ " ); do echo "== simulate $C"; xcrun devicectl device simulate $C --help 2>&1 | head -40; done
+          xcrun devicectl list devices 2>&1 | head -20
+          D=$(xcrun simctl list devices available | grep "iPhone Duo" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl boot "$D"; xcrun simctl bootstatus "$D" -b >/dev/null; xcrun simctl io "$D" enumerate 2>&1 | head -260
+          xcrun simctl ui "$D" 2>&1 | head -40
       - name: Pictures
         run: |
           pick() { xcrun simctl list devices available -j | python3 -c "
@@ -72,9 +75,16 @@ jobs:
             name=$1; shift
             xcrun simctl terminate "$D" com.vikstudios.bovary 2>/dev/null || true
             out=$(xcrun simctl launch "$D" com.vikstudios.bovary "$@"); sleep 8
-            xcrun simctl io "$D" screenshot "$name.png" >/dev/null 2>&1; sips -g pixelWidth -g pixelHeight "$name.png" | tail -2
             kill -0 "${out##* }" 2>/dev/null && echo "LIVING $name" || echo "DEAD $name"
-            sips -Z 900 -s format jpeg -s formatOptions 55 "$name.png" --out "$name.jpg" >/dev/null
-            echo "SHOT-BEGIN $name.jpg"; base64 -i "$name.jpg" | fold -w 4000; echo "SHOT-END"
+            for P in ${PANES:-internal}; do
+              F=$name; [ "$P" = internal ] || F=${name}_$P
+              xcrun simctl io "$D" screenshot --display=$P "$F.png" 2>&1 | grep -viE "^$|note|wrote" || true
+              [ -s "$F.png" ] || { echo "NO PICTURE $F"; continue; }
+              echo "$F $(sips -g pixelWidth -g pixelHeight "$F.png" | tail -2 | tr -d '\n')"
+              sips -Z 900 -s format jpeg -s formatOptions 55 "$F.png" --out "$F.jpg" >/dev/null
+              echo "SHOT-BEGIN $F.jpg"; base64 -i "$F.jpg" | fold -w 4000; echo "SHOT-END"
+            done
           }
-          one "iPad Pro 11" ipad; one "iPhone Duo" duo
+          set +e
+          one "iPad Pro 11" ipad
+          PANES="internal 1 2 3 4 primary secondary external" one "iPhone Duo" duo
