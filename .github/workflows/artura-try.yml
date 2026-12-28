@@ -97,6 +97,26 @@ jobs:
           IPAD=$(xcrun simctl list devices available | grep "iPad Pro 11" | tail -1 | grep -oE "[0-9A-F-]{36}")
           xcodebuild -project Probe.xcodeproj -scheme Probe -destination "id=$IPAD" -only-testing:Probe/SidewaysProbe -resultBundlePath s.xcresult test 2>&1 | grep -E "error:|Test Case|TEST"
           pics s
+  hang:
+    if: contains(github.event.head_commit.message, '[hang]')
+    runs-on: xcode-27
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: here}
+      - uses: actions/checkout@v4
+        with: {repository: adrienmrtn/artura, ref: main, path: artura}
+      - run: |
+          set +e
+          sudo xcode-select -s $(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -n 1); cd artura; B=com.vikstudios.artura
+          make() { xcodebuild -project Artura.xcodeproj -scheme Artura -destination 'generic/platform=iOS Simulator' -derivedDataPath build -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" | sort -u; }
+          D=$(xcrun simctl list devices available | grep "iPhone Duo" | tail -1 | grep -oE "[0-9A-F-]{36}"); xcrun simctl boot $D
+          try() { N=$1; shift; xcrun simctl terminate $D $B 2>/dev/null; O=$(xcrun simctl launch $D $B -demoProfile YES -noSplash YES "$@"); sleep 15; ps -o %cpu= -p ${O##* } | sed "s/^/PROBE $N cpu/"
+            xcrun simctl io $D screenshot --display=1 $N.png >/dev/null 2>&1; sips -Z 900 -s format jpeg -s formatOptions 55 $N.png --out $N.jpg >/dev/null; echo "SHOT-BEGIN $N.jpg"; base64 -i $N.jpg | fold -w 4000; echo "SHOT-END"; }
+          APP=build/Build/Products/Debug-iphonesimulator/Artura.app
+          make; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D $APP; try warm; try before
+          git apply ../here/.github/artura-try.patch; make; xcrun simctl install $D $APP; try warm2; try after; sample ${O##* } 3 -file s.txt >/dev/null 2>&1; sed -n '/Call graph/,/Total number/p' s.txt | cut -c1-230 | head -260 | sed 's/^/STACK /'
+          for F in noTop noSide noPage noDrift noHint noArt; do try $F -$F YES; done
   oldxcode:
     if: contains(github.event.head_commit.message, '[oldxcode]')
     runs-on: macos-15-intel
@@ -155,6 +175,7 @@ jobs:
             go $1_plans --es paywall plans; go $1_quizwall --es paywall quiz; go $1_session --es reviewSession YES; }
           adb shell am start -W -n $A/.app.MainActivity --ez noAnalytics true >/dev/null; sleep 40; shot first
           adb shell wm size reset; adb shell wm density reset; sleep 5
+          go first2 --es appTab feed
           # The reminder, as its alarm sends it, then a tap with the app closed.
           adb root; sleep 3; adb shell pm grant $A android.permission.POST_NOTIFICATIONS; adb shell am kill $A; adb shell input keyevent HOME; sleep 2
           adb shell am broadcast -n $A/.services.ReminderReceiver --es kind daily; sleep 6; adb shell cmd statusbar expand-notifications; sleep 3; shot reminder
@@ -171,7 +192,7 @@ jobs:
           go profile2 --es appTab profile; adb shell input swipe 500 1800 500 600 900; sleep 2; shot settings
           tapon '^[0-9]?[0-9]:[0-9][0-9]'; shot timepicker
           onb() { N=$1; shift; adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es noSplash YES --es onbName Max --es onbStep "$@" >/dev/null; sleep 11; shot $N; }
-          for W in "small 720x1280 320" "fold 2076x2152 420" "tablet 1600x2560 320"; do set -- $W; [ -n "$2" ] && { adb shell wm size $2; adb shell wm density $3; sleep 4; }
+          for W in "small 720x1280 320" "fold 2076x2152 420" "tablet 1200x1920 240"; do set -- $W; [ -n "$2" ] && { adb shell wm size $2; adb shell wm density $3; sleep 4; }
             onb onb_$1_gift gift --es onbPreviewOffer YES --es onbGiftOpen YES; onb onb_$1_notif trialNotif --es onbPreviewOffer YES; onb onb_$1_timeline trialTimeline --es onbPreviewOffer YES
             onb onb_$1_trial trial --es onbPreviewOffer YES; onb onb_$1_notrial trial --es onbPreviewOffer YES --es onbNoTrial YES; onb onb_$1_noplan trial
             onb onb_$1_exit trial --es onbPreviewOffer YES --es onbExitOffer YES; tapon '7-day pass'; shot onb_$1_bought
@@ -205,3 +226,4 @@ jobs:
 # try 1798490410
 # try 1798491438
 # try 1798492457
+# try 1798495356

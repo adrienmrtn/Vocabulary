@@ -315,7 +315,7 @@ index 00000000..e118ec42
 +}
 diff --git a/Artura/Core/WideLayout.swift b/Artura/Core/WideLayout.swift
 new file mode 100644
-index 00000000..42d0e99e
+index 00000000..4f7b049e
 --- /dev/null
 +++ b/Artura/Core/WideLayout.swift
 @@ -0,0 +1,141 @@
@@ -360,7 +360,7 @@ index 00000000..42d0e99e
 +        content
 +            .environment(\.sideInsets, side)
 +            .ignoresSafeArea(.container, edges: .horizontal)
-+            .background { SideReader { insets, _ in side = insets } }
++            .background { SideReader { insets, _ in if !AppDebug.flag("noSide") { side = insets } } }
 +    }
 +}
 +
@@ -544,7 +544,7 @@ index 6cb62a39..ef2e4f44 100644
          accountProvider = nil
          profile.appleUserId = nil
 diff --git a/Artura/Feed/HomeFeedView.swift b/Artura/Feed/HomeFeedView.swift
-index 05a227b3..fcea22a5 100644
+index 05a227b3..4e817c7f 100644
 --- a/Artura/Feed/HomeFeedView.swift
 +++ b/Artura/Feed/HomeFeedView.swift
 @@ -45,7 +45,7 @@ struct HomeFeedView: View {
@@ -564,6 +564,24 @@ index 05a227b3..fcea22a5 100644
                                       onOpen: { course = art })
                                  .frame(width: geo.size.width, height: geo.size.height)
                                  // The next paintings load while this one is on screen: no waiting when scrolling.
+@@ -77,7 +78,7 @@ struct HomeFeedView: View {
+                     }
+                     .scrollTargetLayout()
+                 }
+-                .scrollTargetBehavior(.paging)
++                .scrollTargetBehavior(AppDebug.flag("noPage") ? AnyScrollTargetBehavior(.viewAligned) : AnyScrollTargetBehavior(.paging))
+                 .scrollPosition(id: $current)
+                 .onChange(of: current) { old, new in
+                     // A tick under the finger each time another artwork comes up.
+@@ -90,7 +91,7 @@ struct HomeFeedView: View {
+                 .id(filter)
+             }
+ 
+-            topBar
++            if !AppDebug.flag("noTop") { topBar }
+         }
+         .background(Palette.bg)
+         .onAppear(perform: buildOrder)
 @@ -114,16 +115,20 @@ struct HomeFeedView: View {
          }
          .fullScreenCover(isPresented: $debugWall) {
@@ -628,7 +646,7 @@ index 05a227b3..fcea22a5 100644
      let onOpen: () -> Void
  
      @State private var burst = false
-@@ -259,118 +270,32 @@ struct FeedCard: View {
+@@ -259,123 +270,157 @@ struct FeedCard: View {
              // Room for the top bar, which floats above the feed.
              Color.clear.frame(height: 68)
  
@@ -704,16 +722,6 @@ index 05a227b3..fcea22a5 100644
 -                    .multilineTextAlignment(.center)
 -                    .lineLimit(2)
 -                    .padding(.top, 2)
--            }
--            .padding(.top, 14)
--
--            Button {
--                onOpen()
--            } label: {
--                HStack(spacing: 8) {
--                    Text(read ? L("Read the story again") : L("Discover the story"))
--                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
--                }
 +                .padding(.top, 16)
 +            } else {
 +                painting
@@ -721,8 +729,29 @@ index 05a227b3..fcea22a5 100644
 +                openButton
 +                actions
              }
+-            .padding(.top, 14)
+ 
+-            Button {
+-                onOpen()
+-            } label: {
+-                HStack(spacing: 8) {
+-                    Text(read ? L("Read the story again") : L("Discover the story"))
+-                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
+-                }
+-            }
 -            .buttonStyle(.primary)
 -            .padding(.top, 14)
++            if !AppDebug.flag("noHint") { swipeHint }
++        }
++        .padding(.horizontal, 24)
++        .padding(.bottom, 6)
++        .pageColumn(sideBySide ? Self.wideColumn : 640)
++        .onAppear {
++            guard !reduceMotion, !AppDebug.flag("noDrift") else { return }
++            withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
++            withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { nudge = true }
++        }
++    }
  
 -            HStack(spacing: 18) {
 -                ArtworkShareLink(artwork: artwork) {
@@ -734,7 +763,15 @@ index 05a227b3..fcea22a5 100644
 -                } label: {
 -                    RoundActionLabel(symbol: liked ? "heart.fill" : "heart", tint: liked ? Palette.orange : Palette.ink)
 -                        .scaleEffect(liked ? 1.06 : 1)
--                }
++    private var painting: some View {
++        ArtImage(name: AppDebug.flag("noArt") ? "logo" : artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
++            .frame(minHeight: 160, maxHeight: .infinity)
++            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
++            .overlay(alignment: .topLeading) {
++                if isDaily {
++                    // White pill over the artwork in both appearances.
++                    TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
+                 }
 -                .buttonStyle(.pressable)
 -                .accessibilityLabel(liked ? L("Remove from favorites") : L("Add to favorites"))
 -                Button {
@@ -743,42 +780,6 @@ index 05a227b3..fcea22a5 100644
 -                } label: {
 -                    RoundActionLabel(symbol: saved ? "bookmark.fill" : "bookmark", tint: saved ? Palette.blue : Palette.ink)
 -                        .scaleEffect(saved ? 1.06 : 1)
--                }
--                .buttonStyle(.pressable)
--                .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
--            }
--            .padding(.top, 12)
--
--            // Swipe hint under the first card.
--            Image(systemName: "chevron.compact.up")
--                .font(.system(size: 22, weight: .semibold))
--                .foregroundStyle(Palette.muted)
--                .offset(y: nudge ? -3 : 3)
--                .opacity(showHint ? 0.8 : 0)
--                .frame(height: 22)
--                .padding(.top, 4)
--                .accessibilityHidden(true)
-+            swipeHint
-         }
-         .padding(.horizontal, 24)
-         .padding(.bottom, 6)
-+        .pageColumn(sideBySide ? Self.wideColumn : 640)
-         .onAppear {
-             guard !reduceMotion else { return }
-             withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
-@@ -378,6 +303,126 @@ struct FeedCard: View {
-         }
-     }
- 
-+    private var painting: some View {
-+        ArtImage(name: artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
-+            .frame(minHeight: 160, maxHeight: .infinity)
-+            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-+            .overlay(alignment: .topLeading) {
-+                if isDaily {
-+                    // White pill over the artwork in both appearances.
-+                    TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
-+                }
 +            }
 +            .overlay(alignment: .topTrailing) {
 +                if read {
@@ -791,8 +792,11 @@ index 05a227b3..fcea22a5 100644
 +                    .frame(height: 28)
 +                    .background(Capsule().fill(Palette.green))
 +                    .padding(12)
-+                }
-+            }
+                 }
+-                .buttonStyle(.pressable)
+-                .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
+             }
+-            .padding(.top, 12)
 +            .overlay {
 +                // Heart that pops when the artwork is liked with a double tap.
 +                Image(systemName: "heart.fill")
@@ -816,7 +820,10 @@ index 05a227b3..fcea22a5 100644
 +            .accessibilityHint(L("Opens the painting full screen"))
 +            .accessibilityAddTraits(.isButton)
 +    }
-+
+ 
+-            // Swipe hint under the first card.
+-            Image(systemName: "chevron.compact.up")
+-                .font(.system(size: 22, weight: .semibold))
 +    private var texts: some View {
 +        VStack(spacing: 6) {
 +            Text(artwork.title)
@@ -827,14 +834,25 @@ index 05a227b3..fcea22a5 100644
 +                .minimumScaleFactor(0.8)
 +            Text(artwork.meta)
 +                .font(.figtree(15, .medium))
-+                .foregroundStyle(Palette.muted)
+                 .foregroundStyle(Palette.muted)
+-                .offset(y: nudge ? -3 : 3)
+-                .opacity(showHint ? 0.8 : 0)
+-                .frame(height: 22)
+-                .padding(.top, 4)
+-                .accessibilityHidden(true)
 +            Text(artwork.teaser)
 +                .font(.figtree(15))
 +                .foregroundStyle(Palette.muted)
 +                .multilineTextAlignment(.center)
 +                .lineLimit(sideBySide ? 5 : 2)
 +                .padding(.top, 2)
-+        }
+         }
+-        .padding(.horizontal, 24)
+-        .padding(.bottom, 6)
+-        .onAppear {
+-            guard !reduceMotion else { return }
+-            withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
+-            withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { nudge = true }
 +        .padding(.top, 14)
 +    }
 +
@@ -846,7 +864,7 @@ index 05a227b3..fcea22a5 100644
 +                Text(read ? L("Read the story again") : L("Discover the story"))
 +                Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
 +            }
-+        }
+         }
 +        .buttonStyle(.primary)
 +        .padding(.top, 14)
 +    }
@@ -888,11 +906,9 @@ index 05a227b3..fcea22a5 100644
 +            .frame(height: 22)
 +            .padding(.top, 4)
 +            .accessibilityHidden(true)
-+    }
-+
+     }
+ 
      private func likeWithBurst() {
-         Haptics.success()
-         if !liked { user.toggleFavorite(artwork.id) }
 @@ -447,5 +492,6 @@ struct FeedEndCard: View {
              Spacer(minLength: 24)
          }
@@ -2186,7 +2202,7 @@ index 64d84240..30eeb36c 100644
  
              VStack(spacing: 10) {
 diff --git a/Artura/Onboarding/OnboardingIntro.swift b/Artura/Onboarding/OnboardingIntro.swift
-index 6d4faae4..c1d78378 100644
+index 6d4faae4..06aa1a83 100644
 --- a/Artura/Onboarding/OnboardingIntro.swift
 +++ b/Artura/Onboarding/OnboardingIntro.swift
 @@ -100,47 +100,16 @@ struct LanguageScreen: View {
@@ -2252,7 +2268,7 @@ index 6d4faae4..c1d78378 100644
      }
  
 +    @ViewBuilder private var announcement: some View {
-+        FloatingWall()
++        FloatingWall(tile: short ? 62 : 80)
 +            .enter()
 +
 +        VStack(spacing: 12) {
@@ -2344,7 +2360,7 @@ index 40fb48cb..600318ed 100644
  
  // MARK: - The character: the Mona Lisa
 diff --git a/Artura/Onboarding/OnboardingPaywall.swift b/Artura/Onboarding/OnboardingPaywall.swift
-index 1e39ceff..ae61fd4e 100644
+index 1e39ceff..fae4718c 100644
 --- a/Artura/Onboarding/OnboardingPaywall.swift
 +++ b/Artura/Onboarding/OnboardingPaywall.swift
 @@ -5,10 +5,33 @@ import StoreKit
@@ -2477,7 +2493,7 @@ index 1e39ceff..ae61fd4e 100644
          .background(Palette.bg)
          .onAppear {
              withAnimation(.easeInOut(duration: 0.55).repeatForever(autoreverses: true)) { wobble = true }
-@@ -229,6 +223,53 @@ struct GiftScreen: View {
+@@ -229,6 +223,56 @@ struct GiftScreen: View {
          }
      }
  
@@ -2524,14 +2540,17 @@ index 1e39ceff..ae61fd4e 100644
 +            sparkle(size: 14, x: 118, y: 6, delay: 0.55)
 +            sparkle(size: 12, x: -96, y: 30, delay: 0.7)
 +        }
-+        .padding(.top, 60)
++        // Smaller on a short screen, and clear of the text above once the lid is in the air.
++        .scaleEffect(short ? 0.8 : 1)
++        .frame(height: short ? 160 : nil)
++        .padding(.top, short ? 84 : 60)
 +        .enter(2)
 +    }
 +
      private func sparkle(size: CGFloat, x: CGFloat, y: CGFloat, delay: Double) -> some View {
          Sparkle()
              .fill(Palette.yellow)
-@@ -356,6 +397,7 @@ struct TrialNotifScreen: View {
+@@ -356,6 +400,7 @@ struct TrialNotifScreen: View {
  
      /// 0: nothing, 1: the bell, 2: the notification, 3: the texts, 4: the button.
      @State private var stage = 0
@@ -2539,7 +2558,7 @@ index 1e39ceff..ae61fd4e 100644
      @State private var ring = false
      @State private var asking = false
      /// Words of the title already turned bold: they thicken one by one.
-@@ -384,52 +426,14 @@ struct TrialNotifScreen: View {
+@@ -384,52 +429,14 @@ struct TrialNotifScreen: View {
  
      var body: some View {
          VStack(spacing: 0) {
@@ -2599,7 +2618,7 @@ index 1e39ceff..ae61fd4e 100644
  
              // The button only comes once the animation is over: no way to skip it.
              Button {
-@@ -445,10 +449,55 @@ struct TrialNotifScreen: View {
+@@ -445,10 +452,55 @@ struct TrialNotifScreen: View {
          .padding(.top, 12)
          .padding(.bottom, 16)
          .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -2655,7 +2674,7 @@ index 1e39ceff..ae61fd4e 100644
      private func play() {
          withAnimation(.settle.delay(0.3)) { stage = 1 }
          DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
-@@ -489,34 +538,26 @@ struct TrialTimelineScreen: View {
+@@ -489,34 +541,26 @@ struct TrialTimelineScreen: View {
  
      /// Timeline steps already revealed (0 to 3): they come in one by one, slowly.
      @State private var revealed = 0
@@ -2703,7 +2722,7 @@ index 1e39ceff..ae61fd4e 100644
  
              // The button only comes once the timeline has unfolded: no way to skip it.
              Button(L("Continue")) { onNext() }
-@@ -528,10 +569,29 @@ struct TrialTimelineScreen: View {
+@@ -528,10 +572,29 @@ struct TrialTimelineScreen: View {
          .padding(.top, 12)
          .padding(.bottom, 16)
          .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -2733,7 +2752,7 @@ index 1e39ceff..ae61fd4e 100644
      /// The timeline unfolds slowly: the line goes down, each step appears when it reaches it.
      private func play() {
          withAnimation(.easeInOut(duration: 3.0).delay(0.7)) { grow = true }
-@@ -605,7 +665,8 @@ struct TrialTimelineScreen: View {
+@@ -605,7 +668,8 @@ struct TrialTimelineScreen: View {
  struct TrialScreen: View {
      @EnvironmentObject private var pro: ProStore
      @EnvironmentObject private var user: UserStore
@@ -2743,7 +2762,7 @@ index 1e39ceff..ae61fd4e 100644
      /// The same subscription with a longer trial, offered when closing.
      let extendedOffer: TrialOffer?
      /// True if the visitor asked to be reminded the day before the trial ends.
-@@ -616,12 +677,21 @@ struct TrialScreen: View {
+@@ -616,12 +680,21 @@ struct TrialScreen: View {
      @State private var showExitOffer = OnboardingDebug.flag("onbExitOffer")
      @State private var exitOfferSeen = false
      @State private var showPlans = false
@@ -2767,7 +2786,7 @@ index 1e39ceff..ae61fd4e 100644
          // L: highlighted first half of "Try 3 days for free, then $4.99 per month (billed yearly at $59.99)"
          var free = AttributedString(L(" Try %@ days for free, ", "\(offer.trialDays)"))
          free.foregroundColor = Palette.blue
-@@ -650,36 +720,24 @@ struct TrialScreen: View {
+@@ -650,36 +723,24 @@ struct TrialScreen: View {
              }
              .padding(.leading, 8)
  
@@ -2817,7 +2836,7 @@ index 1e39ceff..ae61fd4e 100644
  
              VStack(spacing: 6) {
                  if let error = pro.lastError {
-@@ -701,21 +759,25 @@ struct TrialScreen: View {
+@@ -701,21 +762,25 @@ struct TrialScreen: View {
              // The action, on a pale blue band
              VStack(spacing: 0) {
                  Button {
@@ -2849,7 +2868,7 @@ index 1e39ceff..ae61fd4e 100644
              }
              .padding(.horizontal, 16)
              .padding(.top, 14)
-@@ -723,24 +785,14 @@ struct TrialScreen: View {
+@@ -723,24 +788,14 @@ struct TrialScreen: View {
              .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Palette.mist))
              .padding(.horizontal, 8)
  
@@ -2877,7 +2896,7 @@ index 1e39ceff..ae61fd4e 100644
          .task {
              try? await Task.sleep(nanoseconds: UInt64(closeDelay * 1_000_000_000))
              withAnimation(.easeInOut(duration: 0.9)) { canClose = true }
-@@ -752,7 +804,7 @@ struct TrialScreen: View {
+@@ -752,7 +807,7 @@ struct TrialScreen: View {
              }, firesPromo: false)
          }
          .sheet(isPresented: $showExitOffer) {
@@ -2886,7 +2905,7 @@ index 1e39ceff..ae61fd4e 100644
                  ExitOfferSheet(pro: pro, offer: extendedOffer, baseDays: offer.trialDays,
                                 basePrice: offer.yearlyPrice, discount: discount(of: extendedOffer),
                                 firstName: user.profile.firstName,
-@@ -769,8 +821,41 @@ struct TrialScreen: View {
+@@ -769,8 +824,41 @@ struct TrialScreen: View {
          }
      }
  
@@ -2928,7 +2947,7 @@ index 1e39ceff..ae61fd4e 100644
      private func close() {
          // One last offer before leaving, only once.
          if !presentExitOffer() { leave() }
-@@ -791,7 +876,7 @@ struct TrialScreen: View {
+@@ -791,7 +879,7 @@ struct TrialScreen: View {
      private func presentExitOffer() -> Bool {
          // A special offer that takes the place of the exit offer (see `PromoCenter`).
          if PromoCenter.shared.replacesExitOffer() { return false }
@@ -2937,7 +2956,7 @@ index 1e39ceff..ae61fd4e 100644
                extendedOffer.trialDays > offer.trialDays || discount(of: extendedOffer) > 0 else { return false }
          exitOfferSeen = true
          Haptics.press()
-@@ -802,14 +887,14 @@ struct TrialScreen: View {
+@@ -802,14 +890,14 @@ struct TrialScreen: View {
  
      /// How much cheaper the gift offer is than the regular yearly price, in percent (0 if it isn't).
      private func discount(of gift: TrialOffer) -> Int {
@@ -2954,7 +2973,7 @@ index 1e39ceff..ae61fd4e 100644
              showExitOffer = false
              onFinish()
              return
-@@ -872,6 +957,7 @@ struct ExitOfferSheet: View {
+@@ -872,6 +960,7 @@ struct ExitOfferSheet: View {
      @State private var stamped = false
      /// "No thanks" appears after a few seconds.
      @State private var canDecline = false
@@ -2962,7 +2981,7 @@ index 1e39ceff..ae61fd4e 100644
      private let declineDelay: Double = 3
  
      private var extraDays: Int { max(0, offer.trialDays - baseDays) }
-@@ -885,31 +971,36 @@ struct ExitOfferSheet: View {
+@@ -885,31 +974,36 @@ struct ExitOfferSheet: View {
  
      var body: some View {
          VStack(spacing: 0) {
@@ -3021,7 +3040,7 @@ index 1e39ceff..ae61fd4e 100644
  
              VStack(spacing: 4) {
                  if let error = pro.lastError {
-@@ -946,10 +1037,11 @@ struct ExitOfferSheet: View {
+@@ -946,10 +1040,11 @@ struct ExitOfferSheet: View {
                      .multilineTextAlignment(.center)
                      .fixedSize(horizontal: false, vertical: true)
              }
@@ -3034,7 +3053,7 @@ index 1e39ceff..ae61fd4e 100644
          .background(Palette.bg.ignoresSafeArea())
          .task {
              try? await Task.sleep(nanoseconds: UInt64(declineDelay * 1_000_000_000))
-@@ -1007,7 +1099,7 @@ struct ExitOfferSheet: View {
+@@ -1007,7 +1102,7 @@ struct ExitOfferSheet: View {
                          Text(L("%@ days free", "\(offer.trialDays)"))
                              .font(.figtree(30, .bold))
                              .foregroundStyle(Palette.ink)
@@ -3043,7 +3062,7 @@ index 1e39ceff..ae61fd4e 100644
                              Text(L("%@ days", "\(baseDays)"))
                                  .font(.figtree(16, .medium))
                                  .foregroundStyle(Palette.muted)
-@@ -1021,7 +1113,7 @@ struct ExitOfferSheet: View {
+@@ -1021,7 +1116,7 @@ struct ExitOfferSheet: View {
                                  .frame(height: 20)
                          }
                      }
@@ -3052,7 +3071,7 @@ index 1e39ceff..ae61fd4e 100644
                          HStack {
                              Text(L("Days 1–%@: your trial", "\(baseDays)"))
                                  .font(.figtree(13, .medium)).foregroundStyle(Palette.blue)
-@@ -1087,7 +1179,9 @@ struct ExitOfferSheet: View {
+@@ -1087,7 +1182,9 @@ struct ExitOfferSheet: View {
          .accessibilityElement(children: .ignore)
          .accessibilityLabel(noTrial
              ? L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -3063,7 +3082,7 @@ index 1e39ceff..ae61fd4e 100644
              ? L("Visitor pass: %@ days free, then %@ per year instead of %@", "\(offer.trialDays)", offer.yearlyPrice, basePrice)
              : discount > 0
              ? L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "\(offer.trialDays)", "\(baseDays)", offer.yearlyPrice, basePrice)
-@@ -1105,6 +1199,29 @@ private struct Line: Shape {
+@@ -1105,6 +1202,29 @@ private struct Line: Shape {
      }
  }
  
@@ -3093,7 +3112,7 @@ index 1e39ceff..ae61fd4e 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  struct PaywallScreen: View {
-@@ -1113,6 +1230,7 @@ struct PaywallScreen: View {
+@@ -1113,6 +1233,7 @@ struct PaywallScreen: View {
      /// Closing without subscribing may bring a special offer (see `PromoCenter`); not from inside the onboarding.
      var firesPromo: Bool = true
      @State private var yearlySelected = true
@@ -3101,7 +3120,7 @@ index 1e39ceff..ae61fd4e 100644
  
      private let benefits = [
          L("Every lesson, as many as you like each day"),
-@@ -1132,7 +1250,7 @@ struct PaywallScreen: View {
+@@ -1132,7 +1253,7 @@ struct PaywallScreen: View {
          VStack(spacing: 0) {
              ZStack(alignment: .topTrailing) {
                  ArtImage(name: "ill_premium", anchor: UnitPoint(x: 0.5, y: 0.4))
@@ -3110,7 +3129,7 @@ index 1e39ceff..ae61fd4e 100644
                      .clipShape(ArcHeaderShape())
                      .ignoresSafeArea(edges: .top)
                  Button(action: close) {
-@@ -1147,75 +1265,69 @@ struct PaywallScreen: View {
+@@ -1147,75 +1268,69 @@ struct PaywallScreen: View {
                  .accessibilityLabel(L("Close and continue for free"))
                  .padding(.trailing, 16)
                  .padding(.top, 8)
@@ -3237,7 +3256,7 @@ index 1e39ceff..ae61fd4e 100644
          .task {
              if pro.products.isEmpty { await pro.loadProducts() }
          }
-@@ -1233,7 +1345,8 @@ struct PaywallScreen: View {
+@@ -1233,7 +1348,8 @@ struct PaywallScreen: View {
                      Text(title).font(.bodyStrong).foregroundStyle(Palette.ink)
                  }
                  Spacer(minLength: 8)
@@ -8967,7 +8986,7 @@ index 3d5f7693..5ce2a295 100644
      /** True if the launch argument `<key> YES` is present (always false outside debug). */
      fun flag(key: String) = AppDebug.flag(key)
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
-index 4f901688..4b6edd6a 100644
+index 4f901688..b046b0ba 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
 @@ -1,5 +1,9 @@
@@ -9002,7 +9021,7 @@ index 4f901688..4b6edd6a 100644
 -            Proof(SocialProof.learners, L("people already learning"), Modifier.weight(1f)) {
 -                Icon(Icons.Rounded.People, null, tint = Palette.blue, modifier = Modifier.size(18.dp))
 +        val announcement: @Composable ColumnScope.() -> Unit = {
-+            FloatingWall(Modifier.enter())
++            FloatingWall(Modifier.enter(), tile = if (isShortScreen()) 62.dp else 80.dp)
 +            Column(
 +                Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 26.dp),
 +                horizontalAlignment = Alignment.CenterHorizontally,
@@ -9106,12 +9125,14 @@ index ea5734b7..0aa56fc4 100644
              Modifier.padding(horizontal = 24.dp).offset(y = (-28).dp),
              horizontalAlignment = Alignment.CenterHorizontally,
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
-index 77bcf3e3..93f020b0 100644
+index 77bcf3e3..3e86d1a9 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
-@@ -1,5 +1,11 @@
+@@ -1,5 +1,13 @@
  package com.vikstudios.artura.onboarding
  
++import androidx.compose.ui.draw.scale
++import androidx.compose.foundation.layout.wrapContentHeight
 +import androidx.compose.foundation.rememberScrollState
 +import androidx.compose.foundation.verticalScroll
 +import com.vikstudios.artura.core.isShortScreen
@@ -9121,7 +9142,7 @@ index 77bcf3e3..93f020b0 100644
  import android.app.Activity
  import androidx.compose.animation.core.Animatable
  import androidx.compose.animation.core.FastOutSlowInEasing
-@@ -16,7 +22,10 @@ import androidx.compose.foundation.background
+@@ -16,7 +24,10 @@ import androidx.compose.foundation.background
  import androidx.compose.foundation.border
  import androidx.compose.foundation.layout.Arrangement
  import androidx.compose.foundation.layout.Box
@@ -9132,7 +9153,7 @@ index 77bcf3e3..93f020b0 100644
  import androidx.compose.foundation.layout.ExperimentalLayoutApi
  import androidx.compose.foundation.layout.FlowRow
  import androidx.compose.foundation.layout.Row
-@@ -133,10 +142,9 @@ import kotlin.math.roundToInt
+@@ -133,10 +144,9 @@ import kotlin.math.roundToInt
  // "no commitment", how the trial works, then the last-minute offer when leaving.
  
  object Legal {
@@ -9146,7 +9167,7 @@ index 77bcf3e3..93f020b0 100644
  }
  
  private fun dayCountWord(days: Int): String = when (days) {
-@@ -246,6 +254,29 @@ fun GiftBox(opened: Boolean, modifier: Modifier = Modifier) {
+@@ -246,6 +256,29 @@ fun GiftBox(opened: Boolean, modifier: Modifier = Modifier) {
  
  // MARK: - 1 · The surprise, then the gift opening
  
@@ -9176,7 +9197,7 @@ index 77bcf3e3..93f020b0 100644
  @Composable
  fun GiftScreen(offer: TrialOffer, onNext: () -> Unit) {
      var opened by remember { mutableStateOf(OnboardingDebug.flag("onbGiftOpen")) }
-@@ -266,49 +297,48 @@ fun GiftScreen(offer: TrialOffer, onNext: () -> Unit) {
+@@ -266,49 +299,51 @@ fun GiftScreen(offer: TrialOffer, onNext: () -> Unit) {
      }
  
      Box(Modifier.fillMaxSize().background(Palette.bg)) {
@@ -9223,7 +9244,10 @@ index 77bcf3e3..93f020b0 100644
                      }
                  }
 +            }) {
-+                Box(Modifier.padding(top = 60.dp).enter(2.0), contentAlignment = Alignment.Center) {
++                // Smaller on a short screen, and clear of the text above once the lid is in the air.
++                val place = if (isShortScreen()) Modifier.padding(top = 84.dp).height(160.dp).wrapContentHeight(unbounded = true).scale(0.8f)
++                else Modifier.padding(top = 60.dp)
++                Box(place.enter(2.0), contentAlignment = Alignment.Center) {
 +                    GiftBox(opened, Modifier.graphicsLayer {
 +                        rotationZ = if (opened) 0f else wobble
 +                        transformOrigin = TransformOrigin(0.5f, 1f)
@@ -9258,7 +9282,7 @@ index 77bcf3e3..93f020b0 100644
              }
          }
      }
-@@ -424,54 +454,52 @@ fun TrialNotifScreen(offer: TrialOffer, reminder: Boolean, onReminderChange: (Bo
+@@ -424,54 +459,52 @@ fun TrialNotifScreen(offer: TrialOffer, reminder: Boolean, onReminderChange: (Bo
          Modifier.fillMaxSize().background(Palette.bg).systemBarsPadding().padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 16.dp),
          horizontalAlignment = Alignment.CenterHorizontally,
      ) {
@@ -9350,7 +9374,7 @@ index 77bcf3e3..93f020b0 100644
          // The button only comes once the animation is over: no way to skip it.
          // No permission is asked and no notification is scheduled yet (same as iOS): to be set up before release.
          PillButton(L("Continue"), Modifier.graphicsLayer { alpha = s4 }, enabled = stage >= 4) { onNext() }
-@@ -502,43 +530,41 @@ fun TrialTimelineScreen(offer: TrialOffer, onNext: () -> Unit) {
+@@ -502,43 +535,41 @@ fun TrialTimelineScreen(offer: TrialOffer, onNext: () -> Unit) {
          Modifier.fillMaxSize().background(Palette.bg).systemBarsPadding().padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 16.dp),
          horizontalAlignment = Alignment.CenterHorizontally,
      ) {
@@ -9424,7 +9448,7 @@ index 77bcf3e3..93f020b0 100644
          // The button only comes once the timeline has unfolded: no way to skip it.
          PillButton(L("Continue"), Modifier.graphicsLayer { alpha = d }, enabled = done) { onNext() }
      }
-@@ -562,11 +588,10 @@ private fun TimelineRow(step: Int, revealed: Int, icon: androidx.compose.ui.grap
+@@ -562,11 +593,10 @@ private fun TimelineRow(step: Int, revealed: Int, icon: androidx.compose.ui.grap
  
  @OptIn(ExperimentalMaterial3Api::class)
  @Composable
@@ -9437,7 +9461,7 @@ index 77bcf3e3..93f020b0 100644
      val scope = rememberCoroutineScope()
      var canClose by remember { mutableStateOf(false) }
      var showExitOffer by remember { mutableStateOf(OnboardingDebug.flag("onbExitOffer")) }
-@@ -574,13 +599,16 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -574,13 +604,16 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      var showPlans by remember { mutableStateOf(false) }
      /** Delay before the close button appears, in seconds. */
      val closeDelay = 6
@@ -9455,7 +9479,7 @@ index 77bcf3e3..93f020b0 100644
          val ratio = BigDecimal.ONE - gift.yearlyAmount.divide(offer.yearlyAmount, 6, RoundingMode.HALF_UP)
          return (ratio.toDouble() * 100).roundToInt()
      }
-@@ -591,7 +619,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -591,7 +624,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
          // A special offer that takes the place of the exit offer (see PromoCenter).
          if (PromoCenter.replacesExitOffer()) return false
          val ext = extendedOffer ?: return false
@@ -9464,7 +9488,7 @@ index 77bcf3e3..93f020b0 100644
          exitOfferSeen = true
          Haptics.press()
          Analytics.track("paywall_viewed", mapOf("kind" to "exit_offer", "product" to (ext.product?.id ?: "preview")))
-@@ -607,12 +635,12 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -607,12 +640,12 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      fun buy(chosen: TrialOffer) {
          val product = chosen.product
          if (product == null) {
@@ -9479,7 +9503,7 @@ index 77bcf3e3..93f020b0 100644
          scope.launch {
              val ok = pro.purchase(activity, product)
              if (ok) {
-@@ -652,16 +680,28 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -652,16 +685,28 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              ) { Icon(Icons.Rounded.Close, null, tint = Palette.muted.copy(alpha = 0.7f), modifier = Modifier.size(20.dp)) }
          }
  
@@ -9514,7 +9538,7 @@ index 77bcf3e3..93f020b0 100644
                  // L: highlighted first half of "Try 3 days for free, then $4.99 per month (billed yearly at $59.99)"
                  withStyle(SpanStyle(color = Palette.blue, background = Palette.mist)) { append(L(" Try %@ days for free, ", "${offer.trialDays}")) }
                  // L: second half of the same sentence, after the highlighted "Try 3 days for free,"
-@@ -669,14 +709,15 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -669,14 +714,15 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              }
              Text(line, style = figtree(24, FontWeight.Medium).copy(lineHeight = 36.sp), textAlign = TextAlign.Center,
                  modifier = Modifier.semantics {
@@ -9533,7 +9557,7 @@ index 77bcf3e3..93f020b0 100644
  
          Column(Modifier.padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center) }
-@@ -691,26 +732,30 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -691,26 +737,30 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              Modifier.padding(horizontal = 8.dp).clip(RoundedCornerShape(24.dp)).background(Palette.mist)
                  .padding(horizontal = 16.dp).padding(top = 14.dp, bottom = 17.dp)
          ) {
@@ -9577,7 +9601,7 @@ index 77bcf3e3..93f020b0 100644
              }
          }
      }
-@@ -729,7 +774,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -729,7 +779,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
          }
      }
      val ext = extendedOffer
@@ -9586,7 +9610,7 @@ index 77bcf3e3..93f020b0 100644
          // No swiping the offer away, no back gesture, no tap outside: the only way out is "No thanks".
          ModalBottomSheet(
              onDismissRequest = {},
-@@ -752,10 +797,21 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -752,10 +802,21 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      }
  }
  
@@ -9610,7 +9634,7 @@ index 77bcf3e3..93f020b0 100644
      }
  }
  
-@@ -831,7 +887,8 @@ fun ExitOfferSheet(
+@@ -831,7 +892,8 @@ fun ExitOfferSheet(
          horizontalAlignment = Alignment.CenterHorizontally,
      ) {
          // The Mona Lisa holds the visitor back: she is the one offering the pass.
@@ -9620,7 +9644,7 @@ index 77bcf3e3..93f020b0 100644
              Text(title, style = figtree(26, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
              Spacer(Modifier.height(6.dp))
              Text(
-@@ -851,7 +908,8 @@ fun ExitOfferSheet(
+@@ -851,7 +913,8 @@ fun ExitOfferSheet(
                  .semantics {
                      contentDescription = when {
                          noTrial -> L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -9630,7 +9654,7 @@ index 77bcf3e3..93f020b0 100644
                              L("Visitor pass: %@ days free, then %@ per year instead of %@", "${offer.trialDays}", offer.yearlyPrice, basePrice)
                          discount > 0 ->
                              L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "${offer.trialDays}", "$baseDays", offer.yearlyPrice, basePrice)
-@@ -876,7 +934,7 @@ fun ExitOfferSheet(
+@@ -876,7 +939,7 @@ fun ExitOfferSheet(
                      Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                          Text(L("%@ days free", "${offer.trialDays}"), style = figtree(30, FontWeight.Bold), color = Palette.ink,
                              modifier = Modifier.alignByBaseline())
@@ -9639,7 +9663,7 @@ index 77bcf3e3..93f020b0 100644
                              Text(L("%@ days", "$baseDays"), style = figtree(16, FontWeight.Medium).copy(textDecoration = TextDecoration.LineThrough),
                                  color = Palette.muted, modifier = Modifier.alignByBaseline())
                          }
-@@ -888,7 +946,7 @@ fun ExitOfferSheet(
+@@ -888,7 +951,7 @@ fun ExitOfferSheet(
                              Box(Modifier.weight(1f).height(20.dp).clip(RoundedCornerShape(7.dp)).background(c))
                          }
                      }
@@ -9648,7 +9672,7 @@ index 77bcf3e3..93f020b0 100644
                          Row {
                              Text(L("Days 1–%@: your trial", "$baseDays"), style = figtree(13, FontWeight.Medium), color = Palette.blue)
                              Spacer(Modifier.weight(1f).width(8.dp))
-@@ -931,6 +989,7 @@ fun ExitOfferSheet(
+@@ -931,6 +994,7 @@ fun ExitOfferSheet(
          }
  
          Spacer(Modifier.height(10.dp))
@@ -9656,7 +9680,7 @@ index 77bcf3e3..93f020b0 100644
  
          Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
-@@ -938,7 +997,7 @@ fun ExitOfferSheet(
+@@ -938,7 +1002,7 @@ fun ExitOfferSheet(
                  if (pro.isPurchasing) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
                  else Text(if (noTrial) L("Unlock Artura Pro") else L("Get my %@-day pass", "${offer.trialDays}"), style = AType.bodyStrong, color = Color.White)
              }
@@ -9665,7 +9689,7 @@ index 77bcf3e3..93f020b0 100644
                  contentAlignment = Alignment.Center) {
                  Text(L("No thanks"), style = figtree(15, FontWeight.Medium).copy(textDecoration = TextDecoration.Underline), color = Palette.muted)
              }
-@@ -949,6 +1008,18 @@ fun ExitOfferSheet(
+@@ -949,6 +1013,18 @@ fun ExitOfferSheet(
      }
  }
  
@@ -9684,7 +9708,7 @@ index 77bcf3e3..93f020b0 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  /**
-@@ -981,14 +1052,14 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -981,14 +1057,14 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
  
      fun purchase() {
          val product = selected ?: return
@@ -9701,7 +9725,7 @@ index 77bcf3e3..93f020b0 100644
              ArtImage("ill_premium", Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.4f))
              Box(
                  Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(end = 16.dp, top = 8.dp).size(44.dp)
-@@ -998,11 +1069,11 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -998,11 +1074,11 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
              ) { Icon(Icons.Rounded.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp)) }
          }
  
@@ -9717,7 +9741,7 @@ index 77bcf3e3..93f020b0 100644
              Column(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalArrangement = Arrangement.spacedBy(9.dp)) {
                  benefits.forEachIndexed { i, benefit ->
                      Row(Modifier.appearUp(0.06 * i), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-@@ -1016,25 +1087,16 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -1016,25 +1092,16 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
          }
  
@@ -9747,7 +9771,7 @@ index 77bcf3e3..93f020b0 100644
              }
          }
      }
-@@ -1056,7 +1118,7 @@ private fun PlanRow(title: String, price: String?, badge: String?, selected: Boo
+@@ -1056,7 +1123,7 @@ private fun PlanRow(title: String, price: String?, badge: String?, selected: Boo
              if (badge != null) TagPill(badge)
              Text(title, style = AType.bodyStrong, color = Palette.ink)
          }
@@ -9757,7 +9781,7 @@ index 77bcf3e3..93f020b0 100644
      }
  }
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
-index 4f9f7a7b..ac44ab8a 100644
+index 4f9f7a7b..feac95a0 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
 @@ -1,5 +1,9 @@
@@ -9928,6 +9952,18 @@ index 4f9f7a7b..ac44ab8a 100644
          if (activity == null) {
              Analytics.track("account_failed", mapOf("provider" to "google", "stage" to "provider", "reason" to "no activity"))
              Haptics.warning()
+@@ -850,8 +759,9 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () ->
+     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+         if (showsGoogle) {
+             Row(
+-                Modifier.fillMaxWidth().height(56.dp).pressable(enabled = !busy) { signIn() }
+-                    .clip(CircleShape).background(Palette.bg).border(1.5.dp, Palette.lip, CircleShape),
++                Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable(enabled = !busy) { signIn() }
++                    .clip(CircleShape).background(Palette.bg).border(1.5.dp, Palette.lip, CircleShape)
++                    .padding(horizontal = 20.dp, vertical = 6.dp),
+                 horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+                 verticalAlignment = Alignment.CenterVertically,
+             ) {
 diff --git a/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt b/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt
 index eb447d48..b5a6eed0 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/review/ReviewSessionView.kt
