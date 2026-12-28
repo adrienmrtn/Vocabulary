@@ -1040,7 +1040,7 @@ enum Notifications {
         let calendar = Calendar.current
         let now = Date()
         let today = calendar.startOfDay(for: now)
-        let dayNumber = calendar.ordinality(of: .day, in: .era, for: now) ?? 0
+        let dayNumber = DayNumber.of(now)
         var requests: [UNNotificationRequest] = []
         // From yesterday: when the span crosses midnight, last night's words
         // still fall in the small hours of today.

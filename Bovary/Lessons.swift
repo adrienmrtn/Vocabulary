@@ -190,7 +190,7 @@ enum LessonCatalog {
     static func today() -> [Lesson] {
         let known = Set(Catalog.all.map(\.text))
         let stories = all.filter { $0.kind != .word || !known.contains($0.id) }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         let read = LessonProgress.read
         func turned(_ list: [Lesson]) -> [Lesson] {
             guard list.count > 1 else { return list }

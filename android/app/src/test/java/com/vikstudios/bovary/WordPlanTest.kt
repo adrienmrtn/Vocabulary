@@ -60,9 +60,9 @@ class WordPlanTest {
 
     @Test
     fun drawsWordsLikeIOS() {
-        // iOS: ((dayNumber + day) * perDay + slot) * 37 % count, dayNumber counted from 1 January of year 1 (Julian).
+        // iOS: ((dayNumber + day) * perDay + slot) * 37 % count, dayNumber counted from 1 January of year 1.
         val next = WordPlan.next(at("2026-12-02T08:00"), paris, 10, 540, 1320)!!
-        val dayNumber = java.time.LocalDate.parse("2026-12-02").toEpochDay() + 719_165
+        val dayNumber = java.time.LocalDate.parse("2026-12-02").toEpochDay() + 719_163
         assertEquals(dayNumber * 10, next.serial)
         assertEquals(((dayNumber * 10) * 37 % 500).toInt(), next.wordIndex(500))
         val tomorrow = WordPlan.plan(at("2026-12-02T08:00"), paris, 10, 540, 1320).first { it.day == 1 }

@@ -1,6 +1,17 @@
 import WidgetKit
 import SwiftUI
 
+/// The number of a day, the same on every phone and on Android: the days since
+/// 1 January of the year 1, at the phone's own clock. Counted here, because the
+/// system's answer changes with its version and with the calendar chosen in the
+/// settings (Japanese, Buddhist…).
+enum DayNumber {
+    static func of(_ date: Date) -> Int {
+        let local = date.timeIntervalSince1970 + Double(TimeZone.current.secondsFromGMT(for: date))
+        return Int((local / 86_400).rounded(.down)) + 719_163
+    }
+}
+
 /// The word of the day, on the Home Screen and on the Lock Screen.
 ///
 /// The widget carries its own copy of the catalogue (`words.json`, written by
@@ -116,7 +127,7 @@ enum WidgetCatalog {
     /// `Catalog.wordOfTheDay` in the app, which reads the same bundled list.
     static func word(on date: Date, among words: [DayWord]) -> DayWord {
         guard !words.isEmpty else { return fallback }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        let day = DayNumber.of(date)
         return words[(day * step(through: words.count)) % words.count]
     }
 

@@ -101,7 +101,7 @@ struct TrialEndingBanner: View {
     }
 
     private static func day(_ date: Date) -> Int {
-        Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        DayNumber.of(date)
     }
 }
 
