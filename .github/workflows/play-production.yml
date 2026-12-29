@@ -1,0 +1,23 @@
+name: Play production
+
+# By hand only. Without a version: reads what Google Play holds (tracks, listing, subscriptions), and changes nothing.
+# With one: gives everyone that version, already sent to the internal track, with the notes of marketing/play/release_notes.json.
+on:
+  workflow_dispatch:
+    inputs:
+      version: {type: string, default: "", description: "Version code to release to everyone (empty: only read)"}
+permissions: {contents: read}
+concurrency: play-production
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install --quiet google-auth requests
+          if [ -n "$VERSION" ]; then python3 -u marketing/play/play_release.py com.vikstudios.bovary production "$VERSION" marketing/play/release_notes.json
+          else python3 -u marketing/play/play_release.py com.vikstudios.bovary read; fi
+        env:
+          VERSION: ${{ inputs.version }}
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
