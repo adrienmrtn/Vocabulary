@@ -1,0 +1,359 @@
+{
+ "app": "com.vikstudios.bovary",
+ "locales": {
+  "en": "en-US",
+  "fr": "fr-FR",
+  "es": "es-ES",
+  "it": "it",
+  "de": "de-DE",
+  "nl": "nl-NL",
+  "sv": "sv",
+  "da": "da",
+  "nb": "no",
+  "fi": "fi",
+  "pl": "pl",
+  "cs": "cs",
+  "sk": "sk",
+  "sl": "sl-SI",
+  "hr": "hr",
+  "hu": "hu",
+  "ro": "ro",
+  "el": "el",
+  "ru": "ru",
+  "tr": "tr",
+  "ar": "ar-SA",
+  "he": "he",
+  "ja": "ja",
+  "ko": "ko",
+  "pt-BR": "pt-BR",
+  "pt-PT": "pt-PT",
+  "es-419": "es-MX",
+  "zh-Hans": "zh-Hans"
+ },
+ "copies": {
+  "en-GB": "en",
+  "en-AU": "en",
+  "en-CA": "en"
+ },
+ "screens_from": {},
+ "boards": [
+  {
+   "shot": "home",
+   "look": "sky"
+  },
+  {
+   "shot": "speech",
+   "look": "cream"
+  },
+  {
+   "shot": "story",
+   "look": "mist"
+  },
+  {
+   "shot": "practice",
+   "look": "sky"
+  },
+  {
+   "shot": "duel",
+   "look": "cream"
+  },
+  {
+   "shot": "streak",
+   "look": "mist"
+  }
+ ],
+ "looks": {
+  "sky": [
+   "#0B74E5",
+   "#FFFFFF",
+   "#FFB400"
+  ],
+  "cream": [
+   "#F8F3F0",
+   "#1E1E1E",
+   "#0B5FE5"
+  ],
+  "mist": [
+   "#DCEAFE",
+   "#1E1E1E",
+   "#0B5FE5"
+  ]
+ },
+ "titles": {
+  "en": {
+   "home": "One new word a day.|Yours for life.",
+   "speech": "The speeches that|changed history.",
+   "story": "Every word has a story.|Told in pictures.",
+   "practice": "Practice until|it sticks.",
+   "duel": "Challenge your friends.|Who knows more words?",
+   "streak": "A little every day.|Watch it add up."
+  },
+  "fr": {
+   "home": "Un nouveau mot par jour.|À toi pour toujours.",
+   "speech": "Les discours qui ont|marqué l'histoire.",
+   "story": "Chaque mot a son histoire.|Racontée en images.",
+   "practice": "Entraîne-toi jusqu'à|ce que ça rentre.",
+   "duel": "Défie tes amis.|Qui a le plus de mots ?",
+   "streak": "Un peu chaque jour.|Regarde le résultat."
+  },
+  "es": {
+   "home": "Una palabra nueva al día.|Tuya para siempre.",
+   "speech": "Los discursos que|cambiaron la historia.",
+   "story": "Cada palabra tiene su historia.|Contada en imágenes.",
+   "practice": "Practica hasta|que se quede.",
+   "duel": "Reta a tus amigos.|¿Quién sabe más palabras?",
+   "streak": "Un poco cada día.|Verás cómo suma."
+  },
+  "it": {
+   "home": "Una parola nuova al giorno.|Tua per sempre.",
+   "speech": "I discorsi che hanno|cambiato la storia.",
+   "story": "Ogni parola ha una storia.|Raccontata per immagini.",
+   "practice": "Esercitati finché|non resta impressa.",
+   "duel": "Sfida i tuoi amici.|Chi sa più parole?",
+   "streak": "Un po' ogni giorno.|Guarda i risultati."
+  },
+  "de": {
+   "home": "Ein neues Wort pro Tag.|Für immer deins.",
+   "speech": "Die Reden, die|Geschichte schrieben.",
+   "story": "Jedes Wort erzählt eine Geschichte.|In Bildern.",
+   "practice": "Üben, bis|es sitzt.",
+   "duel": "Fordere Freunde heraus.|Wer kennt mehr Wörter?",
+   "streak": "Jeden Tag ein bisschen.|Sieh zu, wie's wächst."
+  },
+  "nl": {
+   "home": "Elke dag één nieuw woord.|Voor altijd van jou.",
+   "speech": "De toespraken die|geschiedenis schreven.",
+   "story": "Elk woord heeft een verhaal.|Verteld in beelden.",
+   "practice": "Oefen tot|het blijft zitten.",
+   "duel": "Daag je vrienden uit.|Wie kent meer woorden?",
+   "streak": "Elke dag een beetje.|Zie het groeien."
+  },
+  "sv": {
+   "home": "Ett nytt ord om dagen.|Ditt för livet.",
+   "speech": "Talen som|förändrade historien.",
+   "story": "Varje ord har en historia.|Berättad i bilder.",
+   "practice": "Öva tills|det sitter.",
+   "duel": "Utmana dina vänner.|Vem kan flest ord?",
+   "streak": "Lite varje dag.|Se hur det växer."
+  },
+  "da": {
+   "home": "Et nyt ord hver dag.|Dit for livet.",
+   "speech": "Talerne der|ændrede historien.",
+   "story": "Hvert ord har en historie.|Fortalt i billeder.",
+   "practice": "Øv dig indtil|det sidder fast.",
+   "duel": "Udfordr dine venner.|Hvem kan flest ord?",
+   "streak": "Lidt hver dag.|Se det vokse."
+  },
+  "nb": {
+   "home": "Ett nytt ord hver dag.|Ditt for livet.",
+   "speech": "Talene som|endret historien.",
+   "story": "Hvert ord har en historie.|Fortalt i bilder.",
+   "practice": "Øv til det|sitter.",
+   "duel": "Utfordre vennene dine.|Hvem kan flest ord?",
+   "streak": "Litt hver dag.|Se det vokse."
+  },
+  "fi": {
+   "home": "Yksi uusi sana päivässä.|Omaksesi ikuisiksi ajoiksi.",
+   "speech": "Puheet, jotka|muuttivat historian.",
+   "story": "Jokaisella sanalla on tarinansa.|Kerrottu kuvina.",
+   "practice": "Harjoittele, kunnes|se iskostuu.",
+   "duel": "Haasta ystäväsi.|Kuka tietää enemmän sanoja?",
+   "streak": "Vähän joka päivä.|Katso sen kertyvän."
+  },
+  "pl": {
+   "home": "Jedno nowe słowo dziennie.|Twoje na zawsze.",
+   "speech": "Przemówienia, które|zmieniły historię.",
+   "story": "Każde słowo ma historię.|Opowiedzianą obrazami.",
+   "practice": "Ćwicz, aż|wejdzie w krew.",
+   "duel": "Wyzwij znajomych.|Kto zna więcej słów?",
+   "streak": "Trochę każdego dnia.|Zobacz, jak się sumuje."
+  },
+  "cs": {
+   "home": "Každý den jedno nové slovo.|Vaše na celý život.",
+   "speech": "Projevy, které|změnily dějiny.",
+   "story": "Každé slovo má příběh.|Vyprávěný obrázky.",
+   "practice": "Cvičte, dokud|to nesedne.",
+   "duel": "Vyzvi své přátele.|Kdo zná víc slov?",
+   "streak": "Trochu každý den.|Sledujte, jak to roste."
+  },
+  "sk": {
+   "home": "Každý deň nové slovo.|Tvoje na celý život.",
+   "speech": "Reči, ktoré zmenili|dejiny sveta.",
+   "story": "Každé slovo má príbeh.|Vyrozprávaný v obrázkoch.",
+   "practice": "Precvičuj, kým|to nesedne.",
+   "duel": "Vyzvi svojich priateľov.|Kto pozná viac slov?",
+   "streak": "Každý deň trochu.|Sleduj, ako to rastie."
+  },
+  "sl": {
+   "home": "Ena nova beseda na dan.|Tvoja za vedno.",
+   "speech": "Govori, ki so|spremenili zgodovino.",
+   "story": "Vsaka beseda ima zgodbo.|Pripovedano s slikami.",
+   "practice": "Vadi, dokler|ne obvladaš.",
+   "duel": "Izzovi prijatelje.|Kdo pozna več besed?",
+   "streak": "Malo vsak dan.|Poglej, kako se nabira."
+  },
+  "hr": {
+   "home": "Jedna nova riječ dnevno.|Tvoja zauvijek.",
+   "speech": "Govori koji su|promijenili povijest.",
+   "story": "Svaka riječ ima priču.|Ispričanu slikama.",
+   "practice": "Vježbaj dok ne|sjedne.",
+   "duel": "Izazovi prijatelje.|Tko zna više riječi?",
+   "streak": "Malo svaki dan.|Gledaj kako raste."
+  },
+  "hu": {
+   "home": "Minden nap egy új szó.|Egy életre a tiéd.",
+   "speech": "A beszédek, amik|történelmet írtak.",
+   "story": "Minden szónak van története.|Képekben mesélve.",
+   "practice": "Gyakorolj, amíg|beivódik.",
+   "duel": "Hívd ki a barátaidat!|Ki ismer több szót?",
+   "streak": "Minden nap egy kicsit.|Nézd, hogy gyűlik."
+  },
+  "ro": {
+   "home": "Un cuvânt nou pe zi.|Al tău pe viață.",
+   "speech": "Discursurile care au|schimbat istoria.",
+   "story": "Fiecare cuvânt are o poveste.|Spusă în imagini.",
+   "practice": "Exersează până|rămâne cu tine.",
+   "duel": "Provoacă-ți prietenii.|Cine știe mai multe cuvinte?",
+   "streak": "Puțin în fiecare zi.|Privește cum se adună."
+  },
+  "el": {
+   "home": "Μία νέα λέξη κάθε μέρα.|Δική σου για πάντα.",
+   "speech": "Οι λόγοι που|άλλαξαν την ιστορία.",
+   "story": "Κάθε λέξη έχει ιστορία.|Μέσα από εικόνες.",
+   "practice": "Εξάσκηση μέχρι|να μείνει.",
+   "duel": "Προκάλεσε τους φίλους σου.|Ποιος ξέρει πιο πολλές λέξεις;",
+   "streak": "Λίγο κάθε μέρα.|Δες πώς μαζεύεται."
+  },
+  "ru": {
+   "home": "Одно новое слово в день.|Ваше навсегда.",
+   "speech": "Речи, которые|изменили историю.",
+   "story": "У каждого слова своя история.|Рассказанная в картинках.",
+   "practice": "Практикуйтесь, пока|не запомните.",
+   "duel": "Вызови друзей на дуэль.|Кто знает больше слов?",
+   "streak": "Понемногу каждый день.|Смотрите, как растёт результат."
+  },
+  "tr": {
+   "home": "Her gün yeni bir kelime.|Ömür boyu seninle.",
+   "speech": "Tarihi değiştiren|konuşmalar.",
+   "story": "Her kelimenin bir hikayesi var.|Görsellerle anlatılıyor.",
+   "practice": "Kafana kazınana kadar|pratik yap.",
+   "duel": "Arkadaşlarına meydan oku.|Kim daha çok kelime biliyor?",
+   "streak": "Her gün biraz.|Nasıl birikiyor gör."
+  },
+  "ar": {
+   "home": "كلمة جديدة كل يوم.|ملكك مدى الحياة.",
+   "speech": "الخطابات التي|غيّرت التاريخ.",
+   "story": "لكل كلمة حكاية.|مروية بالصور.",
+   "practice": "تمرّن حتى|ترسخ في ذهنك.",
+   "duel": "تحدَّ أصدقاءك.|من يعرف كلمات أكثر؟",
+   "streak": "قليل كل يوم.|شاهده يتراكم."
+  },
+  "he": {
+   "home": "מילה חדשה כל יום.|שלך לכל החיים.",
+   "speech": "הנאומים ששינו|את ההיסטוריה.",
+   "story": "לכל מילה יש סיפור.|מסופר בתמונות.",
+   "practice": "תתרגל עד|שזה ישב.",
+   "duel": "אתגרו את החברים.|מי מכיר יותר מילים?",
+   "streak": "קצת כל יום.|תראה איך זה מצטבר."
+  },
+  "ja": {
+   "home": "1日1つの新しい言葉。|一生モノの知識に。",
+   "speech": "歴史を変えた|名スピーチ。",
+   "story": "言葉には物語がある。|絵で語ろう。",
+   "practice": "身につくまで|練習しよう。",
+   "duel": "友だちと対戦。|言葉に強いのは誰？",
+   "streak": "毎日少しずつ。|積み重ねを実感。"
+  },
+  "ko": {
+   "home": "매일 새로운 단어 하나.|평생 내 것으로.",
+   "speech": "역사를 바꾼|위대한 연설.",
+   "story": "단어마다 이야기가 있어요.|그림으로 만나 보세요.",
+   "practice": "내 것이 될 때까지|연습해요.",
+   "duel": "친구에게 도전하세요.|누가 단어를 더 많이 알까요?",
+   "streak": "매일 조금씩.|쌓여 가는 걸 느껴 보세요."
+  },
+  "pt-BR": {
+   "home": "Uma palavra nova por dia.|Sua pra sempre.",
+   "speech": "Os discursos que|mudaram a história.",
+   "story": "Cada palavra tem uma história.|Contada em imagens.",
+   "practice": "Pratique até|dominar.",
+   "duel": "Desafie seus amigos.|Quem sabe mais palavras?",
+   "streak": "Um pouco todo dia.|Veja o resultado."
+  },
+  "pt-PT": {
+   "home": "Uma palavra nova por dia.|Tua para sempre.",
+   "speech": "Os discursos que|mudaram a história.",
+   "story": "Cada palavra tem uma história.|Contada em imagens.",
+   "practice": "Pratica até|fixar.",
+   "duel": "Desafia os teus amigos.|Quem sabe mais palavras?",
+   "streak": "Um pouco todos os dias.|Vê como se acumula."
+  },
+  "es-419": {
+   "home": "Una palabra nueva al día.|Tuya para siempre.",
+   "speech": "Los discursos que|cambiaron la historia.",
+   "story": "Cada palabra tiene su historia.|Contada en imágenes.",
+   "practice": "Practica hasta|que se te grabe.",
+   "duel": "Reta a tus amigos.|¿Quién sabe más palabras?",
+   "streak": "Un poco todos los días.|Mira cómo suma."
+  },
+  "zh-Hans": {
+   "home": "每天一个新词，|一生受用。",
+   "speech": "改变历史的|那些演讲。",
+   "story": "每个词都有故事，|用画面讲给你听。",
+   "practice": "反复练习，|直到记牢。",
+   "duel": "向好友发起挑战，|看谁懂得更多。",
+   "streak": "每天一点点，|积累看得见。"
+  }
+ },
+ "notes": {
+  "en": "• Bovary is now made for iPad.\n• Texts reread and improved in every language.\n• Lots of small fixes.",
+  "fr": "• Bovary est maintenant adaptée à l’iPad.\n• Des textes relus et améliorés dans toutes les langues.\n• Beaucoup de petites corrections.",
+  "es": "• Bovary ya está adaptada al iPad.\n• Textos revisados y mejorados en todos los idiomas.\n• Muchas pequeñas correcciones.",
+  "it": "• Bovary ora è pensata anche per iPad.\n• Testi riletti e migliorati in tutte le lingue.\n• Tante piccole correzioni.",
+  "de": "• Bovary ist jetzt auch für das iPad gemacht.\n• Texte in allen Sprachen überarbeitet und verbessert.\n• Viele kleine Korrekturen.",
+  "pt-BR": "• O Bovary agora é feito também para o iPad.\n• Textos revisados e melhorados em todos os idiomas.\n• Muitas pequenas correções.",
+  "pt-PT": "• A Bovary está agora adaptada ao iPad.\n• Textos revistos e melhorados em todas as línguas.\n• Muitas pequenas correções.",
+  "nl": "• Bovary is nu ook gemaakt voor de iPad.\n• Teksten herlezen en verbeterd in alle talen.\n• Veel kleine verbeteringen.",
+  "sv": "• Bovary är nu anpassad för iPad.\n• Texterna är genomlästa och förbättrade på alla språk.\n• Många små rättningar.",
+  "da": "• Bovary er nu tilpasset iPad.\n• Teksterne er læst igennem og forbedret på alle sprog.\n• Mange små rettelser.",
+  "nb": "• Bovary er nå tilpasset iPad.\n• Tekstene er lest gjennom og forbedret på alle språk.\n• Mange små rettelser.",
+  "fi": "• Bovary on nyt sovitettu iPadille.\n• Tekstit on luettu läpi ja parannettu kaikilla kielillä.\n• Paljon pieniä korjauksia.",
+  "pl": "• Aplikacja Bovary jest teraz dostosowana do iPada.\n• Teksty przejrzane i poprawione we wszystkich językach.\n• Wiele drobnych poprawek.",
+  "cs": "• Aplikace Bovary je teď přizpůsobená i pro iPad.\n• Texty jsme znovu pročetli a vylepšili ve všech jazycích.\n• Spousta drobných oprav.",
+  "sk": "• Aplikácia Bovary je teraz prispôsobená aj pre iPad.\n• Texty sme znova prečítali a vylepšili vo všetkých jazykoch.\n• Veľa drobných opráv.",
+  "sl": "• Aplikacija Bovary je zdaj prilagojena tudi za iPad.\n• Besedila smo znova prebrali in izboljšali v vseh jezikih.\n• Veliko majhnih popravkov.",
+  "hr": "• Aplikacija Bovary sada je prilagođena i za iPad.\n• Tekstovi su ponovno pročitani i poboljšani na svim jezicima.\n• Mnogo malih ispravaka.",
+  "hu": "• A Bovary mostantól iPadre is készült.\n• Minden nyelven átolvastuk és javítottuk a szövegeket.\n• Sok apró javítás.",
+  "ro": "• Bovary este acum adaptată pentru iPad.\n• Texte recitite și îmbunătățite în toate limbile.\n• Multe corecturi mărunte.",
+  "el": "• Η εφαρμογή Bovary είναι πλέον προσαρμοσμένη στο iPad.\n• Κείμενα ξαναδιαβασμένα και βελτιωμένα σε όλες τις γλώσσες.\n• Πολλές μικρές διορθώσεις.",
+  "ru": "• Bovary теперь адаптирован для iPad.\n• Тексты вычитаны и улучшены на всех языках.\n• Много мелких исправлений.",
+  "tr": "• Bovary artık iPad için de uyarlandı.\n• Metinler tüm dillerde yeniden okundu ve iyileştirildi.\n• Pek çok küçük düzeltme.",
+  "ar": "• أصبح تطبيق Bovary ملائمًا لأجهزة iPad.\n• راجعنا النصوص وحسّنّاها بكل اللغات.\n• الكثير من الإصلاحات الصغيرة.",
+  "he": "• Bovary מותאמת עכשיו גם ל-iPad.\n• הטקסטים נקראו מחדש ושופרו בכל השפות.\n• הרבה תיקונים קטנים.",
+  "ja": "• BovaryがiPadに対応しました。\n• 全言語の文章を見直し、改善しました。\n• 細かな不具合を多数修正しました。",
+  "ko": "• 이제 iPad에서도 Bovary를 편하게 쓸 수 있습니다.\n• 모든 언어의 글을 다시 읽고 다듬었습니다.\n• 작은 오류를 많이 고쳤습니다.",
+  "zh-Hans": "• Bovary 现已适配 iPad。\n• 重新校读并改进了所有语言的文字。\n• 修复了许多小问题。",
+  "es-419": "• Bovary ya está adaptada al iPad.\n• Textos revisados y mejorados en todos los idiomas.\n• Muchas pequeñas correcciones."
+ },
+ "language_flag": "-appLanguage",
+ "args": {
+  "home": "-hasOnboarded YES -screenshotTab 0",
+  "speech": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen lessonend",
+  "story": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen storyend",
+  "practice": "-hasOnboarded YES -screenshotTab 2",
+  "duel": "-hasOnboarded YES -screenshotTab 3 -screenshotScreen duelhome",
+  "streak": "-hasOnboarded YES -screenshotTab 4 -screenshotScreen levelresult"
+ },
+ "extra": {
+  "explore": "-hasOnboarded YES -screenshotTab 1",
+  "profile": "-hasOnboarded YES -screenshotTab 4",
+  "duelresult": "-hasOnboarded YES -screenshotScreen duelresult",
+  "duelgame": "-hasOnboarded YES -screenshotScreen duelgame",
+  "levels": "-hasOnboarded YES -screenshotScreen levels",
+  "level": "-hasOnboarded YES -screenshotScreen level",
+  "curiosity": "-hasOnboarded YES -screenshotScreen curiosityanswer",
+  "lesson": "-hasOnboarded YES -screenshotScreen lesson",
+  "league": "-hasOnboarded YES -screenshotScreen league",
+  "duelroad": "-hasOnboarded YES -screenshotScreen duelroad"
+ }
+}

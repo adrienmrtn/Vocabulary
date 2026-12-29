@@ -1,0 +1,94 @@
+name: App Store iPad
+
+# By hand only. Without « send_from »: takes the app's pages on an iPad's simulator in every language and lays them out
+# (artifact « ipad », small sheets in the log). With it: gets the version ready in App Store Connect with the pictures of
+# that run (or 0: no pictures), its « What's new » and its build. Nothing is ever submitted for review.
+on:
+  workflow_dispatch:
+    inputs:
+      languages: {type: string, default: "", description: "Only these languages, separated by spaces"}
+      extra: {type: boolean, default: false, description: "Also take the pages kept in reserve"}
+      send_from: {type: string, default: "", description: "Send: the run that made the pictures, or 0"}
+      version: {type: string, default: "1.0.6"}
+      build: {type: string, default: "102", description: "Build to attach, or -"}
+permissions: {contents: read, actions: read}
+jobs:
+  build:
+    if: inputs.send_from == ''
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+          # The harness opens its pages as small sheets on an iPad; the app itself opens them full screen.
+          sed -i "" "s/\.sheet(item: Binding(get: { shot.map/.fullScreenCover(item: Binding(get: { shot.map/" Bovary/BovaryApp.swift; git diff --stat
+          set -o pipefail
+          xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
+          tar -czf app.tgz -C build/Build/Products/Debug-iphonesimulator Bovary.app
+      - uses: actions/upload-artifact@v4
+        with: {name: app, path: app.tgz, retention-days: 3}
+  shoot:
+    needs: build
+    runs-on: macos-15
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {part: [0, 1, 2, 3]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: app}
+      - run: |
+          tar -xzf app.tgz
+          python3 marketing/ipad/shoot.py Bovary.app shots ${{ matrix.part }} 4 "${{ inputs.languages }}" ${{ inputs.extra }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "shots-${{ matrix.part }}", path: shots, retention-days: 3, if-no-files-found: ignore}
+  compose:
+    needs: shoot
+    if: always() && inputs.send_from == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "shots-*", merge-multiple: true, path: shots}
+      - run: npm install --no-save playwright@1.63.0 && npx playwright install --with-deps chromium && pip install --quiet pillow
+      - run: node marketing/ipad/compose.js shots ipad
+      - name: Small sheets
+        if: always()
+        run: |
+          cat > sheet.py <<'P'
+          import base64, io, pathlib, sys
+          from PIL import Image
+          root, wide = sys.argv[1], int(sys.argv[2])
+          for folder in sorted(p for p in pathlib.Path(root).iterdir() if p.is_dir()):
+              files = sorted(folder.glob("*.png"))
+              if not files: continue
+              sheet = Image.new("RGB", ((wide + 6) * len(files), wide * 4 // 3), "magenta")
+              for i, f in enumerate(files):
+                  sheet.paste(Image.open(f).convert("RGB").resize((wide, wide * 4 // 3), Image.LANCZOS), (i * (wide + 6), 0))
+              b = io.BytesIO(); sheet.save(b, "JPEG", quality=72); t = base64.b64encode(b.getvalue()).decode()
+              print(f"SHOT-BEGIN {root}_{folder.name}.jpg"); print("\n".join(t[i:i + 4000] for i in range(0, len(t), 4000))); print("SHOT-END")
+          P
+          python3 sheet.py ipad 330; [ "${{ inputs.extra }}" != true ] || python3 sheet.py shots 330
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: ipad, path: ipad, retention-days: 30}
+  send:
+    if: inputs.send_from != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: inputs.send_from != '0'
+        with: {name: ipad, path: ipad, run-id: "${{ inputs.send_from }}", github-token: "${{ github.token }}"}
+      - run: pip install --quiet pyjwt cryptography && python3 -u marketing/ipad/send.py "$VERSION" "$BUILD" $([ -d ipad ] && echo ipad)
+        env:
+          VERSION: ${{ inputs.version }}
+          BUILD: ${{ inputs.build }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
