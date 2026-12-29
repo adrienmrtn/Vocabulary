@@ -338,7 +338,7 @@
  "language_flag": "-appLanguage",
  "args": {
   "home": "-hasOnboarded YES -screenshotTab 0",
-  "speech": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen lessonend",
+  "speech": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen lessonend -screenshotLessonID lincoln-gettysburg",
   "story": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen storyend",
   "practice": "-hasOnboarded YES -screenshotTab 2",
   "duel": "-hasOnboarded YES -screenshotTab 3 -screenshotScreen duelhome",
@@ -355,5 +355,16 @@
   "lesson": "-hasOnboarded YES -screenshotScreen lesson",
   "league": "-hasOnboarded YES -screenshotScreen league",
   "duelroad": "-hasOnboarded YES -screenshotScreen duelroad"
+ },
+ "args_for": {
+  "fr": {
+   "speech": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen lessonend -screenshotLessonID king-dream"
+  },
+  "es-419": {
+   "speech": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen lessonend -screenshotLessonID marti-nuestra-america"
+  },
+  "zh-Hans": {
+   "speech": "-hasOnboarded YES -screenshotTab 0 -screenshotScreen lessonend -screenshotLessonID liang-shaonian"
+  }
  }
 }

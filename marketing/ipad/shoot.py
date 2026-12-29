@@ -20,7 +20,7 @@ sim("install", device, app)
 sim("launch", device, SHEET["app"], "-skipOnboarding", "-hasOnboarded", "YES"); time.sleep(45)
 for code in languages:
     folder = pathlib.Path(out) / code; folder.mkdir(parents=True, exist_ok=True)
-    for name, words in pages.items():
+    for name, words in {**pages, **SHEET.get("args_for", {}).get(code, {})}.items():
         sim("terminate", device, SHEET["app"])
         launched = sim("launch", device, SHEET["app"], SHEET["language_flag"], code, *words.split())
         time.sleep(12)
