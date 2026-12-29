@@ -1,11 +1,8 @@
 name: Large screens
 
 # Shows the app on an iPad, on the iPhone Duo's simulator, opened and closed, and on the smallest iPhone.
-# The pictures are printed, small, in the log. Runs when this file changes, or by hand.
+# The pictures are printed, small, in the log. Started by hand only.
 on:
-  push:
-    branches: ["claude/modest-meitner-6ipcrt"]
-    paths: [".github/workflows/large-screens.yml"]
   workflow_dispatch:
     inputs:
       everything: {type: boolean, default: true, description: "Every page, or only the home page and the games"}

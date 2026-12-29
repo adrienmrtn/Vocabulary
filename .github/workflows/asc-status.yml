@@ -3,7 +3,7 @@ name: Store status
 # Reads what App Store Connect holds for the app (version, build, texts,
 # screenshots, subscriptions) and prints it in the log. Nothing is changed,
 # unless it is started by hand with "fill" ticked.
-# Started by hand, or by a push that touches the script on a working branch.
+# Started by hand only.
 on:
   workflow_dispatch:
     inputs:
@@ -19,11 +19,6 @@ on:
         description: "Also start an Xcode Cloud build of main (the one a push to main starts)"
         type: boolean
         default: false
-  push:
-    branches: ["claude/**"]
-    paths:
-      - fastlane/asc_status.rb
-      - .github/workflows/asc-status.yml
 
 jobs:
   status:

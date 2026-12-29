@@ -1,11 +1,8 @@
 name: Look at the languages
 
 # Pictures only, printed small in the log: Bovary in the languages with their own script and the newest ones,
-# on a small and a recent iPhone. Runs when this file changes, or by hand.
+# on a small and a recent iPhone. Started by hand only.
 on:
-  push:
-    branches: ["claude/modest-meitner-6ipcrt"]
-    paths: [".github/workflows/look-languages.yml"]
   workflow_dispatch:
 permissions: {contents: read}
 jobs:

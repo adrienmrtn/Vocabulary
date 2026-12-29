@@ -1,11 +1,8 @@
 name: Android on every screen
 
 # Builds the Android app, runs its unit tests, then shows it on a phone, a tablet and an open foldable,
-# with a tap on a word notification. The pictures are printed, small, in the log. Runs when this file changes, or by hand.
+# with a tap on a word notification. The pictures are printed, small, in the log. Started by hand only.
 on:
-  push:
-    branches: ["claude/modest-meitner-6ipcrt"]
-    paths: [".github/workflows/android-screens.yml"]
   workflow_dispatch:
 permissions: {contents: read}
 jobs:
