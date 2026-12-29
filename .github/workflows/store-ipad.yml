@@ -22,7 +22,8 @@ jobs:
       - run: |
           sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
           # The harness opens its pages as small sheets on an iPad; the app itself opens them full screen.
-          sed -i "" "s/\.sheet(item: Binding(get: { shot.map/.fullScreenCover(item: Binding(get: { shot.map/" Bovary/BovaryApp.swift; git diff --stat
+          sed -i "" "s/\.sheet(item: Binding(get: { shot.map/.fullScreenCover(item: Binding(get: { shot.map/" Bovary/BovaryApp.swift
+          sed -i "" "s/onNext: {}, onRetry: {}, onClose: { shot = nil })/&.wideMargins()/" Bovary/BovaryApp.swift; git diff --stat
           set -o pipefail
           xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
             -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
