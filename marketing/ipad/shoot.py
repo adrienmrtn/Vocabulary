@@ -22,7 +22,7 @@ for code in languages:
     folder = pathlib.Path(out) / code; folder.mkdir(parents=True, exist_ok=True)
     for name, words in {**pages, **SHEET.get("args_for", {}).get(code, {})}.items():
         sim("terminate", device, SHEET["app"])
-        launched = sim("launch", device, SHEET["app"], SHEET["language_flag"], code, *words.split())
+        launched = sim("launch", device, SHEET["app"], SHEET["language_flag"], code, "-AppleLanguages", f"({code})", *words.split())
         time.sleep(12)
         file = folder / f"{name}.png"
         sim("io", device, "screenshot", str(file))
