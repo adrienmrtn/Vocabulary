@@ -18,6 +18,10 @@ on:
         description: App Store version to put them on (empty for the app's MARKETING_VERSION in project.yml)
         type: string
         default: ""
+      only:
+        description: Only these languages, as the App Store names them (empty for all)
+        type: string
+        default: ""
       submit_build:
         description: Build number to submit to App Review with the texts and fresh screenshots
         type: string
@@ -61,6 +65,7 @@ jobs:
           ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           APP_VERSION: ${{ inputs.version }}
+          ONLY: ${{ inputs.only }}
 
   review:
     if: inputs.submit_build != ''

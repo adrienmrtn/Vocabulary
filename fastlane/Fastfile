@@ -38,6 +38,10 @@ platform :ios do
       ar-SA cs da de-DE el en-AU en-CA en-GB en-US es-ES es-MX fi fr-FR he hr hu
       it ja ko nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr zh-Hans zh-Hant
     ]
+    # ONLY: just these languages; the pictures of the others stay as they are.
+    only = ENV["ONLY"].to_s.split
+    languages &= only unless only.empty?
+    Dir[File.expand_path("screenshots/*", __dir__)].each { |folder| FileUtils.rm_rf(folder) if File.directory?(folder) && !languages.include?(File.basename(folder)) }
 
     # The version to put them on: APP_VERSION, else the app's MARKETING_VERSION
     # in project.yml. App Store Connect makes that version if it is not there yet.
