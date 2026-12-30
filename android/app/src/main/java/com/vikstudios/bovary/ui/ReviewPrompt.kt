@@ -11,7 +11,7 @@ import kotlin.coroutines.resume
 
 /**
  * Google Play's own rating prompt, as on iOS: once in the onboarding, on the
- * page that says why Bovary was made, then twice at most from the tabs, once
+ * page that says why Bovary was made, once in the first lesson, then twice at most from the tabs, once
  * after three days of use and once more after a week of use and at least a
  * week later. Play decides whether it is shown at all.
  */
@@ -22,6 +22,8 @@ object ReviewPrompt {
     private const val FIRST_KEY = "reviewFirstAsk"
     /** Whether the onboarding already asked. */
     private const val ONBOARDING_KEY = "reviewOnboardingAsked"
+    /** Whether the first lesson already asked. */
+    private const val LESSON_KEY = "reviewLessonAsked"
 
     /** Whether to ask now. Pure, for the tests. */
     fun shouldAsk(stage: Int, activeDays: Int, now: Long, firstAsk: Long): Boolean =
@@ -44,6 +46,20 @@ object ReviewPrompt {
         if (Prefs.bool(ONBOARDING_KEY, false)) return
         Prefs.putBool(ONBOARDING_KEY, true)
         Analytics.track("rating_prompt_requested", mapOf("screen" to Analytics.currentScreen, "stage" to 0))
+        launch(activity)
+    }
+
+    /** The last "Continue" but one of a lesson: a single passage is still hidden. */
+    fun isLessonMoment(revealed: Int, count: Int): Boolean = revealed >= count - 1
+
+    /** Once ever: at the last "Continue" but one of the first lesson read that far. */
+    suspend fun askInLesson(activity: Activity, revealed: Int, count: Int) {
+        if (!isLessonMoment(revealed, count) || Prefs.bool(LESSON_KEY, false)) return
+        // Once the passage has settled. A second tap meanwhile must not ask again.
+        delay(800)
+        if (Prefs.bool(LESSON_KEY, false)) return
+        Prefs.putBool(LESSON_KEY, true)
+        Analytics.track("rating_prompt", mapOf("from" to "first_lesson"))
         launch(activity)
     }
 

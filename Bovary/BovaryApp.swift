@@ -325,7 +325,7 @@ struct MainTabView: View {
         }
         .task {
             // Apple's own rating prompt, twice at most here (the onboarding asks once
-            // too, on the page on why Bovary was made): once after three days of use, once more after
+            // too, on the page on why Bovary was made, and the first lesson once): once after three days of use, once more after
             // a week of use and at least a week later. iOS decides whether it is
             // shown at all.
             let days = UserStore.shared.state.activityDays.count

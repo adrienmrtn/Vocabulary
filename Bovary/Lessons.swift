@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 
 // The lessons, new in 1.0.4: a word, a great speech or a famous quotation
@@ -534,7 +535,10 @@ struct LessonView: View {
     /// feed then moves on to the next page by itself.
     var onComplete: () -> Void = {}
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.requestReview) private var requestReview
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    /// The rating prompt of the first lesson was asked.
+    @AppStorage("reviewLessonAsked") private var reviewAsked = false
     @State private var revealed = 1
     /// The answer picked in each quiz, and the subject picked in each mould, by passage.
     @State private var picked: [Int: Int] = [:]
@@ -634,6 +638,19 @@ struct LessonView: View {
         if revealed >= count {
             LessonProgress.markRead(lesson.id)
             Analytics.track("lesson_finished", ["id": lesson.id, "kind": lesson.kind.rawValue])
+        }
+        askForRating()
+    }
+
+    /// Apple's rating prompt, once ever: at the last "Continue" but one of the
+    /// first lesson read that far. Never while CI takes its screenshots.
+    private func askForRating() {
+        guard revealed >= count - 1, !reviewAsked, UserDefaults.standard.integer(forKey: "screenshotTaps") == 0 else { return }
+        reviewAsked = true
+        // Once the passage has settled.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
+            Analytics.track("rating_prompt", ["from": "first_lesson", "lesson": lesson.id])
+            requestReview()
         }
     }
 

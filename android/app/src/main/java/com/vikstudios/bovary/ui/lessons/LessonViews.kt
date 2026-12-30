@@ -56,6 +56,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.layout.positionInParent
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -82,6 +83,7 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.data.trCapitals
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.ReviewPrompt
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.GlossaryNotes
@@ -96,6 +98,7 @@ import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.wideMargins
+import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -140,6 +143,8 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
         }
     }
 
+    val activity = LocalContext.current.findActivity()
+    val asking = rememberCoroutineScope()
     fun advance() {
         if (scroll.readOn()) return Haptics.page()
         if (locked) return
@@ -157,6 +162,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
             LessonProgress.markRead(lesson.id)
             Analytics.track("lesson_finished", mapOf("id" to lesson.id, "kind" to lesson.kind))
         }
+        activity?.let { asking.launch { ReviewPrompt.askInLesson(it, revealed, count) } }
     }
     // What a right or wrong answer says comes into view by itself.
     val answered = picked[revealed - 1]

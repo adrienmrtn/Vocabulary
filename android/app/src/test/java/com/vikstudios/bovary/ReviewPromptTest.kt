@@ -18,4 +18,12 @@ class ReviewPromptTest {
         assertFalse(ReviewPrompt.shouldAsk(1, 9, 6 * day, 0))
         assertFalse(ReviewPrompt.shouldAsk(2, 99, 99 * day, 0))
     }
+
+    @Test
+    fun lessonAsksAtTheLastContinueButOne() {
+        assertFalse(ReviewPrompt.isLessonMoment(8, 10))
+        assertTrue(ReviewPrompt.isLessonMoment(9, 10))
+        // A question brings two passages at once: the moment is not missed.
+        assertTrue(ReviewPrompt.isLessonMoment(10, 10))
+    }
 }
