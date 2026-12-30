@@ -337,7 +337,7 @@
   "et": "Sõprusduell: karikaid mängus ei ole.",
   "lt": "Draugiška dvikova: trofėjai nežaidžiami.",
   "bg": "Приятелски дуел: без трофеи.",
-  "zh-Hant": "友誼對決：不涉及獎盃。"
+  "zh-Hant": "友誼對決：不影響獎盃。"
  },
  "duel.friend.offline": {
   "ar": "غير متصل حاليًا",
@@ -541,7 +541,7 @@
   "et": "@%@ ei saa veel duelle mängida",
   "lt": "@%@ dar neturi dvikovų",
   "bg": "@%@ още няма дуели",
-  "zh-Hant": "@%@ 還沒有開通對決"
+  "zh-Hant": "@%@ 還沒有啟用對決功能"
  },
  "duel.friends.title": {
   "ar": "ترتيب الأصدقاء",
@@ -1017,7 +1017,7 @@
   "et": "Vale vastus",
   "lt": "Neteisingai",
   "bg": "Грешен отговор",
-  "zh-Hant": "回答錯誤"
+  "zh-Hant": "答錯了"
  },
  "duel.invite.banner": {
   "ar": "بانتظارك لخوض مبارزة",
@@ -1425,7 +1425,7 @@
   "et": "Kontrolli ühendust ja proovi uuesti.",
   "lt": "Patikrink ryšį ir bandyk dar kartą.",
   "bg": "Провери връзката си и опитай отново.",
-  "zh-Hant": "請檢查網路連線，然後重試。"
+  "zh-Hant": "請檢查網路連線，然後再試一次。"
  },
  "duel.match.failed.title": {
   "ar": "لا يوجد خصم حاليًا",
@@ -1527,7 +1527,7 @@
   "et": "20 küsimust. Võidab see, kel on rohkem õigeid vastuseid.",
   "lt": "20 klausimų. Laimi tas, kas daugiau atsako teisingai.",
   "bg": "20 въпроса. Печели този с най-много верни отговори.",
-  "zh-Hant": "20道題。答對最多者獲勝。"
+  "zh-Hant": "共20題，答對最多的人獲勝。"
  },
  "duel.match.retry": {
   "ar": "إعادة المحاولة",
@@ -1697,7 +1697,7 @@
   "et": "20 küsimust · umbes 4 minutit",
   "lt": "20 klausimų · apie 4 minutes",
   "bg": "20 въпроса · около 4 минути",
-  "zh-Hant": "20道題 · 約4分鐘"
+  "zh-Hant": "20題 · 約4分鐘"
  },
  "duel.promotion.continue": {
   "ar": "متابعة",
@@ -2547,7 +2547,7 @@
   "et": "Vähe aega: vasta kiiresti!",
   "lt": "Laiko mažai: atsakyk greitai!",
   "bg": "Малко време: отговаряй бързо!",
-  "zh-Hant": "計時很短：快速作答！"
+  "zh-Hant": "時間很短，趕快作答！"
  },
  "duel.round.sprint.title": {
   "ar": "جولة السرعة الأخيرة",
@@ -3431,7 +3431,7 @@
   "et": "Midagi läks valesti. Proovi uuesti.",
   "lt": "Kažkas nepavyko. Bandyk dar kartą.",
   "bg": "Нещо се обърка. Опитай отново.",
-  "zh-Hant": "出了點問題。請重試。"
+  "zh-Hant": "出了點問題。請再試一次。"
  },
  "friends.error.handleNotAllowed": {
   "ar": "هذا @ غير مسموح به. اختر غيره.",
@@ -3499,7 +3499,7 @@
   "et": "See kasutajanimi on juba võetud.",
   "lt": "Šis naudotojo vardas jau užimtas.",
   "bg": "Това потребителско име вече е заето.",
-  "zh-Hant": "這個使用者名稱已被佔用。"
+  "zh-Hant": "這個使用者名稱已有人使用。"
  },
  "friends.error.invalidHandle": {
   "ar": "هذا @ غير صالح.",
@@ -4961,6 +4961,6 @@
   "et": "Sisselogimine ei õnnestunud. Proovi uuesti.",
   "lt": "Prisijungti nepavyko. Bandyk dar kartą.",
   "bg": "Входът не успя. Опитай отново.",
-  "zh-Hant": "登入失敗。請重試。"
+  "zh-Hant": "登入失敗。請再試一次。"
  }
 }
