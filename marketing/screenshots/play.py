@@ -37,9 +37,9 @@ LOCALES = {
 
 
 def background(image):
-    """The median colour of the two outer columns on each side."""
+    """The median colour of the two outer columns on each side, at the top, where no picture reaches the edge."""
     width, height = image.size
-    edge = [image.getpixel((x, y)) for y in range(0, height, 4) for x in (0, 1, width - 2, width - 1)]
+    edge = [image.getpixel((x, y)) for y in range(0, height // 20, 2) for x in (0, 1, width - 2, width - 1)]
     return tuple(sorted(pixel[k] for pixel in edge)[len(edge) // 2] for k in range(3))
 
 

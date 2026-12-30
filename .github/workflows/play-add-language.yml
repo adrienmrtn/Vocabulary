@@ -1,0 +1,30 @@
+name: Play listing, one more language
+
+# By hand only. Adds one language to the Google Play listing (texts and pictures) without touching the others.
+on:
+  workflow_dispatch:
+    inputs:
+      store: {type: string, default: "zh-Hant", description: "The language as the App Store names it"}
+      play: {type: string, default: "zh-TW", description: "The same as Google Play names it"}
+      mode: {type: choice, options: [look, add], default: look}
+permissions: {contents: read}
+concurrency: play-listing
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: {STORE: "${{ inputs.store }}", PLAY: "${{ inputs.play }}", MODE: "${{ inputs.mode }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests pillow
+      - if: inputs.mode == 'add'
+        run: |
+          npm install --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
+          python3 marketing/screenshots/store.py --play
+          node marketing/screenshots/render.js "$STORE"
+          python3 marketing/screenshots/play.py || true  # It names the languages that were not drawn.
+          # The banner and the icon are those already online.
+          rm -f "fastlane/metadata/android/$PLAY/images/featureGraphic.png" "fastlane/metadata/android/$PLAY/images/icon.png"
+      - run: python3 -u marketing/play/add_listing.py com.vikstudios.bovary "$MODE" "$PLAY" "fastlane/metadata/android/$PLAY"
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
