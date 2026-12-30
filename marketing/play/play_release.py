@@ -40,6 +40,9 @@ if mode == "read":
         n = {k: len((call("GET", f"{at}/listings/{one['language']}/{k}") or {}).get("images", [])) for k in ("icon", "featureGraphic", "phoneScreenshots")}
         print("listing", one["language"], "|", one.get("title"), "|", len(one.get("shortDescription", "")), len(one.get("fullDescription", "")), n)
     call("DELETE", at)
+    for one in (call("GET", "/reviews?maxResults=100") or {}).get("reviews", []):
+        said = one["comments"][0]["userComment"]
+        print("review", said["starRating"], said.get("reviewerLanguage"), said.get("appVersionName"), time.strftime("%F", time.gmtime(int(said["lastModified"]["seconds"]))), said["text"][:400].replace("\n", " "))
     for one in (call("GET", "/subscriptions?pageSize=100") or {}).get("subscriptions", []):
         print("subscription", one["productId"], [(p["basePlanId"], p.get("state"), len(p.get("regionalConfigs", []))) for p in one.get("basePlans", [])], "texts", len(one.get("listings", [])))
         for p in one.get("basePlans", []):
