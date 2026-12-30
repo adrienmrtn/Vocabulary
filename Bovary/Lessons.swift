@@ -1234,7 +1234,7 @@ enum LessonIntro {
     private static func intro(of lesson: Lesson) -> LessonStep? {
         if let word = Catalog.word(for: lesson.id) {
             var meta: [String] = []
-            if !word.pronunciation.isEmpty { meta.append("/\(word.pronunciation)/") }
+            if !word.pronunciation.isEmpty { meta.append(ipaText(word.pronunciation)) }
             if !word.partOfSpeech.isEmpty { meta.append(word.partOfSpeech) }
             return LessonStep(type: "intro", text: word.meaning, word: lesson.title,
                               meta: meta.joined(separator: " · "), quote: word.example)

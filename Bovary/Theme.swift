@@ -116,9 +116,10 @@ extension View {
 }
 
 /// A pronunciation between slashes, kept left to right inside Arabic or
-/// Hebrew text so the slashes stay around it.
+/// Hebrew text so the slashes stay around it. Taiwan's own signs (zhuyin) take no slashes.
 func ipaText(_ pronunciation: String) -> String {
-    "\u{2066}/\(pronunciation)/\u{2069}"
+    if Translations.language == .chineseTraditional { return pronunciation }
+    return "\u{2066}/\(pronunciation)/\u{2069}"
 }
 
 /// Quotation marks as each language writes them.

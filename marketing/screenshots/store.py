@@ -166,6 +166,10 @@ def phone(inner, x=None, top=268, height=709, rot=0, rtl=False):
             f'{ANDROID_CAMERA if "--play" in sys.argv else ISLAND}{inner}</div>')
 
 
+def slashed(said, code):
+    return said if code == "zh-Hant" else f"/{said}/"
+
+
 def headline(text, code, color=INK, accent=BLUE, limit=170):
     first, second = text.split("|")
     gap = "<br>" if code in ("ja", "zh-Hans", "zh-Hant") else " "  # no spaces to break at
@@ -185,7 +189,7 @@ def title_size(word, big=46):
 
 def feed_screen(lesson, v, tr):
     tag = old.upper(tr("Word of the day"), v["code"])
-    said = f'<div style="font-size: 15px; color: {MUTED}; padding-top: 2px">/{e(lesson["pronunciation"].strip("/ "))}/</div>' \
+    said = f'<div style="font-size: 15px; color: {MUTED}; padding-top: 2px">{slashed(e(lesson["pronunciation"].strip("/ ")), v["code"])}</div>' \
         if lesson.get("pronunciation") else ""
     round_button = lambda path, y: (
         f'<span style="position: absolute; inset-inline-end: 16px; top: {y}px; width: 46px; height: 46px; border-radius: 23px; '

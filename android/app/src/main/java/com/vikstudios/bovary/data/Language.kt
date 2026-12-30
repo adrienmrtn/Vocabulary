@@ -200,7 +200,9 @@ fun Int.localized(): String = NumberFormat.getIntegerInstance(Translations.langu
  * A pronunciation between slashes, kept left to right inside Arabic or Hebrew
  * text so the slashes stay around it.
  */
-fun ipaText(pronunciation: String): String = "\u2066/$pronunciation/\u2069"
+fun ipaText(pronunciation: String): String =
+    // Taiwan's own signs (zhuyin) take no slashes.
+    if (Translations.language == AppLanguage.CHINESE_TRADITIONAL) pronunciation else "\u2066/$pronunciation/\u2069"
 
 /** Quotation marks as each language writes them. */
 object Quotes {
