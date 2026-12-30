@@ -16,7 +16,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: ${{ fromJSON(inputs.languages && format('[{{"label":"one","device":"iPhone 16","languages":"{0}","screens":"home explore practice duels lesson paywall"}}]', inputs.languages) || '[{"label": "se", "device": "iPhone SE (3rd generation)", "languages": "fr ar ja el", "screens": "home explore lesson paywall"}, {"label": "a", "device": "iPhone 16", "languages": "ar he ja zh-Hans zh-Hant ko", "screens": "home explore practice duels lesson paywall"}, {"label": "b", "device": "iPhone 16", "languages": "bg el lt lv et ru", "screens": "home explore practice duels lesson paywall"}]') }}
+        include: >-
+          ${{ fromJSON(inputs.languages && format('[{{"label":"one","device":"iPhone 16","languages":"{0}","screens":"home explore practice duels lesson paywall"}}]', inputs.languages) || '[{"label": "se", "device": "iPhone SE (3rd generation)", "languages": "fr ar ja el", "screens": "home explore lesson paywall"}, {"label": "a", "device": "iPhone 16", "languages": "ar he ja zh-Hans zh-Hant ko", "screens": "home explore practice duels lesson paywall"}, {"label": "b", "device": "iPhone 16", "languages": "bg el lt lv et ru", "screens": "home explore practice duels lesson paywall"}]') }}
     steps:
       - uses: actions/checkout@v4
       - run: |
