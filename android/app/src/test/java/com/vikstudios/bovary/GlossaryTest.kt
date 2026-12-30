@@ -47,6 +47,7 @@ class GlossaryTest {
     @Test fun scriptsWithoutSpacesNeedNoneAndKoreanKeepsItsParticles() {
         assertEquals(listOf("江戸時代"), found("これは江戸時代の遊びです", "ja", entry("江戸", "江戸時代")))
         assertEquals(listOf("长安"), found("他住在长安城里", "zh-Hans", entry("长安")))
+        assertEquals(listOf("長安"), found("他住在長安城裡", "zh-Hant", entry("長安")))
         assertEquals(listOf("한양"), found("그는 한양에서 살았다", "ko", entry("한양")))
         assertEquals(emptyList<String>(), found("북한양식", "ko", entry("한양")))
     }

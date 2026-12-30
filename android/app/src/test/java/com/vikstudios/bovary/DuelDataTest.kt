@@ -78,6 +78,7 @@ class DuelDataTest {
         assertEquals("Homère", DuelLeagueNames.name("homer", "Homer", AppLanguage.FRENCH))
         assertEquals("Homero", DuelLeagueNames.name("homer", "Homer", AppLanguage.SPANISH_LATAM))
         assertEquals("荷马", DuelLeagueNames.name("homer", "Homer", AppLanguage.CHINESE))
+        assertEquals("卡繆", DuelLeagueNames.name("camus", "Camus", AppLanguage.CHINESE_TRADITIONAL))
         assertEquals("New", DuelLeagueNames.name("new", "New", AppLanguage.CHINESE))
     }
 

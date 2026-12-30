@@ -110,7 +110,7 @@ final class DuelLiveService {
             let client = self.client
             let response: DuelPingResponse = try await DuelTimeout.run(seconds: 6) {
                 try await client
-                    .rpc("duel_ping", params: Params(p_lang: Translations.language.rawValue, p_busy: busy))
+                    .rpc("duel_ping", params: Params(p_lang: DuelService.shared.questionLanguage, p_busy: busy))
                     .execute()
                     .value
             }

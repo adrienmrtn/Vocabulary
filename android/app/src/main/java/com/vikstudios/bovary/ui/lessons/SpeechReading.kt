@@ -125,7 +125,7 @@ internal fun SpeechReading(lesson: Lesson) {
             KeyLines(quoted)
         } else {
             SpeechCard(tr(if (speech.full == true) "The original · %@" else "The original · %@ · excerpt", speech.languageName),
-                speech.text, speech.isRightToLeft, original = true)
+                speech.original(member), speech.isRightToLeft, original = true)
             val translation = speech.translation(member)
             if (translation != null) {
                 SpeechCard(tr("Translation"), translation, Translations.language.isRightToLeft, original = false)

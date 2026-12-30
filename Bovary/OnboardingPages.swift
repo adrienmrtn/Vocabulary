@@ -24,7 +24,7 @@ private func written(_ words: [String], shown: Int) -> Text {
 }
 
 /// What goes between two written-out pieces: nothing in Chinese and Japanese.
-private var unspaced: Bool { Translations.language == .chinese || Translations.language == .japanese }
+private var unspaced: Bool { Translations.language.isUnspaced }
 private var wordGap: String { unspaced ? "" : " " }
 
 /// The words of a sentence. Chinese and Japanese put no space between words:
@@ -1989,7 +1989,7 @@ struct ManifestoPage: View {
         "ro": ("cel mai util", "cel mai simplu"), "ru": ("самое полезное", "самое простое"),
         "sk": ("najužitočnejšie", "najľahšie"), "sl": ("najbolj uporabna", "najpreprostejša"),
         "sv": ("mest användbara", "enklaste"), "tr": ("en faydalı", "en basit"),
-        "zh-Hans": ("最有用", "最简单"), "ko": ("가장 유용하고", "가장 쉬운")
+        "zh-Hans": ("最有用", "最简单"), "zh-Hant": ("最有用", "最簡單"), "ko": ("가장 유용하고", "가장 쉬운")
     ]
 
     var body: some View {
@@ -2126,7 +2126,7 @@ struct LanguagesPage: View {
         .slovak: "ahoj", .slovenian: "živjo", .croatian: "bok", .hungarian: "szia", .romanian: "salut",
         .estonian: "tere", .latvian: "sveiki", .lithuanian: "labas", .bulgarian: "здравей",
         .greek: "γεια", .russian: "привет", .turkish: "merhaba", .arabic: "مرحبا", .hebrew: "שלום",
-        .japanese: "こんにちは", .chinese: "你好", .korean: "안녕하세요"
+        .japanese: "こんにちは", .chinese: "你好", .chineseTraditional: "你好", .korean: "안녕하세요"
     ]
 
     /// The language being learned, then five others.

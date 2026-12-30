@@ -35,6 +35,8 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case hebrew = "he"
     case japanese = "ja"
     case chinese = "zh-Hans"
+    /// Taiwan's and Hong Kong's characters.
+    case chineseTraditional = "zh-Hant"
     case korean = "ko"
 
     var id: String { rawValue }
@@ -74,6 +76,8 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .hebrew: return ("עברית", "🇮🇱", "he-IL")
         case .japanese: return ("日本語", "🇯🇵", "ja-JP")
         case .chinese: return ("简体中文", "🇨🇳", "zh-CN")
+        // Read in Taiwan, in Hong Kong and in Macau: no country's flag.
+        case .chineseTraditional: return ("繁體中文", "🌏", "zh-TW")
         case .korean: return ("한국어", "🇰🇷", "ko-KR")
         }
     }
@@ -86,7 +90,10 @@ enum AppLanguage: String, CaseIterable, Identifiable {
 
     /// Chinese, Japanese and Korean: square characters, set without capitals,
     /// italics or letter spacing.
-    var isCJK: Bool { self == .japanese || self == .chinese || self == .korean }
+    var isCJK: Bool { isUnspaced || self == .korean }
+
+    /// Chinese and Japanese put no space between words.
+    var isUnspaced: Bool { self == .japanese || self == .chinese || self == .chineseTraditional }
 
     /// The language a variant borrows from where it has nothing of its own
     /// (names of the leagues, duel texts, small tables): Spain's Spanish for
@@ -102,6 +109,14 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     /// Arabic and Hebrew are laid out from right to left.
     var isRightToLeft: Bool { self == .arabic || self == .hebrew }
 
+    /// "zh-Hant-TW", "zh-HK"…: the script when it is given, the country otherwise.
+    private static func isTraditionalChinese(_ code: String) -> Bool {
+        let parts = code.split(separator: "-").map(String.init)
+        if parts.contains("Hant") { return true }
+        if parts.contains("Hans") { return false }
+        return !Set(["TW", "HK", "MO"]).isDisjoint(with: parts)
+    }
+
     /// What the device is set to, when the app teaches that language.
     static var device: AppLanguage {
         let preferred = Locale.preferredLanguages.first ?? "en"
@@ -115,7 +130,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
             return .hebrew
         }
         if preferred.hasPrefix("zh") {
-            return .chinese
+            return isTraditionalChinese(preferred) ? .chineseTraditional : .chinese
         }
         if preferred.hasPrefix("es") {
             // "es-MX", "es-419"… or plain "es" on a device set to a Latin American region.

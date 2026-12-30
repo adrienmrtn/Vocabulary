@@ -48,7 +48,7 @@ enum QuoteBank {
 
     private static func plain(_ text: String) -> String {
         String(LessonText.styled(text, size: 16).characters)
-            .trimmingCharacters(in: CharacterSet(charactersIn: "«»“”„\"'‹› \u{00A0}\n"))
+            .trimmingCharacters(in: CharacterSet(charactersIn: "«»“”„「」\"'‹› \u{00A0}\n"))
     }
 
     private static func item(_ lesson: Lesson) -> QuoteItem? {
@@ -60,12 +60,12 @@ enum QuoteBank {
             let candidate = plain(raw)
             if !candidate.isEmpty && candidate != text { translation = candidate }
         }
-        // "Jules César, 47 av. J.-C." → the author, then the date.
+        // "Jules César, 47 av. J.-C.", "孔子，約西元前五世紀" → the author, then the date.
         var author = lesson.hand
         var when = ""
-        if let comma = lesson.hand.range(of: ", ", options: .backwards) {
+        if let comma = [", ", "，", "、"].lazy.compactMap({ lesson.hand.range(of: $0, options: .backwards) }).first {
             let tail = String(lesson.hand[comma.upperBound...])
-            if tail.rangeOfCharacter(from: .decimalDigits) != nil {
+            if tail.rangeOfCharacter(from: .decimalDigits) != nil || tail.contains(where: { "年代紀纪".contains($0) }) {
                 author = String(lesson.hand[..<comma.lowerBound])
                 when = tail
             }
@@ -500,7 +500,7 @@ struct QuoteRevealCard: View {
                     .scriptTracking(1.4)
                     .foregroundStyle(Color.brandBlue)
             }
-            Text("“\(quote.text)”")
+            Text(Quotes.wrap(quote.text))
                 .font(.serif(22, weight: .medium))
                 .lineSpacing(3)
                 .fixedSize(horizontal: false, vertical: true)

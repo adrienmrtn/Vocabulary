@@ -36,7 +36,7 @@ platform :ios do
     # marketing/screenshots/build_data.py) and the regional ones render.js copies.
     languages = %w[
       ar-SA cs da de-DE el en-AU en-CA en-GB en-US es-ES es-MX fi fr-FR he hr hu
-      it ja ko nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr zh-Hans
+      it ja ko nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr zh-Hans zh-Hant
     ]
 
     # The version to put them on: APP_VERSION, else the app's MARKETING_VERSION

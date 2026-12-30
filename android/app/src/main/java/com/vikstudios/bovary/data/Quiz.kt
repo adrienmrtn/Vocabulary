@@ -46,17 +46,18 @@ object QuoteBank {
     /** Whether there are enough quotations, with enough different authors, to ask about them. */
     val playable: Boolean get() = all.map { it.author }.toSet().size >= 4
 
-    private fun plain(text: String) = LessonText.plain(text).trim { it in "«»“”„\"'‹› \u00A0\n" }
+    private fun plain(text: String) = LessonText.plain(text).trim { it in "«»“”„「」\"'‹› \u00A0\n" }
 
     private fun item(lesson: Lesson): QuoteItem? {
         val step = lesson.steps.firstOrNull { it.type == "quote" }
         val text = plain(step?.quote ?: lesson.title)
         if (text.isEmpty() || text.length > 260) return null
         val translation = step?.text?.let(::plain)?.takeIf { it.isNotEmpty() && it != text }
-        // "Jules César, 47 av. J.-C.": the author, then the date.
-        val comma = lesson.hand.lastIndexOf(", ")
-        val tail = if (comma >= 0) lesson.hand.substring(comma + 2) else ""
-        val dated = tail.any { it.isDigit() }
+        // "Jules César, 47 av. J.-C.", "孔子，約西元前五世紀": the author, then the date.
+        val mark = listOf(", ", "，", "、").firstOrNull { it in lesson.hand }.orEmpty()
+        val comma = if (mark.isEmpty()) -1 else lesson.hand.lastIndexOf(mark)
+        val tail = if (comma >= 0) lesson.hand.substring(comma + mark.length) else ""
+        val dated = tail.any { it.isDigit() || it in "年代紀纪" }
         val author = (if (dated) lesson.hand.substring(0, comma) else lesson.hand).trim()
         if (author.isEmpty()) return null
         val first = lesson.steps.firstOrNull { it.type == "text" }?.text?.let(::plain).orEmpty()

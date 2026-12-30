@@ -30,7 +30,7 @@ LOCALES = {
     "sk": (["sk"], "sk"), "sl": (["sl-SI"], "sl"), "hr": (["hr"], "hr"), "bg": ([], "bg"), "hu": (["hu"], "hu-HU"),
     "ro": (["ro"], "ro"), "el": (["el"], "el-GR"), "ru": (["ru"], "ru-RU"), "tr": (["tr"], "tr-TR"),
     "ar": (["ar-SA"], "ar"), "he": (["he"], "iw-IL"), "ja": (["ja"], "ja-JP"), "ko": (["ko"], "ko-KR"),
-    "zh-Hans": (["zh-Hans"], "zh-CN"),
+    "zh-Hans": (["zh-Hans"], "zh-CN"), "zh-Hant": (["zh-Hant"], "zh-TW"),
 }
 
 

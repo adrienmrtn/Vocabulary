@@ -44,11 +44,12 @@ CREAM, MIST, MIST_LIGHT, YELLOW, PINK = "#F9F4F2", "#DEE7F8", "#EEF3FC", "#FFB00
 FONTS = ("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700"
          "&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600;700"
          "&family=Noto+Sans+Hebrew:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700"
-         "&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap")
+         "&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700"
+         "&family=Noto+Sans+TC:wght@400;500;700&display=swap")
 SANS = "Figtree, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', var(--cjk), system-ui, sans-serif"
 QUOTE = "Georgia, 'Times New Roman', 'Noto Sans Arabic', 'Noto Sans Hebrew', var(--cjk), serif"
 # Chinese, Japanese and Korean share characters: each language draws them its own way.
-CJK = {"ko": "'Noto Sans KR'", "zh-Hans": "'Noto Sans SC'"}
+CJK = {"ko": "'Noto Sans KR'", "zh-Hans": "'Noto Sans SC'", "zh-Hant": "'Noto Sans TC'"}
 
 CSS = f"""
 body {{ margin: 0 }}
@@ -167,7 +168,7 @@ def phone(inner, x=None, top=268, height=709, rot=0, rtl=False):
 
 def headline(text, code, color=INK, accent=BLUE, limit=170):
     first, second = text.split("|")
-    gap = "<br>" if code in ("ja", "zh-Hans") else " "  # no spaces to break at
+    gap = "<br>" if code in ("ja", "zh-Hans", "zh-Hant") else " "  # no spaces to break at
     return (f'<div class="head" lang="{code}" dir="{"rtl" if code in RTL else "ltr"}" data-fit="{limit}" style="color: {color}">{e(first)}{gap}'
             f'<span style="color: {accent}">{e(second)}</span></div>')
 

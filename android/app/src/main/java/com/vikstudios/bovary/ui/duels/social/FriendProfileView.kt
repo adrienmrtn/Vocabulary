@@ -178,7 +178,7 @@ private fun Identity(profile: FriendProfile, modifier: Modifier = Modifier) {
 
 /** A friendly duel needs both players in the same language: the questions are the same. */
 private fun languageNote(profile: FriendProfile): String? {
-    val code = profile.lang?.takeIf { it != Translations.language.code } ?: return null
+    val code = profile.lang?.takeIf { it != DuelService.questionLanguage } ?: return null
     val name = Locale.forLanguageTag(code).getDisplayName(Translations.language.locale).ifEmpty { code }
     return tr("Duels between friends are played in one language. @%@ plays in %@.", profile.handle, name)
 }

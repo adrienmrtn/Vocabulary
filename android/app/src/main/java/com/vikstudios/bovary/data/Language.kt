@@ -56,6 +56,8 @@ enum class AppLanguage(
     HEBREW("he", "עברית", "🇮🇱", "he-IL"),
     JAPANESE("ja", "日本語", "🇯🇵", "ja-JP"),
     CHINESE("zh-Hans", "简体中文", "🇨🇳", "zh-CN"),
+    /** Taiwan's and Hong Kong's characters: no country's flag. */
+    CHINESE_TRADITIONAL("zh-Hant", "繁體中文", "🌏", "zh-TW"),
     KOREAN("ko", "한국어", "🇰🇷", "ko-KR");
 
     /** The round flag drawn for the language: see `Images.res`. */
@@ -65,12 +67,15 @@ enum class AppLanguage(
     val isRightToLeft: Boolean get() = this == ARABIC || this == HEBREW
 
     /** Square characters, set without capitals, italics or letter spacing. */
-    val isCJK: Boolean get() = this == JAPANESE || this == CHINESE || this == KOREAN
+    val isCJK: Boolean get() = isUnspaced || this == KOREAN
+
+    /** Chinese and Japanese put no space between words. */
+    val isUnspaced: Boolean get() = this == JAPANESE || this == CHINESE || this == CHINESE_TRADITIONAL
 
     /** Figtree only draws Latin letters. */
     val drawsOwnLetters: Boolean
         get() = when (this) {
-            GREEK, RUSSIAN, BULGARIAN, HEBREW, ARABIC, JAPANESE, CHINESE, KOREAN -> false
+            GREEK, RUSSIAN, BULGARIAN, HEBREW, ARABIC, JAPANESE, CHINESE, CHINESE_TRADITIONAL, KOREAN -> false
             else -> true
         }
 
@@ -95,6 +100,13 @@ enum class AppLanguage(
         private val latinAmericanRegions = setOf("419", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO",
             "HN", "PY", "SV", "NI", "CR", "PA", "UY", "PR", "US")
 
+        /** The script when it is given, the country otherwise: "zh-Hant-TW", "zh-HK"… */
+        private fun isTraditionalChinese(locale: Locale): Boolean = when (locale.script) {
+            "Hant" -> true
+            "Hans" -> false
+            else -> locale.country in setOf("TW", "HK", "MO")
+        }
+
         /** What the device is set to, when the app teaches that language. */
         fun device(locale: Locale = Locale.getDefault()): AppLanguage {
             val language = locale.language
@@ -103,7 +115,7 @@ enum class AppLanguage(
                 language == "pt" -> if (country == "PT") PORTUGUESE_PORTUGAL else PORTUGUESE_BRAZIL
                 language == "no" || language == "nn" || language == "nb" -> NORWEGIAN
                 language == "iw" || language == "he" -> HEBREW
-                language == "zh" -> CHINESE
+                language == "zh" -> if (isTraditionalChinese(locale)) CHINESE_TRADITIONAL else CHINESE
                 language == "es" -> if (country in latinAmericanRegions) SPANISH_LATAM else SPANISH
                 else -> fromCode(language) ?: ENGLISH
             }
@@ -205,7 +217,7 @@ object Quotes {
             AppLanguage.SPANISH, AppLanguage.ITALIAN, AppLanguage.PORTUGUESE_PORTUGAL, AppLanguage.NORWEGIAN,
             AppLanguage.RUSSIAN, AppLanguage.GREEK, AppLanguage.ARABIC -> "\u00AB" to "\u00BB"
             AppLanguage.HEBREW -> "\"" to "\""
-            AppLanguage.JAPANESE -> "\u300C" to "\u300D"
+            AppLanguage.JAPANESE, AppLanguage.CHINESE_TRADITIONAL -> "\u300C" to "\u300D"
         }
 
     /** The text between the marks of the member's language. */

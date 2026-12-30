@@ -39,6 +39,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.data.Quotes
 import com.vikstudios.bovary.data.Word
 import com.vikstudios.bovary.data.ipaText
 import com.vikstudios.bovary.data.tr
@@ -93,7 +94,7 @@ fun WordDetailView(word: Word) {
         if (!word.quote.isNullOrEmpty()) {
             DetailLabel("In literature")
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text("“${word.quote}”", style = hand(23).copy(lineHeight = 28.sp), color = Palette.deepTeal)
+                Text(Quotes.wrap(word.quote), style = hand(23).copy(lineHeight = 28.sp), color = Palette.deepTeal)
                 if (!word.quoteSource.isNullOrEmpty()) Text(tr("— %@", word.quoteSource), style = sans(14), color = Palette.muted)
             }
         }

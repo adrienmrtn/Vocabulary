@@ -423,7 +423,7 @@ struct FriendProfileView: View {
 
     /// A friendly duel needs both players in the same language: the questions are the same.
     private func languageNote(_ profile: FriendProfile) -> String? {
-        guard let code = profile.lang, code != languageManager.current.rawValue else { return nil }
+        guard let code = profile.lang, code != DuelService.shared.questionLanguage else { return nil }
         let name = Translations.locale.localizedString(forIdentifier: code) ?? code
         return tr("Duels between friends are played in one language. @%@ plays in %@.", profile.handle, name)
     }

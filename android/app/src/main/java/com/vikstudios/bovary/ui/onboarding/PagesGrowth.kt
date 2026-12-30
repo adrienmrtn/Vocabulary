@@ -174,7 +174,7 @@ private val hello = mapOf(
     AppLanguage.ROMANIAN to "salut", AppLanguage.GREEK to "γεια", AppLanguage.RUSSIAN to "привет",
     AppLanguage.TURKISH to "merhaba", AppLanguage.ARABIC to "مرحبا", AppLanguage.HEBREW to "שלום",
     AppLanguage.JAPANESE to "こんにちは", AppLanguage.SPANISH_LATAM to "hola", AppLanguage.CHINESE to "你好",
-    AppLanguage.KOREAN to "안녕하세요",
+    AppLanguage.CHINESE_TRADITIONAL to "你好", AppLanguage.KOREAN to "안녕하세요",
 )
 
 /**

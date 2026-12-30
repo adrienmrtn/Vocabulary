@@ -1078,7 +1078,7 @@ struct WordDetailView: View {
                 if let quote = word.quote, !quote.isEmpty {
                     label("In literature")
                     VStack(alignment: .leading, spacing: 6) {
-                        Text(verbatim: "“\(quote)”")
+                        Text(verbatim: Quotes.wrap(quote))
                             .font(.hand(23))
                             .foregroundStyle(Color.deepTeal)
                             .lineSpacing(1)

@@ -4,6 +4,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.vikstudios.bovary.backend.Backend
+import com.vikstudios.bovary.data.AppLanguage
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Translations
 import kotlinx.coroutines.CancellationException
@@ -20,6 +21,7 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.encodeToJsonElement
 import kotlinx.serialization.json.put
+import java.util.concurrent.ConcurrentHashMap
 
 sealed class DuelError(message: String) : Exception(message) {
     class NotSignedIn : DuelError("not_authenticated")
@@ -109,6 +111,13 @@ object DuelService {
     /** The language already given to the server for this account ("<account>|<language>"). */
     private var languageSent: String? = null
 
+    /** The language the server really asks its questions in, by language of the app: its answer to `duel_set_language`. */
+    private val questionLanguages = ConcurrentHashMap<String, String>()
+
+    /** The language of the member's questions: their own, unless the server has too few in it. */
+    val questionLanguage: String
+        get() = Translations.language.code.let { questionLanguages[it] ?: it }
+
     /** The end of game on its way: nothing sends the same one again meanwhile. */
     private var finishing: Deferred<DuelResult>? = null
 
@@ -171,13 +180,22 @@ object DuelService {
         val key = "$userId|$language"
         if (languageSent == key) return
         try {
-            Backend.rpc("duel_set_language", buildJsonObject { put("p_lang", language) })
+            var settled = setLanguage(language)
+            // No question in traditional characters yet: the simplified ones rather than English.
+            if (settled != language && language == AppLanguage.CHINESE_TRADITIONAL.code) {
+                settled = setLanguage(AppLanguage.CHINESE.code)
+            }
+            questionLanguages[language] = settled
             languageSent = key
         } catch (error: CancellationException) {
             throw error
         } catch (_: Exception) {
         }
     }
+
+    /** Asks for questions in `language`; returns the one the server settles on. */
+    private suspend fun setLanguage(language: String): String =
+        call("duel_set_language", buildJsonObject { put("p_lang", language) })
 
     suspend fun refreshLeaderboard() {
         if (!DuelAccount.isSignedIn) {
@@ -214,9 +232,10 @@ object DuelService {
         // The server counts any game still open as a forfeit when the next one starts: a
         // result left waiting (network lost) must leave before.
         flushPendingFinish(evenWhilePlaying = true)
+        withTimeoutOrNull(4_000) { sendLanguageIfNeeded(userId) }
         try {
             // Bovary never stages a fake disconnection (`p_can_forfeit` false).
-            val language = Translations.language.code
+            val language = questionLanguage
             val match = try {
                 call<DuelMatch>("duel_start_match_v3", buildJsonObject {
                     put("p_can_forfeit", false)

@@ -178,6 +178,16 @@ final class DuelService {
     /// La langue déjà donnée au serveur pour ce compte (« <compte>|<langue> »).
     private var languageSent: String?
 
+    /// The language the server really asks its questions in, by language of the app: its answer
+    /// to `duel_set_language`.
+    private var questionLanguages: [String: String] = [:]
+
+    /// The language of the member's questions: their own, unless the server has too few in it.
+    var questionLanguage: String {
+        let language = Translations.language.rawValue
+        return questionLanguages[language] ?? language
+    }
+
     /// Dit au serveur dans quelle langue envoyer les questions et les noms des ligues, avant la
     /// page des duels (puis à chaque changement de langue ou de compte). Sans réponse, ou sur un
     /// serveur qui n'a pas encore la fonction, les questions restent en anglais : on réessaie au
@@ -187,15 +197,25 @@ final class DuelService {
         let language = Translations.language.rawValue
         let key = "\(userId)|\(language)"
         guard languageSent != key else { return }
-        struct Params: Encodable { let p_lang: String }
         do {
-            try await client.rpc("duel_set_language", params: Params(p_lang: language)).execute()
+            var settled = try await setLanguage(language)
+            // No question in traditional characters yet: the simplified ones rather than English.
+            if settled != language, language == AppLanguage.chineseTraditional.rawValue {
+                settled = try await setLanguage(AppLanguage.chinese.rawValue)
+            }
+            questionLanguages[language] = settled
             languageSent = key
         } catch {
             #if DEBUG
             print("[Duel] duel_set_language failed: \(error)")
             #endif
         }
+    }
+
+    /// Asks for questions in `language`; returns the one the server settles on.
+    private func setLanguage(_ language: String) async throws -> String {
+        struct Params: Encodable { let p_lang: String }
+        return try await client.rpc("duel_set_language", params: Params(p_lang: language)).execute().value
     }
 
     func refreshLeaderboard() async {
@@ -225,6 +245,7 @@ final class DuelService {
         // Le serveur compte comme un abandon toute partie encore ouverte au lancement de la
         // suivante : un résultat resté en attente (réseau coupé) doit donc partir avant.
         await flushPendingFinish(evenWhilePlaying: true)
+        try? await Self.withTimeout(seconds: 4) { await self.sendLanguageIfNeeded() }
         do {
             // `p_can_forfeit` : cette version sait montrer un adversaire qui se déconnecte. Un
             // serveur qui ne connaît pas encore le paramètre refuse l'appel : on le refait sans.
@@ -241,7 +262,7 @@ final class DuelService {
                 let p_lang: String
                 let p_subject: String
             }
-            let lang = Translations.language.rawValue
+            let lang = questionLanguage
             let match: DuelMatch
             do {
                 match = try await client

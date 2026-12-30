@@ -66,7 +66,7 @@ class GlossaryMatcher(entries: List<GlossaryEntry>, private val languageCode: St
      * spaces, and Korean glues its particles after the word.
      */
     private fun isWhole(text: String, start: Int, end: Int): Boolean = when (languageCode) {
-        "ja", "zh-Hans" -> true
+        "ja", "zh-Hans", "zh-Hant" -> true
         else -> !(start > 0 && belongsToWord(text.codePointBefore(start))) &&
             (languageCode == "ko" || !(end < text.length && belongsToWord(text.codePointAt(end))))
     }

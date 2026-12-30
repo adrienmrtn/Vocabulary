@@ -34,6 +34,7 @@ pairs, fill the gap, well said?, missing word, who said it…) asked as duel que
     python3 scripts/duel_questions.py --upload       # writes supabase/duel_data/*.sql (new subjects
                                                      # only, 250 rows per file: upsert, no deletes)
     python3 scripts/duel_questions.py --upload --all # the whole pool, same chunks
+    python3 scripts/duel_questions.py --upload --all --only=zh-Hant # one language, the other files stay
 """
 import hashlib
 import json
@@ -47,8 +48,11 @@ CONTENT = ROOT / "Bovary"
 MIGRATIONS = ROOT / "supabase" / "migrations"
 
 LANGS = ["en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv",
-         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "ko", "es-419",
+         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "zh-Hant", "ko", "es-419",
          "et", "lv", "lt", "bg"]
+
+# Languages written without spaces between words.
+UNSPACED = {"ja", "zh-Hans", "zh-Hant"}
 
 SEED_FILE = "20261221130100_duel_seed.sql"
 POOL_PREFIX = "202612211302"  # + two digits per language
@@ -129,14 +133,30 @@ def load(name):
 QUOTE_MARKS = "«»“”„‟\"「」『』‹›‚‘’'"
 
 
+def paired(text):
+    """Whether every 「 and “ of a text is closed, in order."""
+    for left, right in ("「」", "『』", "“”"):
+        depth = 0
+        for mark in text:
+            depth += (mark == left) - (mark == right)
+            if depth < 0:
+                return False
+        if depth:
+            return False
+    return True
+
+
 def clean(text):
     text = re.sub(r"\*\*|__|\*", "", text or "")
     text = text.replace("\u00a0", " ").strip()
-    text = text.strip(QUOTE_MARKS + " ").strip()
+    bare = text.strip(QUOTE_MARKS + " ").strip()
+    # "「敷」是足夠的意思。": a mark at one end belongs to a pair inside the line.
+    if not re.search(r"[\u4e00-\u9fff]", text) or paired(bare) or not paired(text):
+        text = bare
     return re.sub(r"\s+", " ", text)
 
 
-BC_MARKERS = ["BC", "B.C", "av. J", "v. Chr", "a.C", "a. C", "紀元前", "公元前", "ق.م", "p.n.e", "pr. n. l", "př. n. l",
+BC_MARKERS = ["BC", "B.C", "av. J", "v. Chr", "a.C", "a. C", "紀元前", "公元前", "西元前", "ق.م", "p.n.e", "pr. n. l", "př. n. l",
               "до н", "f.Kr", "f. Kr", "eKr", "e.Kr", "eaa", "π.Χ", "לפנה", "î.Hr", "î. Hr", "pr. Kr", "M.Ö", "MÖ",
               "v.Chr", "f.v.t", "e.ä.a", "пр. н", "Kr. e", "i.e."]
 
@@ -206,7 +226,7 @@ def gives_away(name, text):
 # Lessons keep some lines in their original language (Cicero's Latin, Truth's English…);
 # such a line is the same string in the lessons of many languages, so it is left out of
 # every pool. In the non-Latin scripts, any Latin word outside an etymology is left out too.
-NON_LATIN = {"ar", "he", "ja", "el", "ru", "zh-Hans", "ko"}
+NON_LATIN = {"ar", "he", "ja", "el", "ru", "zh-Hans", "zh-Hant", "ko"}
 _UNTRANSLATED = None
 
 
@@ -296,6 +316,10 @@ class Pool:
             return
         if foreign(self.lang, prompt, [question, detail] + list(options or [])):
             return
+        if explanation and self.lang.startswith("zh"):
+            # Chinese punctuation is full width: "惆悵：…", "悵惘、憂傷".
+            explanation = re.sub(r"(?<=[\u4e00-\u9fff」』》”]): ", "：", explanation)
+            explanation = re.sub(r"(?<=[\u4e00-\u9fff]), (?=[\u4e00-\u9fff])", "、", explanation)
         self.ids.add(qid)
         self.rows.append(dict(id=qid, lang=self.lang, level=max(1, min(8, level)), kind=kind, subject=subject,
                               prompt=prompt, question=question, detail=detail, options=options,
@@ -356,7 +380,7 @@ def build(lang):
                                 f"{lemma} ≈ {', '.join(synonyms[:3])}")
 
         example = clean(w.get("example"))
-        if example and re.search(re.escape(lemma), example, re.I) and lang not in ("ja", "zh-Hans"):
+        if example and re.search(re.escape(lemma), example, re.I) and lang not in UNSPACED:
             blanked = re.sub(re.escape(lemma), "＿＿＿", example, count=1, flags=re.I)
             pool.choice(lemma, "synonyms", "word_blank", word_level(w), blanked, lemma,
                         [x["lemma"] for x in others] + lemmas, explanation=example)
@@ -435,7 +459,7 @@ def build(lang):
         if year:
             pool.slider(l["id"], "quotes", "quote_year", 5, text, year, detail=who, explanation=hand)
         tokens = text.split(" ")
-        if lang not in ("ja", "zh-Hans") and len(tokens) >= 3:
+        if lang not in UNSPACED and len(tokens) >= 3:
             last = tokens[-1].strip(".,;:!?…»”\"'")
             if len(last) >= 3:
                 start = text.rfind(last)
@@ -474,7 +498,7 @@ def build(lang):
 
 # MARK: - The Practice exercises as duel questions
 
-QUOTE_PAIRS = {"fr": ("« ", " »"), "de": ("„", "“"), "ja": ("「", "」"), "pl": ("„", "”"), "cs": ("„", "“"),
+QUOTE_PAIRS = {"fr": ("« ", " »"), "de": ("„", "“"), "ja": ("「", "」"), "zh-Hant": ("「", "」"), "pl": ("„", "”"), "cs": ("„", "“"),
                "sk": ("„", "“"), "sl": ("»", "«"), "hr": ("„", "“"), "et": ("„", "”"), "lv": ("„", "”"), "lt": ("„", "“"), "bg": ("„", "“"),
                "hu": ("„", "”"), "ro": ("„", "”"),
                "ru": ("«", "»"), "el": ("«", "»"), "es": ("«", "»"), "pt-PT": ("«", "»"), "it": ("«", "»"),
@@ -490,10 +514,10 @@ def wrap(lang, text):
 
 
 def find(lang, needle, text):
-    """Where `needle` stands in `text` as a whole word (anywhere in Japanese), or None."""
+    """Where `needle` stands in `text` as a whole word (anywhere where words are not spaced), or None."""
     if not needle or not text:
         return None
-    if lang == "ja":
+    if lang in UNSPACED:
         i = text.find(needle)
         return (i, i + len(needle)) if i >= 0 else None
     m = re.search(r"(?<!\w)" + re.escape(needle) + r"(?!\w)", text, re.I)
@@ -507,10 +531,27 @@ def swap(lang, text, needle, replacement):
     return text[:span[0]] + replacement + text[span[1]:]
 
 
+def clauses(text):
+    """What stands between two punctuation marks of a Chinese line."""
+    return [p for p in re.split(r"[，。；：！？、…—,.;:!?「」『』“”‘’《》\s]+", text) if p]
+
+
+def pieces(lang, text):
+    """What can fill the gap of a line: its words, or its clauses in Chinese."""
+    if lang in UNSPACED and lang != "ja":
+        return [p for p in clauses(text) if len(p) <= 12]
+    return [t.strip(".,;:!?…«»“”„\"'") for t in text.split()]
+
+
 def gap_word(lang, text, rng, skip_last=False):
-    """A word worth hiding in a line: one of its longest, never a name, rarely the last."""
+    """A word worth hiding in a line: one of its longest, never a name, rarely the last.
+    In Chinese, one of its clauses: "三人行，＿＿＿"."""
     if lang == "ja":
         return None
+    if lang in UNSPACED:
+        parts = clauses(text)
+        parts = [p for p in (parts[1:] if len(parts) > 1 else []) if 2 <= len(p) <= 12 and text.count(p) == 1]
+        return rng.choice(parts) if parts else None
     tokens = [t.strip(".,;:!?…«»“”„\"'()[]—–-") for t in text.split()]
     if skip_last and len(tokens) > 3:
         tokens = tokens[:-1]
@@ -611,11 +652,13 @@ def build_exercises(pool, lang, words, lessons, expressions):
         pool.true_false(w["lemma"], "q_tf", "quote_author_tf", 3 + int(w.get("level", 2)), quote, shown,
                         shown == author, clean(w.get("quote_source")))
 
-    # Quote lessons: a word missing inside the line.
+    # Quote lessons: a word missing inside the line (a clause in Chinese, among other clauses).
+    by_clause = lang in UNSPACED and lang != "ja"
+    shortest = 4 if by_clause else 5
     quote_lessons = [(l, first_quote(l) or clean(l["title"]), split_hand(l.get("hand", ""))[0])
                      for l in lessons if l.get("kind") == "quote"]
-    fillers = [t.strip(".,;:!?…«»“”„\"'") for _, q, _ in quote_lessons for t in q.split()]
-    fillers = [f for f in fillers if len(f) >= 5] + [x for x in lemmas if " " not in x]
+    fillers = [t for _, q, _ in quote_lessons for t in pieces(lang, q)]
+    fillers = [f for f in fillers if len(f) >= shortest] + [x for x in lemmas if " " not in x and not by_clause]
     for l, text, who in quote_lessons:
         rng = pool.rng(l["id"] + "|gap")
         word = gap_word(lang, text, rng, skip_last=True)
@@ -632,8 +675,8 @@ def build_exercises(pool, lang, words, lessons, expressions):
             speeches.append((l, clean(l["title"]), who, first_quote(l)))
     titles = [t for _, t, _, _ in speeches]
     speakers = sorted({who for _, _, who, _ in speeches if who})
-    words_in_lines = [t.strip(".,;:!?…«»“”„\"'") for *_, line in speeches if line for t in line.split()]
-    words_in_lines = [x for x in words_in_lines if len(x) >= 5] + [x for x in lemmas if " " not in x]
+    words_in_lines = [t for *_, line in speeches if line for t in pieces(lang, line)]
+    words_in_lines = [x for x in words_in_lines if len(x) >= shortest] + [x for x in lemmas if " " not in x and not by_clause]
     for l, title, who, line in speeches:
         hand = setting(l)
         if not line or len(line) > 220:
@@ -663,7 +706,7 @@ def build_exercises(pool, lang, words, lessons, expressions):
         rng = pool.rng(e["id"] + "|egap")
         tokens = [t.strip(".,;:!?…«»“”„\"'") for t in name.split()]
         candidates = [t for t in tokens if len(t) >= 4]
-        if lang != "ja" and len(tokens) >= 3 and candidates:
+        if lang not in UNSPACED and len(tokens) >= 3 and candidates:
             word = rng.choice(sorted(candidates, key=len, reverse=True)[:2])
             blanked = swap(lang, name, word, BLANK)
             if blanked:
@@ -688,12 +731,12 @@ DATA = ROOT / "supabase" / "duel_data"
 def upload_files(pools, everything):
     """Upsert-only chunks of 250 rows, one language after the other (nothing is deleted)."""
     DATA.mkdir(parents=True, exist_ok=True)
-    for old in DATA.glob("*.sql"):
-        old.unlink()
     written = []
     for _, pool in pools:
         rows = [r for r in pool.rows if everything or r["subject"].startswith(EXERCISE_SUBJECTS)]
         code = pool.lang.replace("-", "_").lower()
+        for old in DATA.glob(f"{code}_[0-9][0-9].sql"):
+            old.unlink()
         for n, start in enumerate(range(0, len(rows), 250)):
             chunk = Pool(pool.lang)
             chunk.rows = rows[start:start + 250]
@@ -783,7 +826,12 @@ def main():
     upload = "--upload" in sys.argv
     failed = False
     pools = []
+    only = [a.split("=", 1)[1] for a in sys.argv if a.startswith("--only=")]
+    if only and not (stats_only or upload):
+        sys.exit("--only goes with --upload or --stats.")
     for index, lang in enumerate(LANGS):
+        if only and lang not in only:
+            continue
         pool = build(lang)
         subjects, kinds, problems = check(pool)
         print(f"{lang:6} {len(pool.rows):5}  " + " ".join(f"{k}={v}" for k, v in sorted(subjects.items()))

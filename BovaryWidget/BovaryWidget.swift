@@ -67,7 +67,11 @@ enum WidgetCatalog {
         } else if code == "iw" {
             code = "he"
         } else if code == "zh" {
-            code = "zh-Hans"
+            // The script when it is given, the country otherwise: "zh-Hant-TW", "zh-HK"…
+            let parts = preferred.split(separator: "-").map(String.init)
+            let traditional = parts.contains("Hant")
+                || (!parts.contains("Hans") && !Set(["TW", "HK", "MO"]).isDisjoint(with: parts))
+            code = traditional ? "zh-Hant" : "zh-Hans"
         } else if code == "es" {
             // Latin America's Spanish: "es-MX", "es-419"… or plain "es" in a Latin American region.
             let latin: Set<String> = ["419", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO",
@@ -95,7 +99,7 @@ enum WidgetCatalog {
     static func heading(for language: String) -> String {
         let name = texts[language]?["name"] ?? "Word of the day"
         // Scripts without capitals (Arabic, Hebrew, Chinese, Japanese, Korean) are left as they are.
-        return ["ar", "he", "ja", "zh-Hans", "ko"].contains(language) ? name : name.uppercased(with: Locale(identifier: language))
+        return ["ar", "he", "ja", "zh-Hans", "zh-Hant", "ko"].contains(language) ? name : name.uppercased(with: Locale(identifier: language))
     }
 
     // The widget gallery is shown in the device's language.

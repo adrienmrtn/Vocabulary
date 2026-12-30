@@ -30,7 +30,8 @@
   "lv": "Aizvērt",
   "et": "Sulge",
   "lt": "Uždaryti",
-  "bg": "Затвори"
+  "bg": "Затвори",
+  "zh-Hant": "關閉"
  },
  "duel.friend.busy": {
   "ar": "⁦@%@⁩ في مبارزة أخرى الآن",
@@ -63,7 +64,8 @@
   "lv": "@%@ jau spēlē citu dueli",
   "et": "@%@ on juba duellis",
   "lt": "@%@ jau dalyvauja dvikovoje",
-  "bg": "@%@ вече е в дуел"
+  "bg": "@%@ вече е в дуел",
+  "zh-Hant": "@%@ 正在對決中"
  },
  "duel.friend.cancel": {
   "ar": "إلغاء التحدي",
@@ -96,7 +98,8 @@
   "lv": "Atcelt izaicinājumu",
   "et": "Tühista väljakutse",
   "lt": "Atšaukti iššūkį",
-  "bg": "Отмени предизвикателството"
+  "bg": "Отмени предизвикателството",
+  "zh-Hant": "取消挑戰"
  },
  "duel.friend.challenge": {
   "ar": "تحدٍّ في مبارزة",
@@ -129,7 +132,8 @@
   "lv": "Izaicināt uz dueli",
   "et": "Kutsu duellile",
   "lt": "Kviesti į dvikovą",
-  "bg": "Предизвикай на дуел"
+  "bg": "Предизвикай на дуел",
+  "zh-Hant": "發起對決"
  },
  "duel.friend.declined": {
   "ar": "تم رفض المبارزة من قِبل ⁦@%@⁩",
@@ -162,7 +166,8 @@
   "lv": "@%@ noraidīja dueli",
   "et": "@%@ keeldus duellist",
   "lt": "@%@ atsisakė dvikovos",
-  "bg": "@%@ отказва дуела"
+  "bg": "@%@ отказва дуела",
+  "zh-Hant": "@%@ 拒絕了對決"
  },
  "duel.friend.failed": {
   "ar": "تعذّر إرسال التحدي إلى ⁦@%@⁩",
@@ -195,7 +200,8 @@
   "lv": "Neizdevās nosūtīt izaicinājumu lietotājam @%@",
   "et": "Väljakutset ei saanud saata: @%@",
   "lt": "Nepavyko nusiųsti iššūkio @%@",
-  "bg": "Предизвикателството до @%@ не беше изпратено"
+  "bg": "Предизвикателството до @%@ не беше изпратено",
+  "zh-Hant": "無法向 @%@ 送出挑戰"
  },
  "duel.friend.headToHead": {
   "ar": "مبارزاتكما الودّية (أنت – صديقك)",
@@ -228,7 +234,8 @@
   "lv": "Jūsu draudzīgie dueļi (tu – draugs)",
   "et": "Teie sõprusduellid (sina – sõber)",
   "lt": "Jūsų draugiškos dvikovos (tu – draugas)",
-  "bg": "Приятелските ви дуели (ти – приятел)"
+  "bg": "Приятелските ви дуели (ти – приятел)",
+  "zh-Hant": "你們的友誼對決（你 – 好友）"
  },
  "duel.friend.left": {
   "ar": "انسحاب ⁦@%@⁩ من المبارزة",
@@ -261,7 +268,8 @@
   "lv": "@%@ pameta dueli",
   "et": "@%@ lahkus duellist",
   "lt": "@%@ paliko dvikovą",
-  "bg": "@%@ напуска дуела"
+  "bg": "@%@ напуска дуела",
+  "zh-Hant": "@%@ 離開了對決"
  },
  "duel.friend.noAnswer": {
   "ar": "لا رد من ⁦@%@⁩",
@@ -294,7 +302,8 @@
   "lv": "@%@ neatbildēja",
   "et": "@%@ ei vastanud",
   "lt": "@%@ neatsako",
-  "bg": "@%@ не отговаря"
+  "bg": "@%@ не отговаря",
+  "zh-Hant": "@%@ 沒有回應"
  },
  "duel.friend.noTrophies": {
   "ar": "مبارزة ودّية: لا كؤوس على المحك.",
@@ -327,7 +336,8 @@
   "lv": "Draudzīgs duelis: par trofejām necīnās.",
   "et": "Sõprusduell: karikaid mängus ei ole.",
   "lt": "Draugiška dvikova: trofėjai nežaidžiami.",
-  "bg": "Приятелски дуел: без трофеи."
+  "bg": "Приятелски дуел: без трофеи.",
+  "zh-Hant": "友誼對決：不涉及獎盃。"
  },
  "duel.friend.offline": {
   "ar": "غير متصل حاليًا",
@@ -360,7 +370,8 @@
   "lv": "Pašlaik nav tiešsaistē",
   "et": "Pole praegu võrgus",
   "lt": "Šiuo metu neprisijungta",
-  "bg": "В момента не е на линия"
+  "bg": "В момента не е на линия",
+  "zh-Hant": "目前離線"
  },
  "duel.friend.online": {
   "ar": "متصل الآن",
@@ -393,7 +404,8 @@
   "lv": "Tiešsaistē",
   "et": "Praegu võrgus",
   "lt": "Prisijungta",
-  "bg": "На линия"
+  "bg": "На линия",
+  "zh-Hant": "目前在線上"
  },
  "duel.friend.ready": {
   "ar": "استعدّوا!",
@@ -426,7 +438,8 @@
   "lv": "Sagatavojies!",
   "et": "Valmistuge!",
   "lt": "Pasiruoškite!",
-  "bg": "Пригответе се!"
+  "bg": "Пригответе се!",
+  "zh-Hant": "準備好！"
  },
  "duel.friend.rematch": {
   "ar": "إعادة المبارزة",
@@ -459,7 +472,8 @@
   "lv": "Revanšs",
   "et": "Kordusduell",
   "lt": "Revanšas",
-  "bg": "Реванш"
+  "bg": "Реванш",
+  "zh-Hant": "再戰一局"
  },
  "duel.friend.title": {
   "ar": "مبارزة بين الأصدقاء",
@@ -492,7 +506,8 @@
   "lv": "Draudzīgs duelis",
   "et": "Sõprusduell",
   "lt": "Draugiška dvikova",
-  "bg": "Приятелски дуел"
+  "bg": "Приятелски дуел",
+  "zh-Hant": "友誼對決"
  },
  "duel.friend.unavailable": {
   "ar": "المبارزات غير متاحة بعد لدى ⁦@%@⁩",
@@ -525,7 +540,8 @@
   "lv": "@%@ vēl nevar spēlēt dueļus",
   "et": "@%@ ei saa veel duelle mängida",
   "lt": "@%@ dar neturi dvikovų",
-  "bg": "@%@ още няма дуели"
+  "bg": "@%@ още няма дуели",
+  "zh-Hant": "@%@ 還沒有開通對決"
  },
  "duel.friends.title": {
   "ar": "ترتيب الأصدقاء",
@@ -558,7 +574,8 @@
   "lv": "Draugu rezultāti",
   "et": "Sõprade edetabel",
   "lt": "Draugų lentelė",
-  "bg": "Класация на приятелите"
+  "bg": "Класация на приятелите",
+  "zh-Hant": "好友排行榜"
  },
  "duel.game.correct": {
   "ar": "إجابة صحيحة!",
@@ -591,7 +608,8 @@
   "lv": "Pareizi!",
   "et": "Õige!",
   "lt": "Teisingai!",
-  "bg": "Вярно!"
+  "bg": "Вярно!",
+  "zh-Hant": "正確！"
  },
  "duel.game.counter": {
   "ar": "السؤال %1$d / %2$d",
@@ -624,7 +642,8 @@
   "lv": "%1$d. jautājums no %2$d",
   "et": "%1$d. küsimus / %2$d",
   "lt": "Klausimas %1$d / %2$d",
-  "bg": "Въпрос %1$d / %2$d"
+  "bg": "Въпрос %1$d / %2$d",
+  "zh-Hant": "第 %1$d / %2$d 題"
  },
  "duel.game.lock": {
   "ar": "تأكيد",
@@ -657,7 +676,8 @@
   "lv": "Apstiprināt",
   "et": "Lukusta",
   "lt": "Patvirtinti",
-  "bg": "Отговори"
+  "bg": "Отговори",
+  "zh-Hant": "鎖定"
  },
  "duel.game.locked": {
   "ar": "تم تأكيد الإجابة",
@@ -690,7 +710,8 @@
   "lv": "Apstiprināts",
   "et": "Lukustatud",
   "lt": "Patvirtinta",
-  "bg": "Отговорът е приет"
+  "bg": "Отговорът е приет",
+  "zh-Hant": "已鎖定"
  },
  "duel.game.sliderAnswer": {
   "ar": "الإجابة: %@",
@@ -723,7 +744,8 @@
   "lv": "Atbilde: %@",
   "et": "Vastus: %@",
   "lt": "Atsakymas: %@",
-  "bg": "Отговор: %@"
+  "bg": "Отговор: %@",
+  "zh-Hant": "答案：%@"
  },
  "duel.game.sliderTheirs": {
   "ar": "⁦@%1$@⁩: %2$@",
@@ -756,7 +778,8 @@
   "lv": "@%1$@: %2$@",
   "et": "@%1$@: %2$@",
   "lt": "@%1$@: %2$@",
-  "bg": "@%1$@: %2$@"
+  "bg": "@%1$@: %2$@",
+  "zh-Hant": "@%1$@：%2$@"
  },
  "duel.game.sliderThem": {
   "ar": "إجابة ⁦@%@⁩ كانت أقرب",
@@ -789,7 +812,8 @@
   "lv": "@%@ bija tuvāk",
   "et": "@%@ oli lähemal",
   "lt": "@%@ atsakė tiksliau",
-  "bg": "@%@ е по-близо"
+  "bg": "@%@ е по-близо",
+  "zh-Hant": "@%@ 更接近"
  },
  "duel.game.sliderTie": {
   "ar": "تعادل: نقطة لكل لاعب",
@@ -822,7 +846,8 @@
   "lv": "Neizšķirts: katram pa punktam",
   "et": "Viik: kummalegi üks punkt",
   "lt": "Lygu: abiem po tašką",
-  "bg": "Равенство: по точка за двамата"
+  "bg": "Равенство: по точка за двамата",
+  "zh-Hant": "不分上下：各得一分"
  },
  "duel.game.sliderYou": {
   "ar": "كنت الأقرب!",
@@ -855,7 +880,8 @@
   "lv": "Tu biji tuvāk!",
   "et": "Sina olid lähemal!",
   "lt": "Tavo atsakymas tikslesnis!",
-  "bg": "Ти си по-близо!"
+  "bg": "Ти си по-близо!",
+  "zh-Hant": "你更接近！"
  },
  "duel.game.theyAnswered": {
   "ar": "وصلت إجابة ⁦@%@⁩",
@@ -888,7 +914,8 @@
   "lv": "@%@ atbildēja",
   "et": "@%@ on vastanud",
   "lt": "@%@ jau atsakė",
-  "bg": "@%@ отговори"
+  "bg": "@%@ отговори",
+  "zh-Hant": "@%@ 已作答"
  },
  "duel.game.timeUp": {
   "ar": "انتهى الوقت",
@@ -921,7 +948,8 @@
   "lv": "Laiks beidzies",
   "et": "Aeg läbi",
   "lt": "Laikas baigėsi",
-  "bg": "Времето изтече"
+  "bg": "Времето изтече",
+  "zh-Hant": "時間到"
  },
  "duel.game.waiting": {
   "ar": "في انتظار ⁦@%@⁩…",
@@ -954,7 +982,8 @@
   "lv": "Gaidām @%@…",
   "et": "Ootame mängijat @%@…",
   "lt": "Laukiame @%@…",
-  "bg": "Чакаме @%@…"
+  "bg": "Чакаме @%@…",
+  "zh-Hant": "正在等待 @%@……"
  },
  "duel.game.wrong": {
   "ar": "إجابة خاطئة",
@@ -987,7 +1016,8 @@
   "lv": "Nepareizi",
   "et": "Vale vastus",
   "lt": "Neteisingai",
-  "bg": "Грешен отговор"
+  "bg": "Грешен отговор",
+  "zh-Hant": "回答錯誤"
  },
  "duel.invite.banner": {
   "ar": "بانتظارك لخوض مبارزة",
@@ -1020,7 +1050,8 @@
   "lv": "izaicina tevi uz dueli",
   "et": "kutsub sind duellile",
   "lt": "kviečia tave į dvikovą",
-  "bg": "те предизвиква на дуел"
+  "bg": "те предизвиква на дуел",
+  "zh-Hant": "向你發起對決"
  },
  "duel.league.all": {
   "ar": "كل الدوريات",
@@ -1053,7 +1084,8 @@
   "lv": "Visas līgas",
   "et": "Kõik liigad",
   "lt": "Visos lygos",
-  "bg": "Всички лиги"
+  "bg": "Всички лиги",
+  "zh-Hant": "所有聯賽"
  },
  "duel.league.here": {
   "ar": "أنت هنا",
@@ -1086,7 +1118,8 @@
   "lv": "Tu esi šeit",
   "et": "Sina oled siin",
   "lt": "Tu esi čia",
-  "bg": "Тук си ти"
+  "bg": "Тук си ти",
+  "zh-Hant": "你在這裡"
  },
  "duel.league.name": {
   "ar": "دوري %@",
@@ -1119,7 +1152,8 @@
   "lv": "Līga „%@”",
   "et": "Liiga „%@”",
   "lt": "%@ lyga",
-  "bg": "Лига %@"
+  "bg": "Лига %@",
+  "zh-Hant": "%@聯賽"
  },
  "duel.league.position": {
   "ar": "الدوري %d",
@@ -1152,7 +1186,8 @@
   "lv": "%d. līga",
   "et": "%d. liiga",
   "lt": "%d lyga",
-  "bg": "Лига %d"
+  "bg": "Лига %d",
+  "zh-Hant": "第%d聯賽"
  },
  "duel.league.required": {
   "ar": "الكؤوس المطلوبة",
@@ -1185,7 +1220,8 @@
   "lv": "Vajadzīgās trofejas",
   "et": "Vajalikud karikad",
   "lt": "Reikia trofėjų",
-  "bg": "Нужни трофеи"
+  "bg": "Нужни трофеи",
+  "zh-Hant": "所需獎盃"
  },
  "duel.league.road": {
   "ar": "الدوريات",
@@ -1218,7 +1254,8 @@
   "lv": "Līgas",
   "et": "Liigad",
   "lt": "Lygos",
-  "bg": "Лиги"
+  "bg": "Лиги",
+  "zh-Hant": "聯賽"
  },
  "duel.league.toNext": {
   "ar": "بقي %1$d من الكؤوس لبلوغ %2$@",
@@ -1251,7 +1288,8 @@
   "lv": "Vēl %1$d trofejas, un tevi gaida %2$@",
   "et": "Järgmine: %2$@, veel %1$d karikat",
   "lt": "Toliau – %2$@. Trūksta trofėjų: %1$d",
-  "bg": "Още %1$d трофея до %2$@"
+  "bg": "Още %1$d трофея до %2$@",
+  "zh-Hant": "再獲得%1$d座獎盃即可進入%2$@"
  },
  "duel.league.top": {
   "ar": "أنت في أعلى دوري",
@@ -1284,7 +1322,8 @@
   "lv": "Tu esi augstākajā līgā",
   "et": "Oled kõrgeimas liigas",
   "lt": "Žaidi aukščiausioje lygoje",
-  "bg": "Ти си в най-високата лига"
+  "bg": "Ти си в най-високата лига",
+  "zh-Hant": "你已在最高聯賽"
  },
  "duel.league.yourTrophies": {
   "ar": "كؤوسك",
@@ -1317,7 +1356,8 @@
   "lv": "Tavas trofejas",
   "et": "Sinu karikad",
   "lt": "Tavo trofėjai",
-  "bg": "Твоите трофеи"
+  "bg": "Твоите трофеи",
+  "zh-Hant": "你的獎盃"
  },
  "duel.load.failed": {
   "ar": "تعذّر تحميل المبارزات. تحقّق من اتصالك.",
@@ -1350,7 +1390,8 @@
   "lv": "Neizdevās ielādēt dueļus. Pārbaudi savienojumu.",
   "et": "Duelle ei saanud laadida. Kontrolli ühendust.",
   "lt": "Nepavyko įkelti dvikovų. Patikrink ryšį.",
-  "bg": "Дуелите не се заредиха. Провери връзката си."
+  "bg": "Дуелите не се заредиха. Провери връзката си.",
+  "zh-Hant": "無法載入對決。請檢查網路連線。"
  },
  "duel.match.failed.body": {
   "ar": "تحقّق من اتصالك ثم أعد المحاولة.",
@@ -1383,7 +1424,8 @@
   "lv": "Pārbaudi savienojumu un mēģini vēlreiz.",
   "et": "Kontrolli ühendust ja proovi uuesti.",
   "lt": "Patikrink ryšį ir bandyk dar kartą.",
-  "bg": "Провери връзката си и опитай отново."
+  "bg": "Провери връзката си и опитай отново.",
+  "zh-Hant": "請檢查網路連線，然後重試。"
  },
  "duel.match.failed.title": {
   "ar": "لا يوجد خصم حاليًا",
@@ -1416,7 +1458,8 @@
   "lv": "Pašlaik nav pretinieku",
   "et": "Praegu pole vastast",
   "lt": "Šiuo metu varžovų nėra",
-  "bg": "В момента няма съперник"
+  "bg": "В момента няма съперник",
+  "zh-Hant": "暫時沒有對手"
  },
  "duel.match.found": {
   "ar": "وجدنا لك خصمًا!",
@@ -1449,7 +1492,8 @@
   "lv": "Pretinieks atrasts!",
   "et": "Vastane leitud!",
   "lt": "Varžovas rastas!",
-  "bg": "Има съперник!"
+  "bg": "Има съперник!",
+  "zh-Hant": "找到對手了！"
  },
  "duel.match.hint": {
   "ar": "20 سؤالًا. يفوز من يجمع أكثر الإجابات الصحيحة.",
@@ -1482,7 +1526,8 @@
   "lv": "20 jautājumi. Uzvar tas, kam vairāk pareizu atbilžu.",
   "et": "20 küsimust. Võidab see, kel on rohkem õigeid vastuseid.",
   "lt": "20 klausimų. Laimi tas, kas daugiau atsako teisingai.",
-  "bg": "20 въпроса. Печели този с най-много верни отговори."
+  "bg": "20 въпроса. Печели този с най-много верни отговори.",
+  "zh-Hant": "20道題。答對最多者獲勝。"
  },
  "duel.match.retry": {
   "ar": "إعادة المحاولة",
@@ -1515,7 +1560,8 @@
   "lv": "Mēģināt vēlreiz",
   "et": "Proovi uuesti",
   "lt": "Bandyti dar kartą",
-  "bg": "Опитай отново"
+  "bg": "Опитай отново",
+  "zh-Hant": "再試一次"
  },
  "duel.match.searching": {
   "ar": "جارٍ البحث عن خصم…",
@@ -1548,7 +1594,8 @@
   "lv": "Meklējam pretinieku…",
   "et": "Otsime vastast…",
   "lt": "Ieškome varžovo…",
-  "bg": "Търсим съперник…"
+  "bg": "Търсим съперник…",
+  "zh-Hant": "正在尋找對手……"
  },
  "duel.match.searching.body": {
   "ar": "نبحث عن لاعب في مستواك.",
@@ -1581,7 +1628,8 @@
   "lv": "Meklējam spēlētāju tavā līmenī.",
   "et": "Otsime sinu tasemel mängijat.",
   "lt": "Ieškome tavo lygio žaidėjo.",
-  "bg": "Намираме играч на твоето ниво."
+  "bg": "Намираме играч на твоето ниво.",
+  "zh-Hant": "正在尋找與你實力相當的玩家。"
  },
  "duel.play": {
   "ar": "ابحث عن خصم",
@@ -1614,7 +1662,8 @@
   "lv": "Atrast pretinieku",
   "et": "Leia vastane",
   "lt": "Rasti varžovą",
-  "bg": "Намери съперник"
+  "bg": "Намери съперник",
+  "zh-Hant": "尋找對手"
  },
  "duel.play.caption": {
   "ar": "20 سؤالًا · نحو 4 دقائق",
@@ -1647,7 +1696,8 @@
   "lv": "20 jautājumi · apmēram 4 minūtes",
   "et": "20 küsimust · umbes 4 minutit",
   "lt": "20 klausimų · apie 4 minutes",
-  "bg": "20 въпроса · около 4 минути"
+  "bg": "20 въпроса · около 4 минути",
+  "zh-Hant": "20道題 · 約4分鐘"
  },
  "duel.promotion.continue": {
   "ar": "متابعة",
@@ -1680,7 +1730,8 @@
   "lv": "Turpināt",
   "et": "Jätka",
   "lt": "Tęsti",
-  "bg": "Продължи"
+  "bg": "Продължи",
+  "zh-Hant": "繼續"
  },
  "duel.promotion.title": {
   "ar": "دوري جديد",
@@ -1713,7 +1764,8 @@
   "lv": "Jauna līga",
   "et": "Uus liiga",
   "lt": "Nauja lyga",
-  "bg": "Нова лига"
+  "bg": "Нова лига",
+  "zh-Hant": "新聯賽"
  },
  "duel.quit.body": {
   "ar": "المغادرة الآن تُحتسب هزيمة.",
@@ -1746,7 +1798,8 @@
   "lv": "Ja tagad aiziesi, tas būs zaudējums.",
   "et": "Kui praegu lahkud, loetakse see kaotuseks.",
   "lt": "Jei dabar išeisi, tai bus įskaityta kaip pralaimėjimas.",
-  "bg": "Ако излезеш сега, това се брои за загуба."
+  "bg": "Ако излезеш сега, това се брои за загуба.",
+  "zh-Hant": "現在離開就算輸。"
  },
  "duel.quit.confirm": {
   "ar": "مغادرة",
@@ -1779,7 +1832,8 @@
   "lv": "Pamest",
   "et": "Lahku",
   "lt": "Išeiti",
-  "bg": "Излез"
+  "bg": "Излез",
+  "zh-Hant": "離開"
  },
  "duel.quit.stay": {
   "ar": "متابعة المبارزة",
@@ -1812,7 +1866,8 @@
   "lv": "Turpināt spēli",
   "et": "Mängi edasi",
   "lt": "Žaisti toliau",
-  "bg": "Продължи играта"
+  "bg": "Продължи играта",
+  "zh-Hant": "繼續對決"
  },
  "duel.quit.title": {
   "ar": "هل تريد مغادرة المبارزة؟",
@@ -1845,7 +1900,8 @@
   "lv": "Vai pamest dueli?",
   "et": "Kas lahkuda duellist?",
   "lt": "Palikti dvikovą?",
-  "bg": "Да излезеш от дуела?"
+  "bg": "Да излезеш от дуела?",
+  "zh-Hant": "離開對決？"
  },
  "duel.recent.less": {
   "ar": "عرض أقل",
@@ -1878,7 +1934,8 @@
   "lv": "Rādīt mazāk",
   "et": "Näita vähem",
   "lt": "Rodyti mažiau",
-  "bg": "Виж по-малко"
+  "bg": "Виж по-малко",
+  "zh-Hant": "收起"
  },
  "duel.recent.more": {
   "ar": "عرض المزيد",
@@ -1911,7 +1968,8 @@
   "lv": "Rādīt vairāk",
   "et": "Näita rohkem",
   "lt": "Rodyti daugiau",
-  "bg": "Виж още"
+  "bg": "Виж още",
+  "zh-Hant": "查看更多"
  },
  "duel.recent.title": {
   "ar": "آخر المبارزات",
@@ -1944,7 +2002,8 @@
   "lv": "Pēdējie dueļi",
   "et": "Viimased duellid",
   "lt": "Paskutinės dvikovos",
-  "bg": "Последни дуели"
+  "bg": "Последни дуели",
+  "zh-Hant": "最近對決"
  },
  "duel.result.abandoned": {
   "ar": "انسحاب من المبارزة",
@@ -1977,7 +2036,8 @@
   "lv": "Duelis pamests",
   "et": "Duell katkestatud",
   "lt": "Dvikova nutraukta",
-  "bg": "Прекъснат дуел"
+  "bg": "Прекъснат дуел",
+  "zh-Hant": "對決已放棄"
  },
  "duel.result.again": {
   "ar": "العب مجددًا",
@@ -2010,7 +2070,8 @@
   "lv": "Spēlēt vēlreiz",
   "et": "Mängi uuesti",
   "lt": "Žaisti dar kartą",
-  "bg": "Играй пак"
+  "bg": "Играй пак",
+  "zh-Hant": "再玩一次"
  },
  "duel.result.defeat": {
   "ar": "هزيمة",
@@ -2043,7 +2104,8 @@
   "lv": "Zaudējums",
   "et": "Kaotus",
   "lt": "Pralaimėjimas",
-  "bg": "Загуба"
+  "bg": "Загуба",
+  "zh-Hant": "失敗"
  },
  "duel.result.done": {
   "ar": "إنهاء",
@@ -2076,7 +2138,8 @@
   "lv": "Gatavs",
   "et": "Valmis",
   "lt": "Baigti",
-  "bg": "Готово"
+  "bg": "Готово",
+  "zh-Hant": "完成"
  },
  "duel.result.draw": {
   "ar": "تعادل",
@@ -2109,7 +2172,8 @@
   "lv": "Neizšķirts",
   "et": "Viik",
   "lt": "Lygiosios",
-  "bg": "Равенство"
+  "bg": "Равенство",
+  "zh-Hant": "平手"
  },
  "duel.result.suddenDeath": {
   "ar": "حُسمت بالموت المفاجئ",
@@ -2142,7 +2206,8 @@
   "lv": "Izšķīra papildu jautājums",
   "et": "Otsustas äkksurm",
   "lt": "Nulėmė papildomas klausimas",
-  "bg": "Решен с последния въпрос"
+  "bg": "Решен с последния въпрос",
+  "zh-Hant": "延長賽分出勝負"
  },
  "duel.result.syncFailed": {
   "ar": "تعذّر حفظ النتيجة. ستُرسل فور عودة الاتصال.",
@@ -2175,7 +2240,8 @@
   "lv": "Rezultātu neizdevās saglabāt. Tas tiks nosūtīts, tiklīdz atjaunosies savienojums.",
   "et": "Tulemust ei saanud salvestada. See saadetakse kohe, kui oled jälle võrgus.",
   "lt": "Rezultato išsaugoti nepavyko. Išsiųsime jį, kai tik atsiras ryšys.",
-  "bg": "Резултатът не беше запазен. Ще го изпратим, щом отново има връзка."
+  "bg": "Резултатът не беше запазен. Ще го изпратим, щом отново има връзка.",
+  "zh-Hant": "結果未能儲存。你恢復連線後會立即傳送。"
  },
  "duel.result.victory": {
   "ar": "انتصار!",
@@ -2208,7 +2274,8 @@
   "lv": "Uzvara!",
   "et": "Võit!",
   "lt": "Pergalė!",
-  "bg": "Победа!"
+  "bg": "Победа!",
+  "zh-Hant": "勝利！"
  },
  "duel.review.noAnswer": {
   "ar": "لا إجابة",
@@ -2241,7 +2308,8 @@
   "lv": "Nav atbildes",
   "et": "Vastust pole",
   "lt": "Nėra atsakymo",
-  "bg": "Без отговор"
+  "bg": "Без отговор",
+  "zh-Hant": "未作答"
  },
  "duel.review.open": {
   "ar": "مراجعة الأسئلة",
@@ -2274,7 +2342,8 @@
   "lv": "Pārskatīt jautājumus",
   "et": "Vaata küsimused üle",
   "lt": "Peržiūrėti klausimus",
-  "bg": "Прегледай въпросите"
+  "bg": "Прегледай въпросите",
+  "zh-Hant": "回顧題目"
  },
  "duel.round.of": {
   "ar": "الجولة %1$d من %2$d",
@@ -2307,7 +2376,8 @@
   "lv": "%1$d. kārta no %2$d",
   "et": "%1$d. voor %2$d-st",
   "lt": "%1$d raundas iš %2$d",
-  "bg": "Рунд %1$d от %2$d"
+  "bg": "Рунд %1$d от %2$d",
+  "zh-Hant": "第%1$d輪/共%2$d輪"
  },
  "duel.round.pick.theirChoice": {
   "ar": "اختيار ⁦@%@⁩",
@@ -2340,7 +2410,8 @@
   "lv": "Izvēlējās @%@",
   "et": "@%@ valik",
   "lt": "@%@ renkasi:",
-  "bg": "@%@ избира:"
+  "bg": "@%@ избира:",
+  "zh-Hant": "@%@ 選的主題"
  },
  "duel.round.pick.theirs": {
   "ar": "في انتظار اختيار ⁦@%@⁩ للمادة…",
@@ -2373,7 +2444,8 @@
   "lv": "@%@ izvēlas tematu…",
   "et": "@%@ valib teemat…",
   "lt": "@%@ renkasi sritį…",
-  "bg": "@%@ избира тема…"
+  "bg": "@%@ избира тема…",
+  "zh-Hant": "@%@ 正在選擇主題……"
  },
  "duel.round.pick.title": {
   "ar": "اختر المادة",
@@ -2406,7 +2478,8 @@
   "lv": "Izvēlies tematu",
   "et": "Vali teema",
   "lt": "Pasirink sritį",
-  "bg": "Избери тема"
+  "bg": "Избери тема",
+  "zh-Hant": "選擇主題"
  },
  "duel.round.short": {
   "ar": "ج%d",
@@ -2439,7 +2512,8 @@
   "lv": "K%d",
   "et": "V%d",
   "lt": "R%d",
-  "bg": "Р%d"
+  "bg": "Р%d",
+  "zh-Hant": "第%d輪"
  },
  "duel.round.sprint.body": {
   "ar": "الوقت قصير: أجب بسرعة!",
@@ -2472,7 +2546,8 @@
   "lv": "Maz laika: atbildi ātri!",
   "et": "Vähe aega: vasta kiiresti!",
   "lt": "Laiko mažai: atsakyk greitai!",
-  "bg": "Малко време: отговаряй бързо!"
+  "bg": "Малко време: отговаряй бързо!",
+  "zh-Hant": "計時很短：快速作答！"
  },
  "duel.round.sprint.title": {
   "ar": "جولة السرعة الأخيرة",
@@ -2505,7 +2580,8 @@
   "lv": "Fināla sprints",
   "et": "Lõpuspurt",
   "lt": "Finišo spurtas",
-  "bg": "Финален спринт"
+  "bg": "Финален спринт",
+  "zh-Hant": "最後衝刺"
  },
  "duel.round.title": {
   "ar": "الجولة %d",
@@ -2538,7 +2614,8 @@
   "lv": "%d. kārta",
   "et": "%d. voor",
   "lt": "%d raundas",
-  "bg": "Рунд %d"
+  "bg": "Рунд %d",
+  "zh-Hant": "第%d輪"
  },
  "duel.stats.best": {
   "ar": "أعلى عدد من الكؤوس",
@@ -2571,7 +2648,8 @@
   "lv": "Trofeju rekords",
   "et": "Karikarekord",
   "lt": "Trofėjų rekordas",
-  "bg": "Рекорд по трофеи"
+  "bg": "Рекорд по трофеи",
+  "zh-Hant": "最高獎盃"
  },
  "duel.stats.bestStreak": {
   "ar": "أفضل سلسلة",
@@ -2604,7 +2682,8 @@
   "lv": "Garākā sērija",
   "et": "Parim seeria",
   "lt": "Geriausia serija",
-  "bg": "Най-дълга серия"
+  "bg": "Най-дълга серия",
+  "zh-Hant": "最長連勝"
  },
  "duel.stats.empty": {
   "ar": "العب أول مبارزة لك لترى إحصاءاتك.",
@@ -2637,7 +2716,8 @@
   "lv": "Izspēlē pirmo dueli, lai redzētu statistiku.",
   "et": "Mängi oma esimene duell, et näha statistikat.",
   "lt": "Sužaisk pirmąją dvikovą ir pamatysi savo statistiką.",
-  "bg": "Изиграй първия си дуел, за да видиш статистиката си."
+  "bg": "Изиграй първия си дуел, за да видиш статистиката си.",
+  "zh-Hant": "完成你的第一場對決，即可查看統計。"
  },
  "duel.stats.games": {
   "ar": "مبارزات",
@@ -2670,7 +2750,8 @@
   "lv": "Dueļi",
   "et": "Duellid",
   "lt": "Dvikovos",
-  "bg": "Дуели"
+  "bg": "Дуели",
+  "zh-Hant": "對決"
  },
  "duel.stats.losses": {
   "ar": "هزائم",
@@ -2703,7 +2784,8 @@
   "lv": "Zaudējumi",
   "et": "Kaotused",
   "lt": "Pralaimėjimai",
-  "bg": "Загуби"
+  "bg": "Загуби",
+  "zh-Hant": "負"
  },
  "duel.stats.streak": {
   "ar": "انتصارات متتالية",
@@ -2736,7 +2818,8 @@
   "lv": "Uzvaras pēc kārtas",
   "et": "Võiduseeria",
   "lt": "Pergalių serija",
-  "bg": "Поредни победи"
+  "bg": "Поредни победи",
+  "zh-Hant": "連勝"
  },
  "duel.stats.title": {
   "ar": "الإحصائيات",
@@ -2769,7 +2852,8 @@
   "lv": "Statistika",
   "et": "Statistika",
   "lt": "Statistika",
-  "bg": "Статистика"
+  "bg": "Статистика",
+  "zh-Hant": "統計"
  },
  "duel.stats.winRate": {
   "ar": "نسبة الفوز",
@@ -2802,7 +2886,8 @@
   "lv": "Uzvaru īpatsvars",
   "et": "Võiduprotsent",
   "lt": "Laimėta",
-  "bg": "Дял на победите"
+  "bg": "Дял на победите",
+  "zh-Hant": "勝率"
  },
  "duel.stats.wins": {
   "ar": "انتصارات",
@@ -2835,7 +2920,8 @@
   "lv": "Uzvaras",
   "et": "Võidud",
   "lt": "Pergalės",
-  "bg": "Победи"
+  "bg": "Победи",
+  "zh-Hant": "勝"
  },
  "duel.suddenDeath.body": {
   "ar": "%1$d – %2$d. سؤال أخير: الأقرب إلى الإجابة يفوز.",
@@ -2868,7 +2954,8 @@
   "lv": "%1$d – %2$d. Pēdējais jautājums: uzvar tuvākā atbilde.",
   "et": "%1$d – %2$d. Üks viimane küsimus: võidab lähim vastus.",
   "lt": "%1$d – %2$d. Paskutinis klausimas: laimi tiksliausias atsakymas.",
-  "bg": "%1$d – %2$d. Един последен въпрос: печели най-близкият отговор."
+  "bg": "%1$d – %2$d. Един последен въпрос: печели най-близкият отговор.",
+  "zh-Hant": "%1$d – %2$d。最後一題：最接近的答案獲勝。"
  },
  "duel.suddenDeath.title": {
   "ar": "الموت المفاجئ",
@@ -2901,7 +2988,8 @@
   "lv": "Izšķirošais jautājums",
   "et": "Äkksurm",
   "lt": "Papildomas klausimas",
-  "bg": "Внезапна смърт"
+  "bg": "Внезапна смърт",
+  "zh-Hant": "延長賽"
  },
  "duel.trophies.count": {
   "ar": "الكؤوس: %d",
@@ -2934,7 +3022,8 @@
   "lv": "%d trofejas",
   "et": "%d karikat",
   "lt": "Trofėjai: %d",
-  "bg": "%d трофея"
+  "bg": "%d трофея",
+  "zh-Hant": "%d座獎盃"
  },
  "duel.trophies.title": {
   "ar": "الكؤوس",
@@ -2967,7 +3056,8 @@
   "lv": "Trofejas",
   "et": "Karikad",
   "lt": "Trofėjai",
-  "bg": "Трофеи"
+  "bg": "Трофеи",
+  "zh-Hant": "獎盃"
  },
  "duel.verdict.leading": {
   "ar": "التقدّم لك %1$d–%2$d",
@@ -3000,7 +3090,8 @@
   "lv": "tu esi vadībā ar %1$d–%2$d",
   "et": "sina juhid %1$d–%2$d",
   "lt": "tu pirmauji %1$d : %2$d",
-  "bg": "водиш с %1$d:%2$d"
+  "bg": "водиш с %1$d:%2$d",
+  "zh-Hant": "你以%1$d–%2$d領先"
  },
  "duel.verdict.point": {
   "ar": "+1 نقطة",
@@ -3033,7 +3124,8 @@
   "lv": "+1 punkts",
   "et": "+1 punkt",
   "lt": "+1 taškas",
-  "bg": "+1 точка"
+  "bg": "+1 точка",
+  "zh-Hant": "+1分"
  },
  "duel.verdict.tied": {
   "ar": "تعادل %1$d–%1$d",
@@ -3066,7 +3158,8 @@
   "lv": "neizšķirts, katram %1$d",
   "et": "viik, mõlemal %1$d",
   "lt": "lygu, po %1$d",
-  "bg": "равенство %1$d:%1$d"
+  "bg": "равенство %1$d:%1$d",
+  "zh-Hant": "%1$d平"
  },
  "duel.verdict.trailing": {
   "ar": "التقدّم لـ ⁦@%1$@⁩ %2$d–%3$d",
@@ -3099,7 +3192,8 @@
   "lv": "@%1$@ ir vadībā ar %2$d–%3$d",
   "et": "@%1$@ juhib %2$d–%3$d",
   "lt": "@%1$@ pirmauja %2$d : %3$d",
-  "bg": "@%1$@ води с %2$d:%3$d"
+  "bg": "@%1$@ води с %2$d:%3$d",
+  "zh-Hant": "@%1$@ 以%2$d–%3$d領先"
  },
  "duel.you": {
   "ar": "أنت",
@@ -3132,7 +3226,8 @@
   "lv": "Tu",
   "et": "Sina",
   "lt": "Tu",
-  "bg": "Ти"
+  "bg": "Ти",
+  "zh-Hant": "你"
  },
  "elevateProfile.back": {
   "ar": "رجوع",
@@ -3165,7 +3260,8 @@
   "lv": "Atpakaļ",
   "et": "Tagasi",
   "lt": "Atgal",
-  "bg": "Назад"
+  "bg": "Назад",
+  "zh-Hant": "返回"
  },
  "friends.add.requestSubtitle": {
   "ar": "أدخل @ صديقك: سيصله طلب ليقبله.",
@@ -3198,7 +3294,8 @@
   "lv": "Ievadi sava drauga lietotājvārdu. Atliks tikai sagaidīt apstiprinājumu.",
   "et": "Sisesta oma sõbra kasutajanimi. Ta saab kutse, mille saab vastu võtta.",
   "lt": "Įrašyk draugo naudotojo vardą. Draugas gaus kvietimą, kurį galės priimti.",
-  "bg": "Въведи потребителското име на своя приятел. Ще получи покана, която да приеме."
+  "bg": "Въведи потребителското име на своя приятел. Ще получи покана, която да приеме.",
+  "zh-Hant": "輸入好友的使用者名稱。對方會收到一個待接受的邀請。"
  },
  "friends.add.title": {
   "ar": "إضافة صديق",
@@ -3231,7 +3328,8 @@
   "lv": "Pievienot draugu",
   "et": "Lisa sõber",
   "lt": "Pridėti draugą",
-  "bg": "Добави приятел"
+  "bg": "Добави приятел",
+  "zh-Hant": "加好友"
  },
  "friends.error.alreadyFriends": {
   "ar": "أنتما صديقان بالفعل.",
@@ -3264,7 +3362,8 @@
   "lv": "Jūs jau esat draugi.",
   "et": "Olete juba sõbrad.",
   "lt": "Jūs jau draugai.",
-  "bg": "Вече сте приятели."
+  "bg": "Вече сте приятели.",
+  "zh-Hant": "你們已經是好友了。"
  },
  "friends.error.cannotAddSelf": {
   "ar": "لا يمكنك إضافة نفسك.",
@@ -3297,7 +3396,8 @@
   "lv": "Sevi pievienot nevar.",
   "et": "Iseennast ei saa lisada.",
   "lt": "Savęs pridėti negalima.",
-  "bg": "Не можеш да добавиш себе си."
+  "bg": "Не можеш да добавиш себе си.",
+  "zh-Hant": "不能加自己為好友。"
  },
  "friends.error.generic": {
   "ar": "حدث خطأ ما. حاول ثانية.",
@@ -3330,7 +3430,8 @@
   "lv": "Kaut kas nogāja greizi. Mēģini vēlreiz.",
   "et": "Midagi läks valesti. Proovi uuesti.",
   "lt": "Kažkas nepavyko. Bandyk dar kartą.",
-  "bg": "Нещо се обърка. Опитай отново."
+  "bg": "Нещо се обърка. Опитай отново.",
+  "zh-Hant": "出了點問題。請重試。"
  },
  "friends.error.handleNotAllowed": {
   "ar": "هذا @ غير مسموح به. اختر غيره.",
@@ -3363,7 +3464,8 @@
   "lv": "Šis lietotājvārds nav atļauts. Izvēlies citu.",
   "et": "See kasutajanimi pole lubatud. Vali mõni teine.",
   "lt": "Šis naudotojo vardas neleidžiamas. Pasirink kitą.",
-  "bg": "Това потребителско име не е позволено. Избери друго."
+  "bg": "Това потребителско име не е позволено. Избери друго.",
+  "zh-Hant": "這個使用者名稱不可用。請換一個。"
  },
  "friends.error.handleTaken": {
   "ar": "هذا @ مستخدم من قبل.",
@@ -3396,7 +3498,8 @@
   "lv": "Šis lietotājvārds jau ir aizņemts.",
   "et": "See kasutajanimi on juba võetud.",
   "lt": "Šis naudotojo vardas jau užimtas.",
-  "bg": "Това потребителско име вече е заето."
+  "bg": "Това потребителско име вече е заето.",
+  "zh-Hant": "這個使用者名稱已被佔用。"
  },
  "friends.error.invalidHandle": {
   "ar": "هذا @ غير صالح.",
@@ -3429,7 +3532,8 @@
   "lv": "Šis lietotājvārds nav derīgs.",
   "et": "See kasutajanimi ei sobi.",
   "lt": "Šis naudotojo vardas netinkamas.",
-  "bg": "Това потребителско име не е валидно."
+  "bg": "Това потребителско име не е валидно.",
+  "zh-Hant": "這個使用者名稱無效。"
  },
  "friends.error.notFriends": {
   "ar": "لستما صديقين.",
@@ -3462,7 +3566,8 @@
   "lv": "Jūs neesat draugi.",
   "et": "Te pole sõbrad.",
   "lt": "Jūs nesate draugai.",
-  "bg": "Не сте приятели."
+  "bg": "Не сте приятели.",
+  "zh-Hant": "你們還不是好友。"
  },
  "friends.error.notSignedIn": {
   "ar": "سجّل الدخول للمتابعة.",
@@ -3495,7 +3600,8 @@
   "lv": "Pieslēdzies, lai turpinātu.",
   "et": "Jätkamiseks logi sisse.",
   "lt": "Prisijunk, kad tęstum.",
-  "bg": "Влез, за да продължиш."
+  "bg": "Влез, за да продължиш.",
+  "zh-Hant": "請登入後繼續。"
  },
  "friends.error.requestAlreadySent": {
   "ar": "أُرسل الطلب من قبل.",
@@ -3528,7 +3634,8 @@
   "lv": "Uzaicinājums jau nosūtīts.",
   "et": "Kutse on juba saadetud.",
   "lt": "Kvietimas jau išsiųstas.",
-  "bg": "Поканата вече е изпратена."
+  "bg": "Поканата вече е изпратена.",
+  "zh-Hant": "邀請已送出。"
  },
  "friends.error.requestNotFound": {
   "ar": "لم يعد هذا الطلب متاحًا.",
@@ -3561,7 +3668,8 @@
   "lv": "Šis uzaicinājums vairs nav pieejams.",
   "et": "See kutse pole enam saadaval.",
   "lt": "Šis kvietimas nebegalioja.",
-  "bg": "Тази покана вече не е налична."
+  "bg": "Тази покана вече не е налична.",
+  "zh-Hant": "此邀請已失效。"
  },
  "friends.error.userNotFound": {
   "ar": "لا يوجد مستخدم بهذا @.",
@@ -3594,7 +3702,8 @@
   "lv": "Nav lietotāja ar šādu lietotājvārdu.",
   "et": "Sellise nimega kasutajat pole.",
   "lt": "Naudotojo tokiu vardu nėra.",
-  "bg": "Няма потребител с това име."
+  "bg": "Няма потребител с това име.",
+  "zh-Hant": "找不到這個使用者名稱。"
  },
  "friends.handle.edit.subtitle": {
   "ar": "يتيح @ الخاص بك لأصدقائك العثور عليك.",
@@ -3627,7 +3736,8 @@
   "lv": "Pēc lietotājvārda draugi var tevi atrast.",
   "et": "Kasutajanime järgi leiavad sõbrad su üles.",
   "lt": "Pagal naudotojo vardą tave randa draugai.",
-  "bg": "По потребителското име приятелите ще те намират."
+  "bg": "По потребителското име приятелите ще те намират.",
+  "zh-Hant": "好友可以透過你的使用者名稱找到你。"
  },
  "friends.handle.edit.title": {
   "ar": "تعديل @ الخاص بك",
@@ -3660,7 +3770,8 @@
   "lv": "Mainīt lietotājvārdu",
   "et": "Muuda kasutajanime",
   "lt": "Keisti naudotojo vardą",
-  "bg": "Смени потребителското си име"
+  "bg": "Смени потребителското си име",
+  "zh-Hant": "編輯使用者名稱"
  },
  "friends.handle.placeholder": {
   "ar": "اسم المستخدم",
@@ -3693,7 +3804,8 @@
   "lv": "lietotājvārds",
   "et": "kasutajanimi",
   "lt": "naudotojo vardas",
-  "bg": "потребителско име"
+  "bg": "потребителско име",
+  "zh-Hant": "使用者名稱"
  },
  "friends.handle.rules": {
   "ar": "من 3 إلى 20 رمزًا، حروف وأرقام فقط، ويبدأ بحرف.",
@@ -3726,7 +3838,8 @@
   "lv": "3–20 rakstzīmes, tikai burti un cipari, sākumā burts.",
   "et": "3–20 märki, ainult tähed ja numbrid, algab tähega.",
   "lt": "3–20 ženklų, tik raidės ir skaitmenys, pirmasis ženklas – raidė.",
-  "bg": "3 – 20 знака, само букви и цифри, започва с буква."
+  "bg": "3 – 20 знака, само букви и цифри, започва с буква.",
+  "zh-Hant": "3-20個字元，僅限字母和數字，須以字母開頭。"
  },
  "friends.handle.save": {
   "ar": "حفظ",
@@ -3759,7 +3872,8 @@
   "lv": "Saglabāt",
   "et": "Salvesta",
   "lt": "Įrašyti",
-  "bg": "Запази"
+  "bg": "Запази",
+  "zh-Hant": "儲存"
  },
  "friends.lastSeen": {
   "ar": "آخر ظهور %@",
@@ -3792,7 +3906,8 @@
   "lv": "Pēdējoreiz tiešsaistē %@",
   "et": "Viimati nähtud: %@",
   "lt": "Paskutinį kartą matyta: %@",
-  "bg": "На линия %@"
+  "bg": "На линия %@",
+  "zh-Hant": "上次上線：%@"
  },
  "friends.remove": {
   "ar": "إزالة من الأصدقاء",
@@ -3825,7 +3940,8 @@
   "lv": "Noņemt draugu",
   "et": "Eemalda sõber",
   "lt": "Pašalinti iš draugų",
-  "bg": "Премахни от приятели"
+  "bg": "Премахни от приятели",
+  "zh-Hant": "刪除好友"
  },
  "friends.remove.confirm": {
   "ar": "إزالة",
@@ -3858,7 +3974,8 @@
   "lv": "Noņemt",
   "et": "Eemalda",
   "lt": "Pašalinti",
-  "bg": "Премахни"
+  "bg": "Премахни",
+  "zh-Hant": "刪除"
  },
  "friends.remove.message": {
   "ar": "يمكنك إضافته مرة أخرى لاحقًا باستخدام @ الخاص به.",
@@ -3891,7 +4008,8 @@
   "lv": "Vēlāk to varēsi pievienot vēlreiz pēc lietotājvārda.",
   "et": "Saad ta hiljem kasutajanime järgi uuesti lisada.",
   "lt": "Vėliau galėsi vėl pridėti pagal naudotojo vardą.",
-  "bg": "По-късно можеш пак да добавиш този приятел по потребителското му име."
+  "bg": "По-късно можеш пак да добавиш този приятел по потребителското му име.",
+  "zh-Hant": "之後可以用對方的使用者名稱再次加入。"
  },
  "friends.remove.title": {
   "ar": "هل تريد إزالة هذا الصديق؟",
@@ -3924,7 +4042,8 @@
   "lv": "Vai noņemt šo draugu?",
   "et": "Kas eemaldada see sõber?",
   "lt": "Pašalinti šį draugą?",
-  "bg": "Да премахнем ли този приятел?"
+  "bg": "Да премахнем ли този приятел?",
+  "zh-Hant": "刪除這位好友？"
  },
  "friends.request.autoAccepted": {
   "ar": "أصبحتما صديقين الآن!",
@@ -3957,7 +4076,8 @@
   "lv": "Tagad jūs esat draugi!",
   "et": "Nüüd olete sõbrad!",
   "lt": "Dabar jūs draugai!",
-  "bg": "Вече сте приятели!"
+  "bg": "Вече сте приятели!",
+  "zh-Hant": "你們現在是好友了！"
  },
  "friends.request.send": {
   "ar": "إرسال الطلب",
@@ -3990,7 +4110,8 @@
   "lv": "Nosūtīt uzaicinājumu",
   "et": "Saada kutse",
   "lt": "Siųsti kvietimą",
-  "bg": "Изпрати покана"
+  "bg": "Изпрати покана",
+  "zh-Hant": "送出邀請"
  },
  "friends.request.sent": {
   "ar": "أُرسل الطلب!",
@@ -4023,7 +4144,8 @@
   "lv": "Uzaicinājums nosūtīts!",
   "et": "Kutse saadetud!",
   "lt": "Kvietimas išsiųstas!",
-  "bg": "Поканата е изпратена!"
+  "bg": "Поканата е изпратена!",
+  "zh-Hant": "邀請已送出！"
  },
  "friends.requests.accept": {
   "ar": "قبول",
@@ -4056,7 +4178,8 @@
   "lv": "Pieņemt",
   "et": "Võta vastu",
   "lt": "Priimti",
-  "bg": "Приеми"
+  "bg": "Приеми",
+  "zh-Hant": "接受"
  },
  "friends.requests.decline": {
   "ar": "رفض",
@@ -4089,7 +4212,8 @@
   "lv": "Noraidīt",
   "et": "Keeldu",
   "lt": "Atmesti",
-  "bg": "Откажи"
+  "bg": "Откажи",
+  "zh-Hant": "拒絕"
  },
  "friends.requests.title": {
   "ar": "الطلبات الواردة",
@@ -4122,7 +4246,8 @@
   "lv": "DRAUDZĪBAS UZAICINĀJUMI",
   "et": "SÕBRAKUTSED",
   "lt": "GAUTI KVIETIMAI",
-  "bg": "ПОКАНИ ЗА ПРИЯТЕЛСТВО"
+  "bg": "ПОКАНИ ЗА ПРИЯТЕЛСТВО",
+  "zh-Hant": "好友邀請"
  },
  "friends.stats.streak": {
   "ar": "السلسلة",
@@ -4155,7 +4280,8 @@
   "lv": "Sērija",
   "et": "Seeria",
   "lt": "Serija",
-  "bg": "Серия"
+  "bg": "Серия",
+  "zh-Hant": "連續天數"
  },
  "friends.you": {
   "ar": "أنت",
@@ -4188,7 +4314,8 @@
   "lv": "Tu",
   "et": "Sina",
   "lt": "Tu",
-  "bg": "Ти"
+  "bg": "Ти",
+  "zh-Hant": "你"
  },
  "profile.friendLink.title": {
   "ar": "إضافة ⁦@%@⁩ كصديق؟",
@@ -4221,7 +4348,8 @@
   "lv": "Vai pievienot draugiem @%@?",
   "et": "Kas lisada @%@ sõbraks?",
   "lt": "Pridėti @%@ prie draugų?",
-  "bg": "Да добавим ли @%@ като приятел?"
+  "bg": "Да добавим ли @%@ като приятел?",
+  "zh-Hant": "加 @%@ 為好友？"
  },
  "profile.qr.camera.denied.body": {
   "ar": "اسمح بالوصول إلى الكاميرا من الإعدادات لمسح رمز.",
@@ -4254,7 +4382,8 @@
   "lv": "Lai skenētu kodu, iestatījumos atļauj piekļuvi kamerai.",
   "et": "Koodi skannimiseks luba seadetes kaamera kasutamine.",
   "lt": "Kad galėtum nuskaityti kodą, nustatymuose leisk naudoti kamerą.",
-  "bg": "Разреши достъпа до камерата в Настройки, за да сканираш код."
+  "bg": "Разреши достъпа до камерата в Настройки, за да сканираш код.",
+  "zh-Hant": "請在「設定」中允許取用相機，以便掃描 QR Code。"
  },
  "profile.qr.camera.denied.title": {
   "ar": "الوصول إلى الكاميرا متوقف",
@@ -4287,7 +4416,8 @@
   "lv": "Piekļuve kamerai ir izslēgta",
   "et": "Kaamera kasutamine pole lubatud",
   "lt": "Prieiga prie kameros išjungta",
-  "bg": "Достъпът до камерата е изключен"
+  "bg": "Достъпът до камерата е изключен",
+  "zh-Hant": "相機權限已關閉"
  },
  "profile.qr.camera.unavailable": {
   "ar": "لا توجد كاميرا متاحة على هذا الجهاز.",
@@ -4320,7 +4450,8 @@
   "lv": "Šajā ierīcē kamera nav pieejama.",
   "et": "Selles seadmes pole kaamerat.",
   "lt": "Šiame įrenginyje kameros nėra.",
-  "bg": "На това устройство няма достъпна камера."
+  "bg": "На това устройство няма достъпна камера.",
+  "zh-Hant": "此裝置沒有可用的相機。"
  },
  "profile.qr.invalid": {
   "ar": "هذا ليس رمز صديق من Bovary.",
@@ -4353,7 +4484,8 @@
   "lv": "Šis nav Bovary drauga kods.",
   "et": "See pole Bovary sõbrakood.",
   "lt": "Tai ne Bovary draugo kodas.",
-  "bg": "Това не е код на приятел от Bovary."
+  "bg": "Това не е код на приятел от Bovary.",
+  "zh-Hant": "這不是 Bovary 好友 QR Code。"
  },
  "profile.qr.mine": {
   "ar": "رمز QR الخاص بي",
@@ -4386,7 +4518,8 @@
   "lv": "Mans QR kods",
   "et": "Minu QR-kood",
   "lt": "Mano QR kodas",
-  "bg": "Моят QR код"
+  "bg": "Моят QR код",
+  "zh-Hant": "我的 QR Code"
  },
  "profile.qr.mine.hint": {
   "ar": "اعرض هذا الرمز على صديق: يمسحه في Bovary ليضيفك.",
@@ -4419,7 +4552,8 @@
   "lv": "Parādi šo kodu draugam: noskenējot to Bovary, tevi varēs pievienot.",
   "et": "Näita seda koodi sõbrale: ta skannib selle Bovarys ja lisab sind.",
   "lt": "Parodyk šį kodą draugui: nuskaitys jį su Bovary ir pridės tave.",
-  "bg": "Покажи този код на приятел: щом го сканира в Bovary, ще те добави."
+  "bg": "Покажи този код на приятел: щом го сканира в Bovary, ще те добави.",
+  "zh-Hant": "把這個 QR Code 給好友看：對方在 Bovary 中掃描就能加你為好友。"
  },
  "profile.qr.scan": {
   "ar": "مسح",
@@ -4452,7 +4586,8 @@
   "lv": "Skenēt",
   "et": "Skanni",
   "lt": "Nuskaityti",
-  "bg": "Сканирай"
+  "bg": "Сканирай",
+  "zh-Hant": "掃描"
  },
  "profile.qr.scan.hint": {
   "ar": "وجّه الكاميرا نحو رمز QR الخاص بصديقك في Bovary.",
@@ -4485,7 +4620,8 @@
   "lv": "Pavērs kameru pret drauga Bovary QR kodu.",
   "et": "Suuna kaamera sõbra Bovary QR-koodile.",
   "lt": "Nukreipk kamerą į draugo Bovary QR kodą.",
-  "bg": "Насочи камерата към QR кода на приятеля си в Bovary."
+  "bg": "Насочи камерата към QR кода на приятеля си в Bovary.",
+  "zh-Hant": "將相機對準好友的 Bovary QR Code。"
  },
  "profile.qr.scan.title": {
   "ar": "امسح رمز صديق",
@@ -4518,7 +4654,8 @@
   "lv": "Skenēt drauga kodu",
   "et": "Skanni sõbra kood",
   "lt": "Nuskaityk draugo kodą",
-  "bg": "Сканирай кода на приятел"
+  "bg": "Сканирай кода на приятел",
+  "zh-Hant": "掃描好友的 QR Code"
  },
  "profile.qr.scanAgain": {
   "ar": "مسح رمز آخر",
@@ -4551,7 +4688,8 @@
   "lv": "Skenēt citu kodu",
   "et": "Skanni teine kood",
   "lt": "Nuskaityti kitą kodą",
-  "bg": "Сканирай друг код"
+  "bg": "Сканирай друг код",
+  "zh-Hant": "掃描另一個 QR Code"
  },
  "settings.reset.alert.cancel": {
   "ar": "إلغاء",
@@ -4584,7 +4722,8 @@
   "lv": "Atcelt",
   "et": "Tühista",
   "lt": "Atšaukti",
-  "bg": "Отказ"
+  "bg": "Отказ",
+  "zh-Hant": "取消"
  },
  "tab.duels": {
   "ar": "المبارزات",
@@ -4617,7 +4756,8 @@
   "lv": "Dueļi",
   "et": "Duellid",
   "lt": "Dvikovos",
-  "bg": "Дуели"
+  "bg": "Дуели",
+  "zh-Hant": "對決"
  },
  "tiktokBlocker.notifications.open": {
   "ar": "فتح الإعدادات",
@@ -4650,7 +4790,8 @@
   "lv": "Atvērt iestatījumus",
   "et": "Ava seaded",
   "lt": "Atverti nustatymus",
-  "bg": "Отвори Настройки"
+  "bg": "Отвори Настройки",
+  "zh-Hant": "打開設定"
  },
  "duel.signin.title": {
   "ar": "سجّل الدخول لتلعب المبارزات",
@@ -4683,7 +4824,8 @@
   "lv": "Pieslēdzies, lai spēlētu dueļus",
   "et": "Duellide mängimiseks logi sisse",
   "lt": "Prisijunk ir žaisk dvikovas",
-  "bg": "Влез, за да играеш дуели"
+  "bg": "Влез, за да играеш дуели",
+  "zh-Hant": "登入後即可對決"
  },
  "duel.signin.body": {
   "ar": "كؤوسك ودوريك وأصدقاؤك محفوظون على خادمنا، لذا تحتاج المبارزات إلى حساب. يكفي نقرة واحدة.",
@@ -4716,7 +4858,8 @@
   "lv": "Tavas trofejas, līga un draugi glabājas mūsu serverī, tāpēc dueļiem vajadzīgs konts. Pietiek ar vienu pieskārienu.",
   "et": "Sinu karikaid, liigat ja sõpru hoitakse meie serveris, seepärast on duellideks vaja kontot. Piisab ühest puudutusest.",
   "lt": "Trofėjai, lyga ir draugai saugomi mūsų serveryje, todėl dvikovoms reikia paskyros. Užtenka vieno palietimo.",
-  "bg": "Трофеите, лигата и приятелите ти се пазят на нашия сървър, затова за дуелите е нужен акаунт. Става с едно докосване."
+  "bg": "Трофеите, лигата и приятелите ти се пазят на нашия сървър, затова за дуелите е нужен акаунт. Става с едно докосване.",
+  "zh-Hant": "你的獎盃、聯賽和好友儲存在我們的伺服器上，所以對決需要帳號。點一下就好。"
  },
  "duel.signin.apple": {
   "ar": "المتابعة مع Apple",
@@ -4749,7 +4892,8 @@
   "lv": "Turpināt ar Apple",
   "et": "Jätka Apple’iga",
   "lt": "Tęsti su „Apple“",
-  "bg": "Продължи с Apple"
+  "bg": "Продължи с Apple",
+  "zh-Hant": "使用 Apple 繼續"
  },
  "duel.signin.google": {
   "ar": "المتابعة مع Google",
@@ -4782,7 +4926,8 @@
   "lv": "Turpināt ar Google",
   "et": "Jätka Google’iga",
   "lt": "Tęsti su „Google“",
-  "bg": "Продължи с Google"
+  "bg": "Продължи с Google",
+  "zh-Hant": "使用 Google 繼續"
  },
  "duel.signin.failed": {
   "ar": "فشل تسجيل الدخول. حاول مرة أخرى.",
@@ -4815,6 +4960,7 @@
   "lv": "Pieslēgties neizdevās. Mēģini vēlreiz.",
   "et": "Sisselogimine ei õnnestunud. Proovi uuesti.",
   "lt": "Prisijungti nepavyko. Bandyk dar kartą.",
-  "bg": "Входът не успя. Опитай отново."
+  "bg": "Входът не успя. Опитай отново.",
+  "zh-Hant": "登入失敗。請重試。"
  }
 }

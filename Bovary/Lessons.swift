@@ -74,7 +74,7 @@ struct Lesson: Identifiable, Decodable, Hashable {
     var quotation: String {
         let raw = steps.first(where: { $0.type == "quote" })?.quote ?? title
         return String(LessonText.styled(raw, size: 16).characters)
-            .trimmingCharacters(in: CharacterSet(charactersIn: "«»“”\" \u{00A0}"))
+            .trimmingCharacters(in: CharacterSet(charactersIn: "«»“”「」\" \u{00A0}"))
     }
 
     /// For a word: its short meaning, as the catalogue gives it.
@@ -1340,6 +1340,13 @@ struct SpeechText: Decodable {
     var full: Bool?
     /// The same passage in the languages of the app, by code.
     var translations: [String: String]?
+    /// A Chinese original in traditional characters (`text` is in simplified ones).
+    var textHant: String?
+
+    /// The original as the member reads it.
+    var original: String {
+        Translations.language == .chineseTraditional ? textHant ?? text : text
+    }
 
     private static var cache: [String: SpeechText]?
 
@@ -1448,7 +1455,7 @@ struct SpeechReading: View {
                 card(label: speech.full == true
                         ? tr("The original · %@", speech.languageName)
                         : tr("The original · %@ · excerpt", speech.languageName),
-                     text: speech.text,
+                     text: speech.original,
                      rightToLeft: speech.isRightToLeft,
                      original: true)
                 if let translation {

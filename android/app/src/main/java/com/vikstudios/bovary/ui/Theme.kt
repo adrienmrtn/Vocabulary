@@ -11,6 +11,7 @@ import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
@@ -80,6 +81,9 @@ object Fonts {
     )
 
     val family: FontFamily get() = if (Translations.language.drawsOwnLetters) figtree else FontFamily.Default
+
+    /** The shape of a character shared by Chinese and Japanese: the app's language, not the phone's. */
+    val locales: LocaleList? get() = Translations.language.takeIf { it.isCJK }?.let { LocaleList(it.code) }
 }
 
 /** Letter spacing, except in a script whose letters join or are set square (`scriptTracking` on iOS). */
@@ -93,6 +97,7 @@ fun TextStyle.readingItalic(): TextStyle =
 /** `Font.serif(size, weight:)` on iOS: titles and words in semibold; a lighter weight is text to read. */
 fun serif(size: Number, bold: Boolean = true) = TextStyle(
     fontFamily = Fonts.family,
+    localeList = Fonts.locales,
     fontWeight = if (bold) FontWeight.SemiBold else FontWeight.Normal,
     fontSize = size.toFloat().sp,
 )
@@ -100,6 +105,7 @@ fun serif(size: Number, bold: Boolean = true) = TextStyle(
 /** `Font.slab(size, weight)` on iOS: a title, one step lighter than asked, as Figtree reads heavier. */
 fun slab(size: Number, weight: FontWeight = FontWeight.Bold) = TextStyle(
     fontFamily = Fonts.family,
+    localeList = Fonts.locales,
     fontWeight = when {
         weight >= FontWeight.ExtraBold -> FontWeight.Bold
         weight >= FontWeight.SemiBold -> FontWeight.SemiBold
@@ -111,6 +117,7 @@ fun slab(size: Number, weight: FontWeight = FontWeight.Bold) = TextStyle(
 /** `Font.hand(size)` on iOS: once handwritten, now a quiet line, a little smaller. */
 fun hand(size: Number) = TextStyle(
     fontFamily = Fonts.family,
+    localeList = Fonts.locales,
     fontWeight = if (size.toFloat() >= 34f) FontWeight.SemiBold else FontWeight.Medium,
     fontSize = (size.toFloat() * 0.78f).sp,
 )
@@ -118,6 +125,7 @@ fun hand(size: Number) = TextStyle(
 /** The interface font. */
 fun sans(size: Number, weight: FontWeight = FontWeight.Normal) = TextStyle(
     fontFamily = Fonts.family,
+    localeList = Fonts.locales,
     fontSize = size.toFloat().sp,
     fontWeight = when {
         weight >= FontWeight.Bold -> FontWeight.Bold

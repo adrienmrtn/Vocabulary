@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "Bovary"
-CJK = {"ja", "zh-Hans"}
+CJK = {"ja", "zh-Hans", "zh-Hant"}
 
 
 def read(name, code):

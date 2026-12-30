@@ -79,13 +79,13 @@ enum Glossary {
     /// The term is not a piece of a longer word. Japanese and Chinese set no
     /// spaces, and Korean glues its particles after the word.
     private static func isWhole(_ range: Range<String.Index>, in text: String) -> Bool {
-        let code = Translations.language.rawValue
-        if code == "ja" || code == "zh-Hans" { return true }
+        let language = Translations.language
+        if language.isUnspaced { return true }
         if range.lowerBound > text.startIndex {
             let before = text[text.index(before: range.lowerBound)]
             if before.isLetter || before.isNumber { return false }
         }
-        if code == "ko" { return true }
+        if language == .korean { return true }
         if range.upperBound < text.endIndex {
             let after = text[range.upperBound]
             if after.isLetter || after.isNumber { return false }

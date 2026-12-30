@@ -332,7 +332,7 @@ enum LevelQuestions {
             if let gap = QuoteBank.gap(in: quote) {
                 let options = (QuoteBank.gapDecoys(for: gap.word, count: count - 1) + [gap.word]).shuffled()
                 return LevelQuestion(kind: .quoteGap, word: nil, bubble: tr("A famous line. Which word is missing?"),
-                                     prompt: "“\(gap.text)”", options: options, answer: gap.word, quote: quote)
+                                     prompt: Quotes.wrap(gap.text), options: options, answer: gap.word, quote: quote)
             }
             return self.quote(.quoteAuthor, for: quote, choices: choices)
         case .quoteTrue:
@@ -346,7 +346,7 @@ enum LevelQuestions {
             let others = QuoteBank.otherAuthors(than: quote.author, count: count - 1)
             guard others.count == count - 1 else { return nil }
             return LevelQuestion(kind: .quoteAuthor, word: nil, bubble: tr("Who said it?"),
-                                 prompt: "“\(quote.text)”", options: (others + [quote.author]).shuffled(),
+                                 prompt: Quotes.wrap(quote.text), options: (others + [quote.author]).shuffled(),
                                  answer: quote.author, quote: quote)
         }
     }
@@ -836,7 +836,7 @@ struct RevealCard: View {
             }
             if !word.example.isEmpty {
                 section("In a sentence", symbol: "text.quote", color: .sky) {
-                    Text("“\(word.example)”")
+                    Text(Quotes.wrap(word.example))
                         .font(.serif(18, weight: .medium))
                         .foregroundStyle(Color.ink.opacity(0.85))
                         .lineSpacing(2)
@@ -1602,7 +1602,7 @@ struct FeedQuizPage: View {
                 .accessibilityLabel(tr("Listen to %@", quiz.word.text))
                 .padding(.top, 8)
             } else {
-                Text("“\(quiz.word.meaning)”")
+                Text(Quotes.wrap(quiz.word.meaning))
                     .font(.serif(28))
                     .multilineTextAlignment(.center)
                     .lineSpacing(2)

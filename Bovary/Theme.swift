@@ -72,7 +72,7 @@ enum Fonts {
     /// even instead of each letter falling back on its own.
     static var useSystem: Bool {
         switch Translations.language {
-        case .greek, .russian, .bulgarian, .hebrew, .arabic, .japanese, .chinese, .korean: return true
+        case .greek, .russian, .bulgarian, .hebrew, .arabic, .japanese, .chinese, .chineseTraditional, .korean: return true
         default: return false
         }
     }
@@ -85,7 +85,7 @@ enum Fonts {
     /// letters reads badly, so the emphasis stays upright.
     static var allowsItalic: Bool {
         switch Translations.language {
-        case .hebrew, .arabic, .japanese, .chinese, .korean: return false
+        case .hebrew, .arabic, .japanese, .chinese, .chineseTraditional, .korean: return false
         default: return true
         }
     }
@@ -134,7 +134,7 @@ enum Quotes {
         case .spanish, .italian, .portuguesePortugal, .norwegian, .russian, .greek, .arabic:
             return ("\u{AB}", "\u{BB}")
         case .hebrew: return ("\"", "\"")
-        case .japanese: return ("\u{300C}", "\u{300D}")
+        case .japanese, .chineseTraditional: return ("\u{300C}", "\u{300D}")
         case .chinese, .korean, .spanishLatAm: return ("\u{201C}", "\u{201D}")
         }
     }

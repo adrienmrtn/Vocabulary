@@ -14,7 +14,7 @@ const LOCALES = {
   en: 'en-US', fr: 'fr-FR', es: 'es-ES', it: 'it', de: 'de-DE', 'pt-BR': 'pt-BR', 'pt-PT': 'pt-PT',
   nl: 'nl-NL', sv: 'sv', da: 'da', nb: 'no', fi: 'fi', pl: 'pl', cs: 'cs', sk: 'sk', sl: 'sl-SI',
   hr: 'hr', hu: 'hu', ro: 'ro', el: 'el', ru: 'ru', tr: 'tr', ar: 'ar-SA', he: 'he', ja: 'ja',
-  ko: 'ko', 'zh-Hans': 'zh-Hans', 'es-419': 'es-MX', bg: 'bg', et: 'et', lv: 'lv', lt: 'lt',
+  ko: 'ko', 'zh-Hans': 'zh-Hans', 'zh-Hant': 'zh-Hant', 'es-419': 'es-MX', bg: 'bg', et: 'et', lv: 'lv', lt: 'lt',
 };
 const pages = path.join(__dirname, 'out');
 const out = path.join(__dirname, '..', '..', 'fastlane', 'screenshots');

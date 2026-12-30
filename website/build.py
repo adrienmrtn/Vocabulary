@@ -39,7 +39,7 @@ LANGS = [("en", "English"), ("fr", "Français"), ("es", "Español"), ("de", "Deu
          ("cs", "Čeština"), ("sk", "Slovenčina"), ("sl", "Slovenščina"), ("hr", "Hrvatski"), ("hu", "Magyar"),
          ("ro", "Română"), ("el", "Ελληνικά"), ("ru", "Русский"), ("tr", "Türkçe"), ("ar", "العربية"),
          ("he", "עברית"), ("ja", "日本語"),
-         ("ko", "한국어"), ("zh-Hans", "简体中文"), ("es-419", "Español (Latinoamérica)"), ("bg", "Български"),
+         ("ko", "한국어"), ("zh-Hans", "简体中文"), ("zh-Hant", "繁體中文"), ("es-419", "Español (Latinoamérica)"), ("bg", "Български"),
          ("et", "Eesti"), ("lv", "Latviešu"), ("lt", "Lietuvių")]
 RTL = {"ar", "he"}
 APP = json.loads((HERE / "i18n" / "app.json").read_text())
@@ -85,7 +85,7 @@ def pic(name, cls="", alt="", size=(640, 640), lazy=True):
 def title(t, key, lang, tag="h2"):
     """A headline of the screenshots: its second part takes the accent colour."""
     first, second = t["texts"][key].replace("'", "’").split("|")
-    gap = "" if lang in ("ja", "zh-Hans") else " "
+    gap = "" if lang in ("ja", "zh-Hans", "zh-Hant") else " "
     return f"<{tag}>{e(first)}{gap}<span>{e(second)}</span></{tag}>"
 
 
@@ -126,9 +126,9 @@ def page(lang):
                 f"var p={json.dumps({c: T[c]['path'] for c in T})};var l=(navigator.languages||[navigator.language]);"
                 "for(var i=0;i<l.length;i++){var c=l[i],q=c.toLowerCase(),b=q.split('-')[0];"
                 "var k=b==='pt'?(q==='pt-br'?'pt-BR':'pt-PT'):b==='es'?(q==='es'||q==='es-es'?'es':'es-419'):"
-                "b==='zh'?'zh-Hans':(b==='no'||b==='nn')?'nb':b==='iw'?'he':b;"
+                "b==='zh'?(/hant/.test(q)||!/hans/.test(q)&&/-(tw|hk|mo)/.test(q)?'zh-Hant':'zh-Hans'):(b==='no'||b==='nn')?'nb':b==='iw'?'he':b;"
                 "if(k==='en')return;if(p[k]){location.replace(p[k]+location.search);return;}}}catch(e){}})();</script>")
-    fonts = "" if lang in ("ar", "he", "ja", "ko", "zh-Hans", "ru", "bg", "el") else \
+    fonts = "" if lang in ("ar", "he", "ja", "ko", "zh-Hans", "zh-Hant", "ru", "bg", "el") else \
         "\n".join(f'<link rel="preload" href="/fonts/figtree-{w}.woff2" as="font" type="font/woff2" crossorigin>' for w in (400, 700))
     return f"""<!doctype html>
 <html lang="{lang}" dir="{'rtl' if lang in RTL else 'ltr'}">

@@ -123,7 +123,7 @@ jobs:
             NAME=expression_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen expression
           done
           # Chinese and Korean: system CJK font, no letter spacing.
-          for L in zh-Hans ko lv et lt bg; do
+          for L in zh-Hans zh-Hant ko lv et lt bg; do
             NAME=words_$L shoot -screenshotTab 0 -appLanguage $L
             NAME=explore_$L shoot -screenshotTab 1 -appLanguage $L
             NAME=lesson_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen lesson
@@ -228,8 +228,8 @@ jobs:
               emit "shots/$n.jpg"
             done
           fi
-          # A few onboarding pages in eight languages.
-          for L in he ar zh-Hans ko lv et lt bg; do
+          # A few onboarding pages in nine languages.
+          for L in he ar zh-Hans zh-Hant ko lv et lt bg; do
             for i in 2 3 6 7 13 18 22 23 25 27 30 32 40; do
               wanted "onb_$L" || continue
               xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true

@@ -62,7 +62,7 @@ data class Lesson(
 
     /** For a quotation: the words themselves, without their marks, for its cover. */
     val quotation: String
-        get() = LessonText.plain(steps.firstOrNull { it.type == "quote" }?.quote ?: title).trim { it in "«»“”\" \u00A0" }
+        get() = LessonText.plain(steps.firstOrNull { it.type == "quote" }?.quote ?: title).trim { it in "«»“”「」\" \u00A0" }
 
     /** For a word: its short meaning, as the catalogue gives it. */
     val definition: String? get() = if (isWord) Catalog.word(id)?.definition else null
@@ -307,7 +307,12 @@ data class SpeechText(
     val full: Boolean? = null,
     /** The same passage in the languages of the app, by code. */
     val translations: Map<String, String>? = null,
+    /** A Chinese original in traditional characters (`text` is in simplified ones). */
+    val textHant: String? = null,
 ) {
+    /** The original as the member reads it. */
+    fun original(member: String): String = textHant?.takeIf { member == "zh-Hant" } ?: text
+
     val isRightToLeft: Boolean get() = lang in setOf("ar", "he", "fa", "ur")
 
     /** "Latin", "English"… in the member's language. */

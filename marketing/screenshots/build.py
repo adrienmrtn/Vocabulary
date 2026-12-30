@@ -39,12 +39,14 @@ LOCALES = {
     "pt-BR": "pt-BR", "pt-PT": "pt-PT", "nl": "nl-NL", "sv": "sv", "da": "da",
     "nb": "no", "fi": "fi", "pl": "pl", "cs": "cs", "sk": "sk", "sl": "sl-SI",
     "hr": "hr", "hu": "hu", "ro": "ro", "el": "el", "ru": "ru", "tr": "tr",
-    "ar": "ar-SA", "he": "he", "ja": "ja", "ko": "ko", "zh-Hans": "zh-Hans", "es-419": "es-MX",
+    "ar": "ar-SA", "he": "he", "ja": "ja", "ko": "ko", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant",
+    "es-419": "es-MX",
     # Google Play only: the App Store has no page in these languages.
     "bg": "bg", "et": "et", "lv": "lv", "lt": "lt",
 }
 PLAY_ONLY = {"bg", "et", "lv", "lt"}
 RTL = {"ar", "he"}
+UNSPACED = {"ja", "zh-Hans", "zh-Hant"}
 
 # The screenshots, in their App Store order.
 SHOTS = ["brand", "guess", "stories", "games", "levels", "widget", "streak", "league", "topics"]
@@ -81,6 +83,7 @@ NAMES = {
     "ja": "さくら 蓮 結衣 葵 陽翔 美咲 大和",
     "ko": "서연 민준 지우 하늘 도윤 수아 지호",
     "zh-Hans": "雨桐 浩宇 欣怡 子涵 梓轩 诗涵 宇航",
+    "zh-Hant": "怡君 承恩 詠晴 家豪 雅婷 宇軒 品妍",
     "es-419": "Valentina Santiago Camila Álex Mateo Lucía Diego",
     "bg": "Мария Георги Елена Алекс Никола София Димитър",
     "et": "Mia Rasmus Liisa Alex Oskar Eliise Kaspar",
@@ -189,7 +192,7 @@ def short(meaning, limit):
 
 
 def contains(sentence, lemma, code):
-    if code == "ja":
+    if code in UNSPACED:
         return lemma in sentence
     return re.search(r"(?<!\w)" + re.escape(lemma) + r"(?!\w)", sentence, re.I)
 
@@ -257,7 +260,7 @@ def collect(lang):
         word = lang.word(lambda w: width(w["lemma"]) <= 12 and width(w["example"]) <= 92
                          and contains(w["example"], w["lemma"], code), "level")
         found = contains(word["example"], word["lemma"], code)
-        at = word["example"].find(word["lemma"]) if code == "ja" else found.start()
+        at = word["example"].find(word["lemma"]) if code in UNSPACED else found.start()
         before, after = word["example"][:at], word["example"][at + len(word["lemma"]):]
         others = lang.lemmas(3, lambda w: width(w["lemma"]) <= 12
                              and w["part_of_speech"] == word["part_of_speech"], "level option")
@@ -294,7 +297,7 @@ def collect(lang):
         v[f"n{i}"], v[f"i{i}"], v[f"p{i}"] = name, name[0], f"{points} {tr('pts')}"
     rules = [tr("Each word you read: 10 points"), tr("Each day you open Bovary: 20 points"),
              tr("On Monday, the top five go up a tier and the last five go down one.")]
-    stop = "。" if code == "ja" else ". "
+    stop = "。" if code in UNSPACED else ". "
     v.update(ends_in=tr("Ends in %@ days", 4), promotion=upper(tr("Promotion zone"), code),
              how_to_climb=tr("How to climb"), rules=stop.join(r.rstrip(".") for r in rules[:2]) + stop + rules[2])
 
@@ -335,7 +338,7 @@ def collect(lang):
     else:
         v["games_hand"] = " · ".join(tr(g) for g in ("Sprint", "Rush", "Perfection"))
         v["league_hand"] = tr("Quill") + arrow + tr("Pantheon")
-        v["topics_hand"] = ("、" if code == "ja" else ", ").join(tr(t) for t in ("Emotions", "Science", "Travel")) + "…"
+        v["topics_hand"] = ("、" if code in UNSPACED else ", ").join(tr(t) for t in ("Emotions", "Science", "Travel")) + "…"
     if code == "fr":
         v = {k: nobreak(x) if isinstance(x, str) else x for k, x in v.items()}
     return v

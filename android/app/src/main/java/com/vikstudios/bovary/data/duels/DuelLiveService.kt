@@ -4,7 +4,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.vikstudios.bovary.backend.Backend
-import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -104,7 +103,7 @@ object DuelLiveService {
         val text = try {
             withTimeoutOrNull(PING_TIMEOUT_MILLIS) {
                 Backend.rpc("duel_ping", buildJsonObject {
-                    put("p_lang", Translations.language.code)
+                    put("p_lang", DuelService.questionLanguage)
                     put("p_busy", busy)
                 })
             }

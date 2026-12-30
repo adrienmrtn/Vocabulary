@@ -23,6 +23,8 @@ h2 span { color: var(--blue); }
 :lang(fr) q:not([lang]) { quotes: "« " " »"; }
 :lang(ar) :is(h1, h2, h3), :lang(he) :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.25; }
 :lang(ja) :is(h1, h2, h3, p), :lang(ko) :is(h1, h2, h3, p) { word-break: keep-all; overflow-wrap: anywhere; }
+:lang(zh) :is(h1, h2, h3) { word-break: keep-all; overflow-wrap: anywhere; }
+:lang(zh) .said q { font-style: normal; }
 :lang(ja) :is(h1, h2, h3, p) { word-break: auto-phrase; line-break: strict; }
 .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
