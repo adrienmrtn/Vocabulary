@@ -191,6 +191,11 @@ def short(meaning, limit):
     return None
 
 
+def slashed(said, code):
+    """A pronunciation between slashes, except in Taiwan's own signs."""
+    return said if code == "zh-Hant" else f"/{said}/"
+
+
 def contains(sentence, lemma, code):
     if code in UNSPACED:
         return lemma in sentence
@@ -210,7 +215,7 @@ def collect(lang):
     else:
         word = lang.word(lambda w: width(w["lemma"]) <= 11 and width(w["definition"]) <= 44 and w.get("ipa"), "quiz")
         lemma, right = word["lemma"], word["definition"].rstrip(".。")
-        pos = f"{word['part_of_speech']} · /{word['ipa']}/"
+        pos = f"{word['part_of_speech']} · {slashed(word['ipa'], code)}"
         others = [lang.word(lambda w: 18 <= width(w["definition"]) <= 46, "quiz option")["definition"].rstrip(".。")
                   for _ in range(2)]
         wrong1, wrong2 = others
@@ -326,7 +331,7 @@ def collect(lang):
         b = lang.word(lambda w: width(w["lemma"]) <= 13 and width(w["definition"]) <= 60 and w.get("ipa"),
                       "medium widget")
         v["widget_small"] = (a["lemma"], a["definition"].rstrip(".。"))
-        v["widget_medium"] = (b["lemma"], f"/{b['ipa']}/ · {b['part_of_speech']}", b["definition"].rstrip(".。"))
+        v["widget_medium"] = (b["lemma"], f"{slashed(b['ipa'], code)} · {b['part_of_speech']}", b["definition"].rstrip(".。"))
     v["widget_heading"] = upper(lang.widget_name, code)
 
     # The handwritten lines that are lists of the app's own names.
