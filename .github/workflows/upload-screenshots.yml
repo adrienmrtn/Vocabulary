@@ -19,7 +19,7 @@ on:
         type: string
         default: ""
       only:
-        description: Only these languages, as the App Store names them (empty for all)
+        description: Only these languages, as the App Store names them (empty for all). Their iPad pictures go too - send them again with store-ipad.yml
         type: string
         default: ""
       submit_build:
