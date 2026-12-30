@@ -41,7 +41,7 @@ def settle(kind, live, next_, fields):
             print(f"{locale:8} {f}: on sale {(value or '')[:110]!r} | prepared {(new.get(f) or '')[:110]!r}")
         if changed and MODE == "restore":
             call(f"{kind}/{next_[locale]['id']}", {"data": {"type": kind, "id": next_[locale]["id"], "attributes": changed}})
-            print(f"{locale:8} put back: {sorted(changed)}")
+            print("BACK", json.dumps({locale: changed}, ensure_ascii=False))
 
 
 app = call(f"apps?filter[bundleId]={BUNDLE}")["data"][0]["id"]
