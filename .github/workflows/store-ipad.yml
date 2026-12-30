@@ -11,7 +11,7 @@ on:
       reuse: {type: string, default: "", description: "Take the built app and the other languages from that run"}
       send_from: {type: string, default: "", description: "Send: the run that made the pictures, or 0"}
       version: {type: string, default: "1.0.6"}
-      build: {type: string, default: "102", description: "Build to attach, or -"}
+      build: {type: string, default: "latest", description: "Build to attach, latest or -"}
 permissions: {contents: read, actions: read}
 jobs:
   build:

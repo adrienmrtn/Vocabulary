@@ -1,7 +1,7 @@
 """Gets the next App Store version ready: the version itself, its « What's new », its build and its iPad pictures.
 The texts and the iPhone pictures Apple copies from the version before are left alone. Nothing is ever submitted.
 
-    python3 marketing/ipad/send.py <version> <build or -> [folder of pictures]
+    python3 marketing/ipad/send.py <version> <build, latest or -> [folder of pictures]
 """
 import base64, concurrent.futures, hashlib, json, os, pathlib, sys, time, urllib.error, urllib.request
 import jwt
@@ -71,11 +71,12 @@ if version["attributes"]["appStoreState"] not in EDITABLE:
     sys.exit(f"{VERSION} cannot be changed: {version['attributes']['appStoreState']}")
 
 if BUILD != "-":
-    build = call(f"v1/builds?filter[app]={app}&filter[version]={BUILD}&filter[preReleaseVersion.version]={VERSION}").get("data")
+    chosen = "" if BUILD == "latest" else f"&filter[version]={BUILD}"
+    build = call(f"v1/builds?filter[app]={app}{chosen}&filter[preReleaseVersion.version]={VERSION}&sort=-uploadedDate&limit=1").get("data")
     if not build or build[0]["attributes"]["processingState"] != "VALID":
         sys.exit(f"No valid build {BUILD} of {VERSION}")
     done = call(f"v1/appStoreVersions/{version['id']}/relationships/build", "PATCH", raw=one("builds", build[0]["id"]))
-    print("build", BUILD, "attached" if done else "NOT attached")
+    print("build", build[0]["attributes"]["version"], build[0]["attributes"]["uploadedDate"], "attached" if done else "NOT attached")
 
 languages = {**{locale: code for code, locale in SHEET["locales"].items()}, **SHEET.get("copies", {})}
 pages = call(f"v1/appStoreVersions/{version['id']}/appStoreVersionLocalizations?limit=50")["data"]
